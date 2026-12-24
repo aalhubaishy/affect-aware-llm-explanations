@@ -1,0 +1,49 @@
+family,task,mutation,mutated_outputs,detected,detection_rate_pct
+control,T1,control: highest weight +0.00005,36,0,0.0
+control,T1,control: weights rounded to 4 d.p.,36,0,0.0
+control,T2,control: consistency ratio +0.00005,36,0,0.0
+control,T3,control: All_Accepted highest weight +0.00005,3,0,0.0
+control,T4,control: one difference +0.00005,3,0,0.0
+field,T1,field: highest weight +5%,36,36,100.0
+field,T1,field: lowest weight -5%,36,36,100.0
+field,T1,field: non-tied story added to highest,27,27,100.0
+field,T1,field: selected best reported as highest-weighted,6,6,100.0
+field,T1,field: selected best story replaced,36,36,100.0
+field,T1,field: selected worst reported as lowest-weighted,6,6,100.0
+field,T1,field: selected worst story replaced,36,36,100.0
+field,T1,field: tied highest story omitted,9,9,100.0
+field,T2,field: affect classification reversed,36,36,100.0
+field,T2,field: affect difference sign reversed,36,36,100.0
+field,T2,field: consistency ratio +0.05,36,36,100.0
+field,T2,field: consistency threshold -0.05,36,36,100.0
+field,T2,field: inclusion decision reversed,36,36,100.0
+field,T2,field: negative affect +1,36,36,100.0
+field,T2,field: positive affect +1,36,36,100.0
+field,T3,field: All_Accepted group size -1,3,3,100.0
+field,T3,field: All_Accepted highest story replaced,3,3,100.0
+field,T3,field: All_Accepted highest weight +5%,3,3,100.0
+field,T3,field: All_Accepted lowest story replaced,3,3,100.0
+field,T3,field: Negative_Affect group size -1,3,3,100.0
+field,T3,field: Negative_Affect highest story replaced,3,3,100.0
+field,T3,field: Negative_Affect highest weight +5%,3,3,100.0
+field,T3,field: Negative_Affect lowest story replaced,3,3,100.0
+field,T3,field: Positive_Affect group size -1,3,3,100.0
+field,T3,field: Positive_Affect highest story replaced,3,3,100.0
+field,T3,field: Positive_Affect highest weight +5%,3,3,100.0
+field,T3,field: Positive_Affect lowest story replaced,3,3,100.0
+field,T4,field: direction of largest difference reversed,3,3,100.0
+field,T4,field: group sizes swapped,3,3,100.0
+field,T4,field: largest negative story replaced,3,3,100.0
+field,T4,field: largest positive story replaced,3,3,100.0
+field,T4,field: smallest difference +0.01,3,3,100.0
+prose,T1,prose: first decimal value changed,36,0,0.0
+prose,T1,prose: first story code replaced,36,0,0.0
+prose,T1,prose: unsupported interpretation added,36,0,0.0
+prose,T2,prose: first decimal value changed,36,0,0.0
+prose,T2,prose: unsupported interpretation added,36,0,0.0
+prose,T3,prose: first decimal value changed,3,0,0.0
+prose,T3,prose: first story code replaced,3,0,0.0
+prose,T3,prose: unsupported interpretation added,3,0,0.0
+prose,T4,prose: first decimal value changed,3,0,0.0
+prose,T4,prose: first story code replaced,3,0,0.0
+prose,T4,prose: unsupported interpretation added,3,0,0.0

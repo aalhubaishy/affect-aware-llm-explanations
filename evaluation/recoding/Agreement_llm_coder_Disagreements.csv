@@ -1,0 +1,12 @@
+item_id,sample_id,run_id,configuration,claim_id,original_label,classification
+S01-C04,S01,E1_T1_P6_R3,E1,E1_T1_P6_R3_C09,supported,contradicted
+S04-C01,S04,E1_T2_P6_R3,E1,E1_T2_P6_R3_subjective_emotional_state,unverifiable,supported
+S04-C07,S04,E1_T2_P6_R3,E1,E1_T2_P6_R3_broader_reliability,unverifiable,supported
+S04-C09,S04,E1_T2_P6_R3,E1,E1_T2_P6_R3_inclusion_suitability,unverifiable,supported
+S06-C02,S06,E1_T1_P11_R1,E1,E1_T1_P11_R1_C05,ambiguous,supported
+S10-C08,S10,E1_T1_P2_R2,E1,E1_T1_P2_R2_C02,ambiguous,supported
+S11-C03,S11,E1_T3_Aggregated_R3,E1,35,ambiguous,contradicted
+S16-C05,S16,E1_T2_P11_R3,E1,E1_T2_P11_R3_inclusion_rationale,supported,unverifiable
+S18-C06,S18,E1_T2_P8_R2,E1,E1_T2_P8_R2_subjective_emotional_state,unverifiable,supported
+S19-C01,S19,E1_T1_P1_R3,E1,E1_T1_P1_R3_C07,ambiguous,supported
+S23-C09,S23,E1_T2_P9_R3,E1,E1_T2_P9_R3_inclusion_rationale,unverifiable,supported

@@ -1,0 +1,33 @@
+{
+  "protocol_version": "1.0",
+  "status": "pilot_operationalization_for_full_audit",
+  "created_utc": "2026-10-24T00:00:59.670584+00:00",
+  "original_metric": {
+    "categories": [
+      "supported",
+      "contradicted",
+      "unverifiable"
+    ],
+    "score": "100 * supported / all_factual_claims",
+    "zero_claims": "not_applicable",
+    "unsupported_claims": "contradicted + unverifiable"
+  },
+  "post_hoc_operational_rules": {
+    "unit": "An independently verifiable factual proposition, not necessarily a complete sentence.",
+    "segmentation": "Separate independently testable propositions. Do not count identical repeated propositions twice within the same explanation.",
+    "supported": "Directly stated or logically established by reference evidence, including reasonable numerical rounding and descriptive comparisons.",
+    "contradicted": "Inconsistent with the reference evidence, including incorrect rankings, values, directions, or group assignments.",
+    "unverifiable": "Substantive factual assertion not established or contradicted by the available reference evidence.",
+    "qualitative_descriptions": "Assess words such as moderate, high, low, close, and noticeable against the observed distribution. Do not require an arbitrary numerical threshold, but record ambiguous judgments.",
+    "decision_rationales": "Explicit assertions about decision rules require supporting evidence. Vague transitional wording alone is not counted as a separate factual proposition.",
+    "methodological_caveats": "General methodological qualifications without an independent empirical assertion are excluded from the factual denominator.",
+    "missing_information": "Evaluate under completeness, not factual faithfulness.",
+    "causality": "Descriptive group differences do not establish causal effects. Unsupported causal assertions require separate review.",
+    "repetitions": "Evaluate each generated explanation independently. Do not merge claims across repetitions.",
+    "audit_status": "Automated numerical checks may support verification, but do not replace claim-level review of narrative assertions."
+  },
+  "pilot_checkpoint": "Evaluation_Checkpoints/Factual_Faithfulness_Pilot_20261023T235939Z",
+  "pilot_explanations": 12,
+  "pilot_claims": 108,
+  "full_explanations_expected": 182
+}

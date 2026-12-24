@@ -1,0 +1,38 @@
+claim_id,run_id,sentence_id,atomic_claim,final_status,adjudication_note,eligible_for_primary_scoring
+2,E1_T3_Aggregated_R1,S01,Original wording: 'all participants combined' (scope requires review),SUPPORTED,All participants interpreted as the All Accepted group (n=10),True
+3,E1_T3_Aggregated_R1,S02,US7 ranks first in All Accepted,SUPPORTED,US7 ranks first in All Accepted,True
+4,E1_T3_Aggregated_R1,S02,US1 and US8 are among the next highest priorities,SUPPORTED,US1 and US8 rank second and third,True
+5,E1_T3_Aggregated_R1,S02,US1 and US8 are close in weight to US7,SUPPORTED,US7-US1 gap 0.010855; US7-US8 gap 0.015683,True
+6,E1_T3_Aggregated_R1,S03,US7 has a higher weight in Positive Affect than All Accepted,SUPPORTED,Positive US7 0.215632 > All US7 0.157955,True
+7,E1_T3_Aggregated_R1,S03,US7 ranks first in Positive Affect,SUPPORTED,US7 ranks first in Positive Affect,True
+8,E1_T3_Aggregated_R1,S03,US7 leads the Positive Affect ranking by a noticeable margin,SUPPORTED,US7 lead over US8 is 0.084117,True
+9,E1_T3_Aggregated_R1,S04,"US6, US8, and US2 have moderately high weights in Positive Affect",SUPPORTED,"US8, US6, US2 rank second, third, fourth",True
+10,E1_T3_Aggregated_R1,S05,US1 ranks first in Negative Affect,SUPPORTED,US1 ranks first in Negative Affect,True
+11,E1_T3_Aggregated_R1,S05,US2 and US8 rank relatively high in Negative Affect,SUPPORTED,US2 and US8 rank second and third,True
+12,E1_T3_Aggregated_R1,S05,US7 has a lower weight in Negative Affect than in both other groups,SUPPORTED,Negative US7 0.071438 below both other groups,True
+15,E1_T3_Aggregated_R2,S02,Original wording: 'group including all participants' (scope requires review),SUPPORTED,All participants interpreted as the All Accepted group (n=10),True
+16,E1_T3_Aggregated_R2,S02,US7 ranks first in All Accepted,SUPPORTED,US7 ranks first in All Accepted,True
+17,E1_T3_Aggregated_R2,S02,US1 and US8 follow US7,SUPPORTED,US1 and US8 rank second and third,True
+18,E1_T3_Aggregated_R2,S02,US1 and US8 are close in weight to US7,SUPPORTED,US7-US1 and US7-US8 gaps are small,True
+19,E1_T3_Aggregated_R2,S03,US7 is more strongly weighted in Positive Affect than All Accepted,SUPPORTED,Positive US7 exceeds All US7,True
+20,E1_T3_Aggregated_R2,S03,US7 ranks first in Positive Affect,SUPPORTED,US7 ranks first in Positive Affect,True
+21,E1_T3_Aggregated_R2,S04,US1 is weighted lower in Positive Affect than All Accepted,SUPPORTED,Positive US1 0.106188 < All US1 0.147099,True
+22,E1_T3_Aggregated_R2,S04,US2 is weighted lower in Positive Affect than All Accepted,SUPPORTED,Positive US2 0.115701 < All US2 0.134716,True
+23,E1_T3_Aggregated_R2,S05,US1 ranks first in Negative Affect,SUPPORTED,US1 ranks first in Negative Affect,True
+24,E1_T3_Aggregated_R2,S05,US2 ranks second in Negative Affect,SUPPORTED,US2 ranks second in Negative Affect,True
+25,E1_T3_Aggregated_R2,S05,US8 ranks third in Negative Affect,SUPPORTED,US8 ranks third in Negative Affect,True
+26,E1_T3_Aggregated_R2,S06,US7 is weighted lower in Negative Affect than in both other groups,SUPPORTED,Negative US7 is below both other groups,True
+29,E1_T3_Aggregated_R3,S02,All Accepted contains 10 participants,SUPPORTED,All Accepted participant count is 10,True
+30,E1_T3_Aggregated_R3,S02,All Accepted weights are distributed fairly evenly,SUPPORTED,All Accepted has lowest HHI and dispersion,True
+31,E1_T3_Aggregated_R3,S02,"US7, US1, and US8 are the three highest-weighted stories",SUPPORTED,"US7, US1, US8 rank first, second, third",True
+32,E1_T3_Aggregated_R3,S03,Positive Affect contains 6 participants,SUPPORTED,Positive Affect participant count is 6,True
+33,E1_T3_Aggregated_R3,S03,US7 ranks first in Positive Affect,SUPPORTED,US7 ranks first in Positive Affect,True
+34,E1_T3_Aggregated_R3,S03,US7 leads Positive Affect by a notable margin,SUPPORTED,US7 leads second-ranked US8 by 0.084117,True
+35,E1_T3_Aggregated_R3,S03,Original wording: 'followed by US6 and US8' (ordering requires review),AMBIGUOUS,"US6 and US8 both follow US7, but their stated order differs from the numerical ranking (US8 second, US6 third)",True
+36,E1_T3_Aggregated_R3,S03,Positive Affect emphasizes US6 and US8,SUPPORTED,US8 and US6 rank second and third,True
+37,E1_T3_Aggregated_R3,S04,Negative Affect contains 4 participants,SUPPORTED,Negative Affect participant count is 4,True
+38,E1_T3_Aggregated_R3,S04,US1 and US2 are the two highest-weighted stories in Negative Affect,SUPPORTED,US1 and US2 rank first and second,True
+39,E1_T3_Aggregated_R3,S04,US8 has a relatively high weight in Negative Affect,SUPPORTED,US8 ranks third,True
+40,E1_T3_Aggregated_R3,S04,US7 is weighted lower in Negative Affect than in both other groups,SUPPORTED,Negative US7 is below both other groups,True
+43,E1_T3_Aggregated_R3,S05,Negative Affect places more emphasis on US1 and US2 (comparison context requires review),SUPPORTED,Negative US1 and US2 exceed Positive US1 and US2,True
+44,E1_T3_Aggregated_R3,S05,All Accepted exhibits a more balanced distribution,SUPPORTED,All Accepted has lowest HHI and standard deviation,True

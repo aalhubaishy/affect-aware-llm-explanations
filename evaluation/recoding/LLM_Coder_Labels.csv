@@ -1,0 +1,219 @@
+item_id,classification,reason
+S01-C01,supported,"The remaining stories (US1 through US7) have weights ranging from 0.0397 to 0.1787, which is approximately 0.04 to 0.18."
+S01-C02,contradicted,"US9 has a weight of 0.1192, which is higher (not lower) than 6 of the 8 other user stories."
+S01-C03,supported,"US9 has a weight of 0.1191658, which rounds to approximately 0.12."
+S01-C04,contradicted,"By weight, US9 ranks third highest (0.1192), not at the bottom of the list."
+S01-C05,supported,"US1 has a weight of 0.1787, which is the second-highest weight behind US8 (0.3575)."
+S01-C06,supported,The evidence explicitly lists selected_worst_story as US9.
+S01-C07,supported,"US8 has the highest weight at 0.3575, which rounds to approximately 0.36."
+S02-C01,supported,"US8 has a weight of approximately 0.0250, which is the lowest weight among all user stories."
+S02-C02,supported,The evidence explicitly confirms selected_worst_story is US8.
+S02-C03,supported,"US6 has a weight of approximately 0.2910, which is the highest weight among all user stories."
+S02-C04,supported,The evidence explicitly confirms selected_best_story is US6.
+S03-C01,supported,"US1 has a weight of approximately 0.0307 (0.031), which is the lowest among all stories, and US1 was selected as the worst story."
+S03-C02,supported,"US7, US8, and US9 all have weights of approximately 0.1767 (0.177), which is the highest weight in the distribution."
+S03-C03,supported,The evidence directly specifies selected_best_story as US7 and selected_worst_story as US1.
+S04-C01,supported,"The negative affect score (19.0) is higher than the positive affect score (9.0), with a negative affect difference (-10.0), logically supporting this descriptive comparison."
+S04-C02,supported,The inclusion decision is recorded as 'Include'.
+S04-C03,supported,The affect difference is directly recorded as -10.0.
+S04-C04,supported,The consistency ratio (0.0833) and threshold (0.3662) match the reference evidence.
+S04-C05,supported,The affect classification is directly recorded as 'Negative Emotion'.
+S04-C06,supported,The positive affect score is directly recorded as 9.0.
+S04-C07,supported,A consistency ratio below the threshold directly establishes that prioritization responses meet the consistency criteria.
+S04-C08,supported,The negative affect score is directly recorded as 19.0.
+S04-C09,supported,"The inclusion decision is 'Include', confirming suitability for analysis."
+S05-C01,supported,The weights of the remaining user stories (US1 through US7) range from approximately 0.0397 (~0.04) to 0.1787 (~0.18).
+S05-C02,contradicted,"US9 has a weight of approximately 0.119, which is higher than six of the other eight user stories (US2, US3, US4, US5, US6, and US7); it is not lower than many of the others."
+S05-C03,supported,"US9 has a weight of 0.1191658..., which rounds to approximately 0.12."
+S05-C04,supported,The evidence explicitly lists selected_best_story as 'US8'.
+S05-C05,supported,"US1 has a weight of approximately 0.1787, which is the second highest after US8 (0.3575)."
+S05-C06,supported,The evidence explicitly lists selected_worst_story as 'US9'.
+S05-C07,supported,"US8 has the highest weight in the dataset at 0.357497..., which rounds to approximately 0.36."
+S06-C01,supported,"US2 is the maximum weight (0.322) and US3 is the minimum weight (0.026), with all other story weights falling strictly between them."
+S06-C02,supported,"US2 has the highest calculated weight and was selected as the best story, logically justifying it having the top priority to address first."
+S06-C03,supported,"US1 (0.163), US9 (0.144), and US5 (0.108) are the next highest-weighted stories after US2, and all are higher than the remaining stories (US4, US8, US6, US7, and US3, which are all below 0.073)."
+S06-C04,supported,"US3 was selected as the worst story and has the lowest weight (0.026428694010640106, rounding to approximately 0.026)."
+S06-C05,supported,"US2 was selected as the best story and has the highest weight (0.3219495452205251, rounding to approximately 0.322)."
+S07-C01,supported,The affect difference of 2.0 matches the evidence.
+S07-C02,supported,The inclusion decision ('included') is consistent with the evidence ('Include').
+S07-C03,supported,"The consistency ratio of 0.3194 and threshold of 0.3662, as well as the comparison (below the threshold), match the evidence."
+S07-C04,supported,The affect classification as 'Positive Emotion' is directly supported by the evidence.
+S07-C05,supported,The negative affect score of 13.0 matches the evidence.
+S07-C06,supported,The positive affect score of 15.0 matches the evidence.
+S08-C01,supported,The calculated affect difference of 11.0 directly matches the evidence.
+S08-C02,supported,The decision to include the participant's data matches the evidence inclusion_decision 'Include'.
+S08-C03,supported,The consistency ratio of 0.0 and comparison to the threshold of 0.296 are directly supported by the evidence.
+S08-C04,supported,The classification as 'Positive Emotion' is directly stated in the evidence.
+S08-C05,supported,The negative affect score of 9.0 matches the evidence.
+S08-C06,supported,The positive affect score of 20.0 matches the evidence.
+S09-C01,supported,"US4 has a weight of 0.025796... (approx. 0.026), which is the lowest among all stories, matching the selected worst story."
+S09-C02,supported,"US7 has a weight of 0.279461... (approx. 0.279), which is the highest among all stories."
+S09-C03,supported,The evidence directly specifies selected_best_story as 'US7' and selected_worst_story as 'US4'.
+S10-C01,supported,The evidence explicitly lists US2 as the selected_best_story.
+S10-C02,supported,"US2 has a weight of approximately 0.05727, which is among the lowest calculated weights."
+S10-C03,supported,US2 (0.0572714256...) and US7 (0.0572714256...) share the lowest calculated weights in the dataset.
+S10-C04,supported,The evidence explicitly lists US7 as the selected_worst_story.
+S10-C05,supported,"US9 has a weight of approximately 0.1718, the second highest in the distribution."
+S10-C06,supported,"US5 has a weight of approximately 0.1289, the third highest in the distribution."
+S10-C07,supported,US1 has the highest calculated weight at approximately 0.2577 (rounded to 0.258).
+S10-C08,supported,Having the highest assigned weight (0.258) indicates US1 was prioritized as the most important overall.
+S10-C09,supported,US7's weight (0.0572714...) is practically identical to US2's weight (0.0572714...).
+S10-C10,supported,"US3 (0.103), US4 (0.086), US6 (0.064), and US8 (0.074) all fall within the range of approximately 0.064 to 0.103."
+S11-C01,supported,"In Negative Affect, US8 has a weight of 0.1584, which is the third highest among all user stories in the group."
+S11-C02,supported,"In All Accepted, the weights range relatively moderately between 0.0679 and 0.1580 without a single dominant outlier."
+S11-C03,contradicted,"In Positive Affect, US8 (0.1315) ranks second and US6 (0.1173) ranks third, so US7 is followed by US8 then US6, not US6 then US8."
+S11-C04,supported,"US7 has a weight of 0.2156 in Positive Affect, leading the next highest story (US8 at 0.1315) by over 0.084."
+S11-C05,supported,The participant count for All Accepted is explicitly 10.
+S11-C06,supported,"In Positive Affect, US7 has the highest weight at 0.2156."
+S11-C07,supported,"In All Accepted, the top three weights belong to US7 (0.1580), US1 (0.1471), and US8 (0.1423)."
+S11-C08,supported,US7's weight in Negative Affect (0.0714) is lower than in All Accepted (0.1580) and Positive Affect (0.2156).
+S11-C09,supported,The participant count for Positive Affect is explicitly 6.
+S11-C10,supported,All Accepted has a narrower spread of weights across top stories compared to the pronounced peaks in Positive and Negative Affect.
+S11-C11,supported,"In Negative Affect, US1 (0.2085) and US2 (0.1632) are the top two ranked stories and have higher weights than in the other two groups."
+S11-C12,supported,"In Positive Affect, US8 (0.1315) and US6 (0.1173) are the second and third highest weighted stories."
+S11-C13,supported,"In Negative Affect, US1 (0.2085) and US2 (0.1632) hold the highest and second highest weights."
+S11-C14,supported,The participant count for Negative Affect is explicitly 4.
+S12-C01,supported,"The affect difference is correctly stated as -6.0, matching the evidence."
+S12-C02,supported,"The inclusion decision is stated as included, matching 'Include' in the evidence."
+S12-C03,supported,"The consistency ratio of 0.1667 is a correctly rounded representation of 0.16666666666666666, and it is accurately described as below the threshold of 0.3662."
+S12-C04,supported,"The affect classification is reported as Negative Emotion, directly matching the evidence."
+S12-C05,supported,"The negative affect score is reported as 13.0, matching the evidence."
+S12-C06,supported,"The positive affect score is reported as 7.0, matching the evidence."
+S13-C01,supported,"In the Negative Affect group, US2 (0.163) and US8 (0.158) are the second and third highest weighted user stories, directly supporting the claim that they have relatively high weights."
+S13-C02,supported,"In the Negative Affect group, US1 has the highest weight at approximately 0.2085."
+S13-C03,supported,"In the Positive Affect group, US7 has the highest weight at approximately 0.2156."
+S13-C04,supported,The participant count for the Negative Affect group is recorded as 4.
+S13-C05,supported,"In the Positive Affect group, US8 (0.1315) and US6 (0.1173) are the two highest-weighted user stories after US7 (0.2156)."
+S13-C06,supported,"The weight distributions show substantial shifts between groups (e.g., US7 is 0.216 in Positive vs 0.071 in Negative; US1 is 0.106 in Positive vs 0.208 in Negative), supporting the descriptive characterization of noticeable differences."
+S13-C07,supported,"In both groups, US3 and US4 are among the lowest-weighted items (Positive: 0.0841 and 0.0691; Negative: 0.0643 and 0.0661)."
+S13-C08,supported,The participant count for the Positive Affect group is recorded as 6.
+S13-C09,supported,"In Negative Affect, US6 (0.0584) and US7 (0.0714) are both lower than in Positive Affect (0.1173 and 0.2156, respectively)."
+S14-C01,supported,The affect difference of 11.0 matches the evidence value of 11.0.
+S14-C02,supported,The inclusion decision in the evidence is 'Include'.
+S14-C03,supported,"The consistency ratio of 0.0 is below the threshold of 0.296, directly supported by the evidence."
+S14-C04,supported,The affect classification 'Positive Emotion' matches the evidence.
+S14-C05,supported,The negative affect score of 9.0 matches the evidence.
+S14-C06,supported,The positive affect score of 20.0 matches the evidence.
+S15-C01,contradicted,"US1 has a weight of approximately 0.031, but it is not the lowest calculated weight because US2 has a lower weight of approximately 0.017."
+S15-C02,supported,"US8 has a weight of 0.189814814814815, which rounds to 0.190 and is the highest among all user stories."
+S15-C03,supported,The evidence explicitly lists US1 as the selected_worst_story.
+S15-C04,supported,"US5 has the second-highest weight at 0.17283950617283955 (approximately 0.173), following US8."
+S15-C05,supported,"US7 has a weight of approximately 0.156, which is among the top tier of weights in the distribution."
+S15-C06,supported,The selected_worst_story in the evidence is US1.
+S15-C07,supported,The selected_best_story in the evidence is US7.
+S15-C08,supported,"US7 has a weight of 0.15586419753086442, which rounds to approximately 0.156."
+S15-C09,supported,Both US4 and US7 have weights of approximately 0.155864 (rounding to 0.156).
+S15-C10,supported,"US9 has a weight of 0.04629629629629632, which rounds to approximately 0.046 and is relatively low."
+S15-C11,supported,"US2 has a weight of 0.016975308641975304, which rounds to approximately 0.017 and is the lowest overall."
+S16-C01,supported,The evidence states inclusion_decision is 'Include'.
+S16-C02,supported,"The consistency ratio is approximately 0.1667 and the consistency threshold is 0.3662, matching the evidence."
+S16-C03,supported,"The affect difference is -6.0, directly matching the evidence."
+S16-C04,supported,"The affect classification is 'Negative Emotion', directly matching the evidence."
+S16-C05,unverifiable,The causal/methodological claim that consistent responses justify inclusion despite negative affect is not established by the reference evidence.
+S16-C06,unverifiable,"While the consistency ratio is below the threshold, asserting that judgments were 'reliable' goes beyond the provided factual metrics."
+S16-C07,supported,"The negative affect score is 13.0, matching the evidence."
+S16-C08,supported,"The positive affect score is 7.0, matching the evidence."
+S17-C01,supported,"US4 (0.178) and US3 (0.119) rank second and third highest overall, directly below US6 (0.291)."
+S17-C02,supported,All other user stories have weights between the maximum value of US6 (0.291) and the minimum value of US8 (0.025).
+S17-C03,supported,US8 has the minimum weight of approximately 0.0250.
+S17-C04,supported,US6 has the maximum weight of approximately 0.291.
+S18-C01,supported,The evidence lists inclusion_decision as 'Exclude'.
+S18-C02,supported,"The consistency ratio is 0.5 and the threshold is 0.3403, as stated in the evidence."
+S18-C03,supported,The affect difference is recorded as -9.0.
+S18-C04,supported,The affect classification is 'Negative Emotion' in the evidence.
+S18-C05,supported,"The consistency ratio (0.5) exceeds the consistency threshold (0.3403), aligning with the inclusion decision of 'Exclude'."
+S18-C06,supported,"Negative affect (15.0) is higher than positive affect (6.0), resulting in an affect difference of -9.0 and classification of 'Negative Emotion'."
+S18-C07,supported,The negative affect score is 15.0 in the evidence.
+S18-C08,supported,The positive affect score is 6.0 in the evidence.
+S19-C01,supported,"US2 (0.040) through US6 (0.100) fall between the lowest weight (US1 at 0.031) and the highest weights (0.177), representing moderate mid-tier weights."
+S19-C02,supported,US1 has the lowest weight (0.0307) in the distribution.
+S19-C03,supported,"US8 and US9 have a weight of approximately 0.177, which is tied for the highest weight in the dataset."
+S19-C04,supported,US1 is explicitly listed as the selected_worst_story in the evidence.
+S19-C05,supported,"US7, US8, and US9 all share the highest weight of 0.17665, making them the top-priority stories."
+S19-C06,supported,"US3, US4, US5, and US6 all share an identical weight of approximately 0.0998."
+S19-C07,supported,US8 and US9 share the exact same weight as US7 (0.176651).
+S19-C08,supported,US7 is explicitly recorded as the selected_best_story in the evidence.
+S20-C01,supported,The consistency ratio (~0.264) and threshold (0.3662) directly match the evidence values.
+S20-C02,supported,The affect classification 'Positive Emotion' is directly stated in the evidence.
+S20-C03,supported,The affect difference of 6.0 matches the evidence.
+S20-C04,unverifiable,"The claim makes an assertion about the participant's subjective feelings during the task, which goes beyond the recorded numerical scores."
+S20-C05,supported,The inclusion decision to include the participant's data directly matches the evidence.
+S20-C06,supported,The negative affect score of 9.0 matches the evidence.
+S20-C07,supported,The positive affect score of 15.0 matches the evidence.
+S21-C01,supported,The consistency ratio of 0.0833 and threshold of 0.3662 match the reference evidence.
+S21-C02,supported,The affect classification 'Positive Emotion' directly matches the reference evidence.
+S21-C03,supported,The affect difference of 6.0 matches the reference evidence.
+S21-C04,unverifiable,"The reference evidence records metrics and an inclusion decision, but does not explicitly establish a substantive judgment of data reliability."
+S21-C05,supported,The inclusion decision is 'Include' in the reference evidence.
+S21-C06,supported,The negative affect score of 13.0 matches the reference evidence.
+S21-C07,supported,The positive affect score of 19.0 matches the reference evidence.
+S22-C01,supported,US1 has the highest priority weight at approximately 0.3002 (0.3001725...).
+S22-C02,supported,No other user story shares the maximum weight of US1 or the minimum weight of US2.
+S22-C03,supported,US2 has the lowest priority weight at approximately 0.0242 (0.0241518...).
+S22-C04,supported,The evidence explicitly lists selected_worst_story as US2.
+S22-C05,supported,The evidence explicitly lists selected_best_story as US1.
+S23-C01,unverifiable,"The evidence records affect scores and a category label, but does not verify the participant's internal emotional experience during the task."
+S23-C02,supported,The evidence confirms the inclusion decision is 'Include'.
+S23-C03,supported,The affect difference is recorded as 2.0 in the evidence.
+S23-C04,supported,The consistency ratio of approximately 0.319 is below the recorded consistency threshold of 0.3662.
+S23-C05,supported,The affect classification is explicitly given as 'Positive Emotion'.
+S23-C06,supported,The positive affect score is directly recorded as 15.0.
+S23-C07,unverifiable,Claiming the participant's judgments were reliable goes beyond the recorded mathematical consistency ratio and threshold.
+S23-C08,supported,The negative affect score is directly recorded as 13.0.
+S23-C09,supported,The evidence indicates that the participant met the consistency criteria and their inclusion decision was 'Include'.
+S24-C01,supported,US2 has the unique maximum weight (0.3219) and US3 has the unique minimum weight (0.0264) among all user stories.
+S24-C02,supported,"US2 has the highest weight (0.3219495452205251, approximately 0.322) and US3 has the lowest weight (0.026428694010640106, approximately 0.026)."
+S24-C03,supported,The evidence explicitly states that selected_best_story is US2 and selected_worst_story is US3.
+S25-C01,supported,"US9 has the lowest weight of 0.02073562083436186 (~0.0207), and was selected as the worst story."
+S25-C02,supported,"US1 and US2 have virtually identical weights of approximately 0.234016 (~0.2340), which are the highest among all user stories."
+S25-C03,supported,The evidence lists selected_best_story as 'US2' and selected_worst_story as 'US9'.
+S26-C01,supported,"In the evidence, US5 is weighted 0.0957 by Negative Affect versus 0.0689 by Positive Affect, confirming that the negative-affect group weighted it more."
+S26-C02,supported,The participant count for the Negative_Affect group is directly recorded as 4.
+S26-C03,supported,"In the evidence, US3 is weighted 0.0841 by Positive Affect versus 0.0643 by Negative Affect, confirming the positive-affect group weighted it more."
+S26-C04,supported,"US1 weights are 0.2085 (Negative) versus 0.1062 (Positive), giving a difference of approximately 0.102."
+S26-C05,supported,The participant count for the Positive_Affect group is directly recorded as 6.
+S26-C06,supported,"The difference (Positive - Negative) for US1 is -0.1023, which is the most negative difference among all user stories."
+S26-C07,supported,"The difference (Positive - Negative) for US7 is +0.1442, which is the largest positive difference among all user stories."
+S26-C08,supported,"US8 is weighted 0.1584 by Negative Affect and 0.1315 by Positive Affect, confirming it is weighted more by the negative-affect group."
+S26-C09,supported,"US7 weights are 0.2156 (Positive) versus 0.0714 (Negative), giving a difference of approximately 0.144."
+S26-C10,supported,"The absolute differences for all remaining user stories (US2 through US6, US8, and US9) are all under 0.06, which are smaller than those of US7 (0.144) and US1 (0.102)."
+S26-C11,supported,"US9 is weighted 0.1140 by Negative Affect and 0.0916 by Positive Affect, confirming it is weighted more by the negative-affect group."
+S26-C12,supported,"US4 is weighted 0.0691 by Positive Affect and 0.0661 by Negative Affect, confirming it is weighted slightly more by the positive-affect group."
+S26-C13,supported,"US2 is weighted 0.1632 by Negative Affect and 0.1157 by Positive Affect, confirming it is weighted more by the negative-affect group."
+S26-C14,supported,"US6 is weighted 0.1173 by Positive Affect and 0.0584 by Negative Affect, confirming it is weighted more by the positive-affect group."
+S27-C01,supported,The All_Accepted group has a participant_count of 10.
+S27-C02,supported,The lowest weight in Positive_Affect is US5 at approximately 0.0689 (rounds to 0.069).
+S27-C03,supported,"In All_Accepted, US4 has the lowest weight (0.067886)."
+S27-C04,supported,"In All_Accepted, US7 has the highest weight at 0.15795 (approx. 0.158)."
+S27-C05,supported,"In Negative_Affect, the highest story is US1, which differs from US7 in the other two groups."
+S27-C06,supported,The Positive_Affect group has a participant_count of 6.
+S27-C07,supported,"In All_Accepted, US7 has the highest weight (0.15795)."
+S27-C08,supported,"In Negative_Affect, US1 has the highest weight (0.20847)."
+S27-C09,supported,"In Negative_Affect, US1 has a weight of approximately 0.208 (0.20847)."
+S27-C10,supported,"The lowest-weight stories are indeed US4 (All_Accepted), US5 (Positive_Affect), and US6 (Negative_Affect), differing across all three groups."
+S27-C11,supported,"In Positive_Affect, US5 has the lowest weight (0.06887)."
+S27-C12,supported,"In Negative_Affect, US6 has the lowest weight of approximately 0.058 (0.05838)."
+S27-C13,supported,"In Positive_Affect, US7 has the highest weight (0.21563)."
+S27-C14,supported,"In Negative_Affect, US6 has the lowest weight (0.05838)."
+S27-C15,supported,"In Positive_Affect, US7 has a weight of approximately 0.216 (0.21563)."
+S27-C16,supported,"In All_Accepted, US4 has a weight of approximately 0.068 (0.06789)."
+S27-C17,supported,The Negative_Affect group has a participant_count of 4.
+S27-C18,supported,US7 is the highest-weight story in both All_Accepted and Positive_Affect.
+S28-C01,supported,The calculated affect difference of 2.0 matches the evidence.
+S28-C02,supported,The inclusion decision ('included in the analysis') matches the evidence ('Include').
+S28-C03,supported,"The consistency ratio (0.3194), threshold (0.3662), and the comparison (below threshold / acceptable) are fully supported by the evidence."
+S28-C04,supported,The affect classification 'Positive Emotion' is directly stated in the evidence.
+S28-C05,supported,The negative affect score of 13.0 matches the evidence.
+S28-C06,supported,The positive affect score of 15.0 matches the evidence.
+S29-C01,supported,"The affect difference is correctly stated as -1.0, matching the evidence."
+S29-C02,supported,"The inclusion decision is stated as included in the analysis, matching the evidence value of 'Include'."
+S29-C03,supported,"The consistency ratio is correctly rounded to 0.1667 and compared as below the threshold of 0.3662, which matches the evidence."
+S29-C04,supported,"The affect classification is reported as Negative Emotion, which matches the evidence."
+S29-C05,supported,"The negative affect score is reported as 9.0, matching the evidence."
+S29-C06,supported,"The positive affect score is reported as 8.0, matching the evidence."
+S30-C01,supported,The affect difference of 6.0 directly matches the affect_difference in the evidence.
+S30-C02,supported,The inclusion decision matches the evidence ('Include').
+S30-C03,supported,"The consistency ratio of 0.0833 is below the threshold of 0.3662, exactly matching the evidence."
+S30-C04,supported,The classification 'Positive Emotion' directly matches affect_classification in the evidence.
+S30-C05,supported,The negative affect score of 13.0 matches negative_affect in the evidence.
+S30-C06,supported,The positive affect score of 19.0 matches positive_affect in the evidence.

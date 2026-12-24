@@ -1,0 +1,3 @@
+Criterion,Total pairs,Evaluable pairs,Non-evaluable pairs,E1 correct,E1 accuracy (%),E2 correct,E2 accuracy (%),Case-weighted difference (pp),95% CI lower (pp),95% CI upper (pp),p-value
+Strict,78,75,3,26,34.666666666666664,58,77.33333333333333,39.103,19.047,59.158,< .001
+Rounding-aware,78,75,3,72,96.0,75,100.0,3.846,-1.963,9.655,0.185

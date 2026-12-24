@@ -1,0 +1,6 @@
+configuration,decimals,n,strict_pass
+E1,3,11,0
+E1,<=2,23,0
+E1,no weights,2,0
+E2,3,15,1
+E2,>=4,21,21

@@ -1,0 +1,51 @@
+run_id,task,first_attempt_error,first_finish_reason,correction_attempted,final_passed
+E2ID_T1_P1_R1,T1,,stop,False,True
+E2ID_T1_P2_R1,T1,,stop,False,True
+E2ID_T1_P3_R1,T1,,stop,False,True
+E2ID_T1_P4_R1,T1,,stop,False,True
+E2ID_T1_P5_R1,T1,,stop,False,True
+E2ID_T1_P6_R1,T1,,stop,False,True
+E2ID_T1_P7_R1,T1,,stop,False,True
+E2ID_T1_P8_R1,T1,,stop,False,True
+E2ID_T1_P9_R1,T1,,stop,False,True
+E2ID_T1_P10_R1,T1,,stop,False,True
+E2ID_T1_P11_R1,T1,,stop,False,True
+E2ID_T1_P12_R1,T1,,stop,False,True
+E2ID_T2_P1_R1,T2,,stop,False,True
+E2ID_T2_P2_R1,T2,,stop,False,True
+E2ID_T2_P3_R1,T2,,stop,False,True
+E2ID_T2_P4_R1,T2,,stop,False,True
+E2ID_T2_P5_R1,T2,,stop,False,True
+E2ID_T2_P6_R1,T2,,stop,False,True
+E2ID_T2_P7_R1,T2,,stop,False,True
+E2ID_T2_P8_R1,T2,,stop,False,True
+E2ID_T2_P9_R1,T2,,stop,False,True
+E2ID_T2_P10_R1,T2,,stop,False,True
+E2ID_T2_P11_R1,T2,,stop,False,True
+E2ID_T2_P12_R1,T2,,stop,False,True
+M2_E2_T1_P1_R1,T1,,stop,False,True
+M2_E2_T1_P2_R1,T1,,stop,False,True
+M2_E2_T1_P3_R1,T1,,stop,False,True
+M2_E2_T1_P4_R1,T1,"JSON parse error: Expecting ',' delimiter: line 4 column 30 ",length,True,True
+M2_E2_T1_P5_R1,T1,,stop,False,True
+M2_E2_T1_P6_R1,T1,,stop,False,True
+M2_E2_T1_P7_R1,T1,,stop,False,True
+M2_E2_T1_P8_R1,T1,,stop,False,True
+M2_E2_T1_P9_R1,T1,,stop,False,True
+M2_E2_T1_P10_R1,T1,,stop,False,True
+M2_E2_T1_P11_R1,T1,,stop,False,True
+M2_E2_T1_P12_R1,T1,,stop,False,True
+M2_E2_T2_P1_R1,T2,"JSON parse error: Expecting ',' delimiter: line 12 column 36",length,True,True
+M2_E2_T2_P2_R1,T2,,stop,False,True
+M2_E2_T2_P3_R1,T2,,stop,False,True
+M2_E2_T2_P4_R1,T2,"JSON parse error: Expecting ',' delimiter: line 4 column 24 ",length,True,True
+M2_E2_T2_P5_R1,T2,"JSON parse error: Expecting ',' delimiter: line 6 column 25 ",length,True,True
+M2_E2_T2_P6_R1,T2,"JSON parse error: Expecting ',' delimiter: line 4 column 24 ",length,True,True
+M2_E2_T2_P7_R1,T2,,stop,False,True
+M2_E2_T2_P8_R1,T2,"JSON parse error: Expecting ',' delimiter: line 4 column 24 ",length,True,True
+M2_E2_T2_P9_R1,T2,"JSON parse error: Expecting ',' delimiter: line 5 column 25 ",length,True,True
+M2_E2_T2_P10_R1,T2,"JSON parse error: Expecting ',' delimiter: line 17 column 34",length,True,True
+M2_E2_T2_P11_R1,T2,"JSON parse error: Expecting ',' delimiter: line 9 column 32 ",length,True,True
+M2_E2_T2_P12_R1,T2,,stop,False,True
+M2_E2_T3_Aggregated_R1,T3,"JSON parse error: Expecting ',' delimiter: line 1 column 603",length,True,True
+M2_E2_T4_Comparison_R1,T4,,stop,False,True

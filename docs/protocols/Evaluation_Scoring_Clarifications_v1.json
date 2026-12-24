@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "completeness_numeric_values": "A required numerical fact receives completeness credit when correctly reported at its displayed precision, including appropriate rounding.",
+  "numerical_accuracy_primary": "Apply the original absolute tolerance of 0.0001.",
+  "numerical_accuracy_sensitivity": "Separately assess whether the reference value rounds to the reported numerical precision.",
+  "factual_faithfulness": "Evaluate supported, contradicted, and unverifiable factual claims separately from completeness.",
+  "status": "Clarification established before full scoring"
+}

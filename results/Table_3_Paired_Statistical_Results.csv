@@ -1,0 +1,10 @@
+Metric,Cases,Mean Difference (E2−E1),95% CI,Unit,p-value,Cohen's dz
+NA — Strict,26,39.1,"[+19.05, +59.16]",percentage points,p < .001,0.79
+NA — Rounding-aware,26,3.85,"[-1.96, +9.66]",percentage points,p = 0.185,0.27
+EC — Primary,26,-5.5,"[-13.33, +2.32]",percentage points,p = 0.160,-0.28
+EC — Substantive,26,7.1,"[+0.30, +13.91]",percentage points,p = 0.041,0.42
+EF,26,8.11,"[+5.05, +11.16]",percentage points,p < .001,1.07
+UCR,26,-8.11,"[-11.16, -5.05]",percentage points,p < .001,-1.07
+Flesch Reading Ease (FRE),26,0.01,"[-2.72, +2.74]",FRE points,p = 0.994,0.0
+Flesch–Kincaid Grade Level (FKGL),26,-0.84,"[-1.31, -0.37]",Grade levels,p = 0.001,-0.72
+Explanation Length (Words),26,-36.21,"[-41.38, -31.03]",Words,p < .001,-2.82

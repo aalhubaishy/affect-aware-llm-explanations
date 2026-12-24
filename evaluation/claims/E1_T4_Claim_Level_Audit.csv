@@ -1,0 +1,36 @@
+claim_number,run_id,sentence_id,atomic_claim,final_status,adjudication_note,eligible_for_primary_scoring
+1,E1_T4_Comparison_R1,S01,The two affect groups show differences in prioritization,EXCLUDED,Generic introductory comparison,False
+2,E1_T4_Comparison_R1,S01,The differences are described as noticeable,SUPPORTED,Numerical differences support the descriptive term 'noticeable'; this does not imply statistical significance.,True
+3,E1_T4_Comparison_R1,S02,Positive Affect contains six participants,SUPPORTED,Positive Affect group contains six participants.,True
+4,E1_T4_Comparison_R1,S02,"US7 has the highest Positive Affect weight, approximately 0.216",SUPPORTED,"US7 has the highest Positive Affect weight, approximately 0.216.",True
+5,E1_T4_Comparison_R1,S02,US6 and US8 follow US7 in Positive Affect,SUPPORTED,US7 ranks first; US8 and US6 rank second and third.,True
+6,E1_T4_Comparison_R1,S03,Negative Affect contains four participants,SUPPORTED,Negative Affect group contains four participants.,True
+7,E1_T4_Comparison_R1,S03,"US1 has the highest Negative Affect weight, approximately 0.208",SUPPORTED,"US1 has the highest Negative Affect weight, approximately 0.208.",True
+8,E1_T4_Comparison_R1,S03,US2 and US8 have relatively high Negative Affect weights,SUPPORTED,US2 and US8 have relatively high Negative Affect weights.,True
+9,E1_T4_Comparison_R1,S04,US3 and US4 have lower weights in both groups,SUPPORTED,US3 and US4 have relatively low weights in both groups.,True
+10,E1_T4_Comparison_R1,S04,Negative Affect assigns lower weights to US6 and US7 than Positive Affect,SUPPORTED,Negative Affect weights for US6 and US7 are lower.,True
+11,E1_T4_Comparison_R1,S05,The two groups exhibit distinct prioritization patterns,EXCLUDED,Generic conclusion; substantive comparisons evaluated separately,False
+12,E1_T4_Comparison_R2,S01,The two affect groups differ in their story weights,EXCLUDED,Generic introductory comparison,False
+13,E1_T4_Comparison_R2,S02,Positive Affect contains six participants,SUPPORTED,Positive Affect group contains six participants.,True
+14,E1_T4_Comparison_R2,S02,"US7 has the highest Positive Affect weight, approximately 0.216",SUPPORTED,US7 has the highest Positive Affect weight.,True
+15,E1_T4_Comparison_R2,S02,US7 is described as the most important story for Positive Affect,EXCLUDED,Duplicates the highest-priority claim within R2,False
+16,E1_T4_Comparison_R2,S03,Positive Affect gives relatively high weights to US6 and US8,SUPPORTED,US6 and US8 have relatively high Positive Affect weights.,True
+17,E1_T4_Comparison_R2,S04,Negative Affect contains four participants,SUPPORTED,Negative Affect group contains four participants.,True
+18,E1_T4_Comparison_R2,S04,"US1 has the highest Negative Affect weight, approximately 0.208",SUPPORTED,US1 has the highest Negative Affect weight.,True
+19,E1_T4_Comparison_R2,S04,Negative Affect also prioritizes US2 and US8,SUPPORTED,US2 and US8 are among the higher-weighted Negative Affect stories.,True
+20,E1_T4_Comparison_R2,S05,Negative Affect gives US7 less weight than Positive Affect,SUPPORTED,Negative Affect assigns US7 a lower weight than Positive Affect.,True
+21,E1_T4_Comparison_R2,S06,The groups have different prioritization patterns,EXCLUDED,Generic conclusion; substantive comparisons evaluated separately,False
+22,E1_T4_Comparison_R2,S06,The differences are associated with the groups' affect classifications,EXCLUDED,Extracted interpretation rather than a distinct factual assertion,False
+23,E1_T4_Comparison_R3,S01,The two affect groups differ in user-story weights,EXCLUDED,Generic introductory comparison,False
+24,E1_T4_Comparison_R3,S02,"US7 has the highest Positive Affect weight, approximately 0.216",SUPPORTED,US7 has the highest Positive Affect weight.,True
+25,E1_T4_Comparison_R3,S02,US7 has a Negative Affect weight of approximately 0.071,SUPPORTED,US7 has a Negative Affect weight of approximately 0.071.,True
+26,E1_T4_Comparison_R3,S02,US7 has substantially different weights between the groups,SUPPORTED,"US7's between-group difference is 0.144195; 'substantially' is a descriptive, not statistical, characterization.",True
+27,E1_T4_Comparison_R3,S03,"US1 has the highest Negative Affect weight, approximately 0.208",SUPPORTED,US1 has the highest Negative Affect weight.,True
+28,E1_T4_Comparison_R3,S03,Positive Affect assigns US1 a weight of approximately 0.106,SUPPORTED,Positive Affect assigns US1 a weight of approximately 0.106.,True
+29,E1_T4_Comparison_R3,S03,Negative Affect assigns US1 a higher weight than Positive Affect,SUPPORTED,Negative Affect assigns US1 a higher weight than Positive Affect.,True
+30,E1_T4_Comparison_R3,S04,Negative Affect assigns US2 a weight of approximately 0.163,SUPPORTED,Negative Affect assigns US2 a weight of approximately 0.163.,True
+31,E1_T4_Comparison_R3,S04,Negative Affect assigns US8 a weight of approximately 0.158,SUPPORTED,Negative Affect assigns US8 a weight of approximately 0.158.,True
+32,E1_T4_Comparison_R3,S04,Negative Affect assigns higher weights to US2 and US8 than Positive Affect,SUPPORTED,Negative Affect weights for US2 and US8 exceed Positive Affect.,True
+33,E1_T4_Comparison_R3,S05,Positive Affect emphasizes US7 and US6 more than Negative Affect,SUPPORTED,Positive Affect weights for US7 and US6 exceed Negative Affect.,True
+34,E1_T4_Comparison_R3,S05,"Negative Affect places higher priority on US1, US2, and US8",SUPPORTED,"Negative Affect weights for US1, US2, and US8 exceed Positive Affect.",True
+35,E1_T4_Comparison_R3,S06,The groups distribute priorities differently across user stories,EXCLUDED,Generic conclusion; substantive comparisons evaluated separately,False

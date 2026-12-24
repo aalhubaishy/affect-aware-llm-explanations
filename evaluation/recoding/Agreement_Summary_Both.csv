@@ -1,0 +1,5 @@
+comparison,scheme,n_claims,percent_agreement,cohen_kappa,kappa_ci_low,kappa_ci_high,pabak,gwet_ac1
+Author re-coding vs original,four categories,218,93.578,0.463,0.234,0.659,0.914,0.933
+Author re-coding vs original,supported vs not,218,94.954,0.568,0.312,0.772,0.899,0.943
+Gemini vs original,four categories,218,94.954,0.59,0.338,0.782,0.933,0.947
+Gemini vs original,supported vs not,218,95.413,0.62,0.359,0.809,0.908,0.948

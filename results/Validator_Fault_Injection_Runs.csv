@@ -1,0 +1,808 @@
+run_id,task,family,mutation,detected,failed_checks
+E2_T1_P1_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P1_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P1_R1,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P1_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P1_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P1_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P1_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P1_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P1_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P1_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P1_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P1_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P1_R2,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P1_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P1_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P1_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P1_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P1_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P1_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P1_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P1_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P1_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P1_R3,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P1_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P1_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P1_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P1_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P1_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P1_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P1_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P2_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P2_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P2_R1,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P2_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P2_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P2_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P2_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P2_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P2_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P2_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P2_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P2_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P2_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P2_R2,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P2_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P2_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P2_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P2_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P2_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P2_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P2_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P2_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P2_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P2_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P2_R3,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P2_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P2_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P2_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P2_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P2_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P2_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P2_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P2_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P3_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P3_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P3_R1,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P3_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P3_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P3_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P3_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P3_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P3_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P3_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P3_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P3_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P3_R2,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P3_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P3_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P3_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P3_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P3_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P3_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P3_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P3_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P3_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P3_R3,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P3_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P3_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P3_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P3_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P3_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P3_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P3_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P4_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P4_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P4_R1,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P4_R1,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P4_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P4_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P4_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P4_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P4_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P4_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P4_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P4_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P4_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P4_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P4_R2,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P4_R2,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P4_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P4_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P4_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P4_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P4_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P4_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P4_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P4_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P4_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P4_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P4_R3,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P4_R3,T1,field,field: selected best reported as highest-weighted,True,highest_weighted_stories
+E2_T1_P4_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P4_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P4_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P4_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P4_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P4_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P4_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P4_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P5_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P5_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P5_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P5_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P5_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P5_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P5_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P5_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P5_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P5_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P5_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P5_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P5_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P5_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P5_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P5_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P5_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P5_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P5_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P5_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P5_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P5_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P5_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P5_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P5_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P5_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P5_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P5_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P5_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P5_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P6_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P6_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P6_R1,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P6_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P6_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P6_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P6_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P6_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P6_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P6_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P6_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P6_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P6_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P6_R2,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P6_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P6_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P6_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P6_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P6_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P6_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P6_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P6_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P6_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P6_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P6_R3,T1,field,field: selected worst reported as lowest-weighted,True,lowest_weighted_stories
+E2_T1_P6_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P6_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P6_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P6_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P6_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P6_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P6_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P6_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P7_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P7_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P7_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P7_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P7_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P7_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P7_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P7_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P7_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P7_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P7_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P7_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P7_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P7_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P7_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P7_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P7_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P7_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P7_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P7_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P7_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P7_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P7_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P7_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P7_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P7_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P7_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P7_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P7_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P7_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P8_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P8_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P8_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P8_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P8_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P8_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P8_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P8_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P8_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P8_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P8_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P8_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P8_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P8_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P8_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P8_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P8_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P8_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P8_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P8_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P8_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P8_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P8_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P8_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P8_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P8_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P8_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P8_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P8_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P8_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P9_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P9_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P9_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P9_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P9_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P9_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P9_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P9_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P9_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P9_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P9_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P9_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P9_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P9_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P9_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P9_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P9_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P9_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P9_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P9_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P9_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P9_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P9_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P9_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P9_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P9_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P9_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P9_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P9_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P9_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P10_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P10_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P10_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P10_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P10_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P10_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P10_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P10_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P10_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P10_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P10_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P10_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P10_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P10_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P10_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P10_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P10_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P10_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P10_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P10_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P10_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P10_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P10_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P10_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P10_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P10_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P10_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P10_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P10_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P10_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P11_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P11_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P11_R1,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P11_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P11_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P11_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P11_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P11_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P11_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P11_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P11_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P11_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P11_R2,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P11_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P11_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P11_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P11_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P11_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P11_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P11_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P11_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P11_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P11_R3,T1,field,field: non-tied story added to highest,True,highest_weighted_stories
+E2_T1_P11_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P11_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P11_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P11_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P11_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P11_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P11_R3,T1,prose,prose: first story code replaced,False,
+E2_T1_P12_R1,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P12_R1,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P12_R1,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P12_R1,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P12_R1,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P12_R1,T1,control,control: highest weight +0.00005,False,
+E2_T1_P12_R1,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P12_R1,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P12_R1,T1,prose,prose: first decimal value changed,False,
+E2_T1_P12_R1,T1,prose,prose: first story code replaced,False,
+E2_T1_P12_R2,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P12_R2,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P12_R2,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P12_R2,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P12_R2,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P12_R2,T1,control,control: highest weight +0.00005,False,
+E2_T1_P12_R2,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P12_R2,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P12_R2,T1,prose,prose: first decimal value changed,False,
+E2_T1_P12_R2,T1,prose,prose: first story code replaced,False,
+E2_T1_P12_R3,T1,field,field: selected best story replaced,True,selected_best_story
+E2_T1_P12_R3,T1,field,field: selected worst story replaced,True,selected_worst_story
+E2_T1_P12_R3,T1,field,field: tied highest story omitted,True,highest_weighted_stories
+E2_T1_P12_R3,T1,field,field: highest weight +5%,True,highest_weight
+E2_T1_P12_R3,T1,field,field: lowest weight -5%,True,lowest_weight
+E2_T1_P12_R3,T1,control,control: highest weight +0.00005,False,
+E2_T1_P12_R3,T1,control,control: weights rounded to 4 d.p.,False,
+E2_T1_P12_R3,T1,prose,prose: unsupported interpretation added,False,
+E2_T1_P12_R3,T1,prose,prose: first decimal value changed,False,
+E2_T1_P12_R3,T1,prose,prose: first story code replaced,False,
+E2_T2_P1_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P1_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P1_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P1_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P1_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P1_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P1_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P1_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P1_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P1_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P1_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P1_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P1_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P1_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P1_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P1_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P1_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P1_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P1_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P1_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P1_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P1_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P1_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P1_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P1_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P1_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P1_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P1_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P1_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P1_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P2_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P2_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P2_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P2_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P2_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P2_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P2_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P2_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P2_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P2_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P2_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P2_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P2_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P2_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P2_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P2_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P2_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P2_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P2_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P2_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P2_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P2_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P2_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P2_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P2_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P2_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P2_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P2_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P2_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P2_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P3_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P3_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P3_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P3_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P3_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P3_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P3_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P3_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P3_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P3_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P3_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P3_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P3_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P3_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P3_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P3_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P3_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P3_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P3_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P3_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P3_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P3_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P3_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P3_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P3_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P3_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P3_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P3_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P3_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P3_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P4_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P4_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P4_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P4_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P4_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P4_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P4_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P4_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P4_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P4_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P4_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P4_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P4_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P4_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P4_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P4_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P4_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P4_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P4_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P4_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P4_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P4_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P4_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P4_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P4_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P4_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P4_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P4_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P4_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P4_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P5_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P5_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P5_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P5_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P5_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P5_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P5_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P5_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P5_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P5_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P5_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P5_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P5_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P5_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P5_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P5_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P5_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P5_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P5_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P5_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P5_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P5_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P5_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P5_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P5_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P5_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P5_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P5_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P5_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P5_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P6_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P6_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P6_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P6_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P6_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P6_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P6_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P6_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P6_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P6_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P6_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P6_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P6_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P6_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P6_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P6_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P6_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P6_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P6_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P6_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P6_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P6_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P6_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P6_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P6_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P6_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P6_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P6_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P6_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P6_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P7_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P7_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P7_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P7_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P7_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P7_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P7_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P7_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P7_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P7_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P7_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P7_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P7_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P7_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P7_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P7_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P7_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P7_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P7_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P7_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P7_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P7_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P7_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P7_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P7_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P7_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P7_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P7_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P7_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P7_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P8_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P8_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P8_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P8_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P8_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P8_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P8_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P8_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P8_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P8_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P8_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P8_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P8_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P8_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P8_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P8_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P8_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P8_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P8_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P8_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P8_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P8_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P8_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P8_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P8_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P8_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P8_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P8_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P8_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P8_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P9_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P9_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P9_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P9_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P9_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P9_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P9_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P9_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P9_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P9_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P9_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P9_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P9_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P9_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P9_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P9_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P9_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P9_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P9_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P9_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P9_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P9_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P9_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P9_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P9_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P9_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P9_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P9_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P9_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P9_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P10_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P10_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P10_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P10_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P10_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P10_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P10_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P10_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P10_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P10_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P10_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P10_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P10_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P10_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P10_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P10_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P10_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P10_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P10_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P10_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P10_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P10_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P10_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P10_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P10_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P10_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P10_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P10_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P10_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P10_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P11_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P11_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P11_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P11_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P11_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P11_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P11_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P11_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P11_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P11_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P11_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P11_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P11_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P11_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P11_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P11_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P11_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P11_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P11_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P11_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P11_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P11_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P11_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P11_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P11_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P11_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P11_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P11_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P11_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P11_R3,T2,prose,prose: first decimal value changed,False,
+E2_T2_P12_R1,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P12_R1,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P12_R1,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P12_R1,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P12_R1,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P12_R1,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P12_R1,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P12_R1,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P12_R1,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P12_R1,T2,prose,prose: first decimal value changed,False,
+E2_T2_P12_R2,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P12_R2,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P12_R2,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P12_R2,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P12_R2,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P12_R2,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P12_R2,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P12_R2,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P12_R2,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P12_R2,T2,prose,prose: first decimal value changed,False,
+E2_T2_P12_R3,T2,field,field: positive affect +1,True,positive_affect
+E2_T2_P12_R3,T2,field,field: negative affect +1,True,negative_affect
+E2_T2_P12_R3,T2,field,field: affect difference sign reversed,True,affect_difference
+E2_T2_P12_R3,T2,field,field: affect classification reversed,True,affect_classification
+E2_T2_P12_R3,T2,field,field: consistency ratio +0.05,True,consistency_ratio
+E2_T2_P12_R3,T2,field,field: consistency threshold -0.05,True,consistency_threshold
+E2_T2_P12_R3,T2,field,field: inclusion decision reversed,True,inclusion_decision
+E2_T2_P12_R3,T2,control,control: consistency ratio +0.00005,False,
+E2_T2_P12_R3,T2,prose,prose: unsupported interpretation added,False,
+E2_T2_P12_R3,T2,prose,prose: first decimal value changed,False,
+E2_T3_Aggregated_R1,T3,field,field: All_Accepted group size -1,True,All_Accepted.participant_count
+E2_T3_Aggregated_R1,T3,field,field: All_Accepted highest story replaced,True,All_Accepted.highest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: All_Accepted lowest story replaced,True,All_Accepted.lowest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: All_Accepted highest weight +5%,True,All_Accepted.highest_weight
+E2_T3_Aggregated_R1,T3,field,field: Positive_Affect group size -1,True,Positive_Affect.participant_count
+E2_T3_Aggregated_R1,T3,field,field: Positive_Affect highest story replaced,True,Positive_Affect.highest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: Positive_Affect lowest story replaced,True,Positive_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: Positive_Affect highest weight +5%,True,Positive_Affect.highest_weight
+E2_T3_Aggregated_R1,T3,field,field: Negative_Affect group size -1,True,Negative_Affect.participant_count
+E2_T3_Aggregated_R1,T3,field,field: Negative_Affect highest story replaced,True,Negative_Affect.highest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: Negative_Affect lowest story replaced,True,Negative_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R1,T3,field,field: Negative_Affect highest weight +5%,True,Negative_Affect.highest_weight
+E2_T3_Aggregated_R1,T3,control,control: All_Accepted highest weight +0.00005,False,
+E2_T3_Aggregated_R1,T3,prose,prose: unsupported interpretation added,False,
+E2_T3_Aggregated_R1,T3,prose,prose: first decimal value changed,False,
+E2_T3_Aggregated_R1,T3,prose,prose: first story code replaced,False,
+E2_T3_Aggregated_R2,T3,field,field: All_Accepted group size -1,True,All_Accepted.participant_count
+E2_T3_Aggregated_R2,T3,field,field: All_Accepted highest story replaced,True,All_Accepted.highest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: All_Accepted lowest story replaced,True,All_Accepted.lowest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: All_Accepted highest weight +5%,True,All_Accepted.highest_weight
+E2_T3_Aggregated_R2,T3,field,field: Positive_Affect group size -1,True,Positive_Affect.participant_count
+E2_T3_Aggregated_R2,T3,field,field: Positive_Affect highest story replaced,True,Positive_Affect.highest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: Positive_Affect lowest story replaced,True,Positive_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: Positive_Affect highest weight +5%,True,Positive_Affect.highest_weight
+E2_T3_Aggregated_R2,T3,field,field: Negative_Affect group size -1,True,Negative_Affect.participant_count
+E2_T3_Aggregated_R2,T3,field,field: Negative_Affect highest story replaced,True,Negative_Affect.highest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: Negative_Affect lowest story replaced,True,Negative_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R2,T3,field,field: Negative_Affect highest weight +5%,True,Negative_Affect.highest_weight
+E2_T3_Aggregated_R2,T3,control,control: All_Accepted highest weight +0.00005,False,
+E2_T3_Aggregated_R2,T3,prose,prose: unsupported interpretation added,False,
+E2_T3_Aggregated_R2,T3,prose,prose: first decimal value changed,False,
+E2_T3_Aggregated_R2,T3,prose,prose: first story code replaced,False,
+E2_T3_Aggregated_R3,T3,field,field: All_Accepted group size -1,True,All_Accepted.participant_count
+E2_T3_Aggregated_R3,T3,field,field: All_Accepted highest story replaced,True,All_Accepted.highest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: All_Accepted lowest story replaced,True,All_Accepted.lowest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: All_Accepted highest weight +5%,True,All_Accepted.highest_weight
+E2_T3_Aggregated_R3,T3,field,field: Positive_Affect group size -1,True,Positive_Affect.participant_count
+E2_T3_Aggregated_R3,T3,field,field: Positive_Affect highest story replaced,True,Positive_Affect.highest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: Positive_Affect lowest story replaced,True,Positive_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: Positive_Affect highest weight +5%,True,Positive_Affect.highest_weight
+E2_T3_Aggregated_R3,T3,field,field: Negative_Affect group size -1,True,Negative_Affect.participant_count
+E2_T3_Aggregated_R3,T3,field,field: Negative_Affect highest story replaced,True,Negative_Affect.highest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: Negative_Affect lowest story replaced,True,Negative_Affect.lowest_weighted_stories
+E2_T3_Aggregated_R3,T3,field,field: Negative_Affect highest weight +5%,True,Negative_Affect.highest_weight
+E2_T3_Aggregated_R3,T3,control,control: All_Accepted highest weight +0.00005,False,
+E2_T3_Aggregated_R3,T3,prose,prose: unsupported interpretation added,False,
+E2_T3_Aggregated_R3,T3,prose,prose: first decimal value changed,False,
+E2_T3_Aggregated_R3,T3,prose,prose: first story code replaced,False,
+E2_T4_Comparison_R1,T4,field,field: group sizes swapped,True,positive_affect_group_size;negative_affect_group_size
+E2_T4_Comparison_R1,T4,field,field: direction of largest difference reversed,True,weight_difference.US7
+E2_T4_Comparison_R1,T4,field,field: smallest difference +0.01,True,weight_difference.US4
+E2_T4_Comparison_R1,T4,field,field: largest positive story replaced,True,largest_positive_difference_story
+E2_T4_Comparison_R1,T4,field,field: largest negative story replaced,True,largest_negative_difference_story
+E2_T4_Comparison_R1,T4,control,control: one difference +0.00005,False,
+E2_T4_Comparison_R1,T4,prose,prose: unsupported interpretation added,False,
+E2_T4_Comparison_R1,T4,prose,prose: first decimal value changed,False,
+E2_T4_Comparison_R1,T4,prose,prose: first story code replaced,False,
+E2_T4_Comparison_R2,T4,field,field: group sizes swapped,True,positive_affect_group_size;negative_affect_group_size
+E2_T4_Comparison_R2,T4,field,field: direction of largest difference reversed,True,weight_difference.US7
+E2_T4_Comparison_R2,T4,field,field: smallest difference +0.01,True,weight_difference.US4
+E2_T4_Comparison_R2,T4,field,field: largest positive story replaced,True,largest_positive_difference_story
+E2_T4_Comparison_R2,T4,field,field: largest negative story replaced,True,largest_negative_difference_story
+E2_T4_Comparison_R2,T4,control,control: one difference +0.00005,False,
+E2_T4_Comparison_R2,T4,prose,prose: unsupported interpretation added,False,
+E2_T4_Comparison_R2,T4,prose,prose: first decimal value changed,False,
+E2_T4_Comparison_R2,T4,prose,prose: first story code replaced,False,
+E2_T4_Comparison_R3,T4,field,field: group sizes swapped,True,positive_affect_group_size;negative_affect_group_size
+E2_T4_Comparison_R3,T4,field,field: direction of largest difference reversed,True,weight_difference.US7
+E2_T4_Comparison_R3,T4,field,field: smallest difference +0.01,True,weight_difference.US4
+E2_T4_Comparison_R3,T4,field,field: largest positive story replaced,True,largest_positive_difference_story
+E2_T4_Comparison_R3,T4,field,field: largest negative story replaced,True,largest_negative_difference_story
+E2_T4_Comparison_R3,T4,control,control: one difference +0.00005,False,
+E2_T4_Comparison_R3,T4,prose,prose: unsupported interpretation added,False,
+E2_T4_Comparison_R3,T4,prose,prose: first decimal value changed,False,
+E2_T4_Comparison_R3,T4,prose,prose: first story code replaced,False,

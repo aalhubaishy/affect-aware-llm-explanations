@@ -1,0 +1,25 @@
+run_id,case_id,repetition,original_explanation,audited_core_claims,core_claim_count,additional_claims_identified,additional_claims_text,review_notes,provisional_decision,decision_rationale,e1_harmonization_status,final_decision
+E2_T2_P3_R3,T2_P3,3,"The participant's positive affect score is 15.0 and their negative affect score is 14.0, resulting in an affect difference of 1.0. This difference classifies their overall affect as 'Positive Emotion'. Their Best-Worst Method consistency ratio is 0.1667, which is below the consistency threshold of 0.2683. Because the consistency ratio is within the acceptable threshold, the participant's data is considered consistent and therefore included in the analysis.","affect_classification: Affect classification
+affect_difference: Affect difference
+consistency: BWM consistency ratio and threshold comparison
+inclusion: Inclusion/exclusion decision
+negative_affect: Negative affect score
+positive_affect: Positive affect score",6,REVIEW_INTERPRETATION,"""overall affect as Positive Emotion""",Potentially broader than score-derived label; check E1 treatment.,PROVISIONAL_REDUNDANT,Operational affect classification already scored.,PENDING,PENDING
+E2_T2_P5_R2,T2_P5,2,"The participant showed a positive affect score of 19.0 and a negative affect score of 13.0, resulting in an affect difference of 6.0, which classifies their emotional state as Positive Emotion. Their Best-Worst Method consistency ratio is 0.0833, which is below the threshold of 0.3662, indicating acceptable consistency in their judgments. Therefore, the participant's data was included in the analysis.","affect_classification: Affect classification
+affect_difference: Affect difference
+consistency: BWM consistency ratio and threshold comparison
+inclusion: Inclusion/exclusion decision
+negative_affect: Negative affect score
+positive_affect: Positive affect score",6,REVIEW_INTERPRETATION,"""emotional state as Positive Emotion""",May imply psychological state rather than operational score-based label; check consistent E1 rule.,PROVISIONAL_REDUNDANT,Emotional-state wording interpreted as the score-derived classification; broader inference not established.,PENDING,PENDING
+E2_T2_P8_R2,T2_P8,2,"The participant's positive affect score is 6.0, while their negative affect score is 15.0, resulting in an affect difference of -9.0, which indicates more negative than positive emotion. This led to their affect being classified as Negative Emotion. The Best-Worst Method consistency ratio for this participant is 0.5, which is higher than the consistency threshold of 0.3403, indicating inconsistent responses. Due to this inconsistency, the participant's data was excluded from further analysis.","affect_classification: Affect classification
+affect_difference: Affect difference
+consistency: BWM consistency ratio and threshold comparison
+inclusion: Inclusion/exclusion decision
+negative_affect: Negative affect score
+positive_affect: Positive affect score",6,REVIEW_INTERPRETATION,"""more negative than positive emotion""",May describe score ordering rather than independent subjective experience; decide consistently with E1.,PROVISIONAL_REDUNDANT,Comparison follows directly from the verified affect scores.,PENDING,PENDING
+E2_T2_P12_R2,T2_P12,2,"The participant's positive affect score is 10.0, and their negative affect score is higher at 15.0, resulting in an affect difference of -5.0. This difference classifies their affect as Negative Emotion. The consistency ratio of their Best-Worst Method responses is 0.0, which is well below the consistency threshold of 0.3662, indicating perfectly consistent judgments. Therefore, the participant's data was included in the analysis.","affect_classification: Affect classification
+affect_difference: Affect difference
+consistency: BWM consistency ratio and threshold comparison
+inclusion: Inclusion/exclusion decision
+negative_affect: Negative affect score
+positive_affect: Positive affect score",6,REVIEW_INTERPRETATION,"""perfectly consistent judgments""",Potential stronger interpretation of CR=0; check BWM interpretation and E1 eligibility policy.,PROVISIONAL_REDUNDANT,CR=0 indicates zero numerical inconsistency under the BWM formulation; broader judgment quality not inferred.,PENDING,PENDING

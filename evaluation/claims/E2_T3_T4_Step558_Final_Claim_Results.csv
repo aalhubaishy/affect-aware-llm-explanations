@@ -1,0 +1,86 @@
+atomic_claim_id,run_id,task,atomic_claim,classification,count_in_score,verification_note,verification_method
+E2_T3_Aggregated_R1_C01,E2_T3_Aggregated_R1,T3,All Accepted participant count,SUPPORTED,True,10 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C02,E2_T3_Aggregated_R1,T3,All Accepted highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C03,E2_T3_Aggregated_R1,T3,All Accepted highest priority weight,SUPPORTED,True,0.157955,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C04,E2_T3_Aggregated_R1,T3,All Accepted lowest-weight story,SUPPORTED,True,US4,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C05,E2_T3_Aggregated_R1,T3,All Accepted lowest priority weight,SUPPORTED,True,0.067886,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C06,E2_T3_Aggregated_R1,T3,Positive Affect participant count,SUPPORTED,True,6 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C07,E2_T3_Aggregated_R1,T3,Positive Affect highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C08,E2_T3_Aggregated_R1,T3,Positive Affect highest priority weight,SUPPORTED,True,0.215632,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C09,E2_T3_Aggregated_R1,T3,Positive Affect lowest-weight story,SUPPORTED,True,US5,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C10,E2_T3_Aggregated_R1,T3,Positive Affect lowest priority weight,SUPPORTED,True,0.068875,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C11,E2_T3_Aggregated_R1,T3,Negative Affect participant count,SUPPORTED,True,4 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C12,E2_T3_Aggregated_R1,T3,Negative Affect highest-weight story,SUPPORTED,True,US1,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C13,E2_T3_Aggregated_R1,T3,Negative Affect highest priority weight,SUPPORTED,True,0.208466,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C14,E2_T3_Aggregated_R1,T3,Negative Affect lowest-weight story,SUPPORTED,True,US6,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C15,E2_T3_Aggregated_R1,T3,Negative Affect lowest priority weight,SUPPORTED,True,0.058382,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C16,E2_T3_Aggregated_R1,T3,Highest story same in All Accepted and Positive Affect,SUPPORTED,True,US7 in both groups,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C17,E2_T3_Aggregated_R1,T3,Highest story differs in Negative Affect,SUPPORTED,True,US1 versus US7,Manual source-evidence comparison
+E2_T3_Aggregated_R1_C18,E2_T3_Aggregated_R1,T3,Lowest-weight stories differ across three groups,SUPPORTED,True,"US4, US5, US6 respectively",Manual source-evidence comparison
+E2_T3_Aggregated_R2_C01,E2_T3_Aggregated_R2,T3,All Accepted participant count,SUPPORTED,True,10 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C02,E2_T3_Aggregated_R2,T3,All Accepted highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C03,E2_T3_Aggregated_R2,T3,All Accepted highest priority weight,SUPPORTED,True,0.157955,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C04,E2_T3_Aggregated_R2,T3,All Accepted lowest-weight story,SUPPORTED,True,US4,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C05,E2_T3_Aggregated_R2,T3,All Accepted lowest priority weight,SUPPORTED,True,0.067886,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C06,E2_T3_Aggregated_R2,T3,Positive Affect participant count,SUPPORTED,True,6 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C07,E2_T3_Aggregated_R2,T3,Positive Affect highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C08,E2_T3_Aggregated_R2,T3,Positive Affect highest priority weight,SUPPORTED,True,0.215632,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C09,E2_T3_Aggregated_R2,T3,Positive Affect lowest-weight story,SUPPORTED,True,US5,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C10,E2_T3_Aggregated_R2,T3,Positive Affect lowest priority weight,SUPPORTED,True,0.068875,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C11,E2_T3_Aggregated_R2,T3,Negative Affect participant count,SUPPORTED,True,4 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C12,E2_T3_Aggregated_R2,T3,Negative Affect highest-weight story,SUPPORTED,True,US1,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C13,E2_T3_Aggregated_R2,T3,Negative Affect highest priority weight,SUPPORTED,True,0.208466,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C14,E2_T3_Aggregated_R2,T3,Negative Affect lowest-weight story,SUPPORTED,True,US6,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C15,E2_T3_Aggregated_R2,T3,Negative Affect lowest priority weight,SUPPORTED,True,0.058382,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C16,E2_T3_Aggregated_R2,T3,Highest story same in All Accepted and Positive Affect,SUPPORTED,True,US7 in both groups,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C17,E2_T3_Aggregated_R2,T3,Highest story differs in Negative Affect,SUPPORTED,True,US1 versus US7,Manual source-evidence comparison
+E2_T3_Aggregated_R2_C18,E2_T3_Aggregated_R2,T3,Lowest-weight stories differ across three groups,SUPPORTED,True,"US4, US5, US6 respectively",Manual source-evidence comparison
+E2_T3_Aggregated_R3_C01,E2_T3_Aggregated_R3,T3,All Accepted participant count,SUPPORTED,True,10 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C02,E2_T3_Aggregated_R3,T3,All Accepted highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C03,E2_T3_Aggregated_R3,T3,All Accepted highest priority weight,SUPPORTED,True,0.157955,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C04,E2_T3_Aggregated_R3,T3,All Accepted lowest-weight story,SUPPORTED,True,US4,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C05,E2_T3_Aggregated_R3,T3,All Accepted lowest priority weight,SUPPORTED,True,0.067886,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C06,E2_T3_Aggregated_R3,T3,Positive Affect participant count,SUPPORTED,True,6 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C07,E2_T3_Aggregated_R3,T3,Positive Affect highest-weight story,SUPPORTED,True,US7,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C08,E2_T3_Aggregated_R3,T3,Positive Affect highest priority weight,SUPPORTED,True,0.215632,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C09,E2_T3_Aggregated_R3,T3,Positive Affect lowest-weight story,SUPPORTED,True,US5,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C10,E2_T3_Aggregated_R3,T3,Positive Affect lowest priority weight,SUPPORTED,True,0.068875,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C11,E2_T3_Aggregated_R3,T3,Negative Affect participant count,SUPPORTED,True,4 participants,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C12,E2_T3_Aggregated_R3,T3,Negative Affect highest-weight story,SUPPORTED,True,US1,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C13,E2_T3_Aggregated_R3,T3,Negative Affect highest priority weight,SUPPORTED,True,0.208466,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C14,E2_T3_Aggregated_R3,T3,Negative Affect lowest-weight story,SUPPORTED,True,US6,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C15,E2_T3_Aggregated_R3,T3,Negative Affect lowest priority weight,SUPPORTED,True,0.058382,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C16,E2_T3_Aggregated_R3,T3,Highest story same in All Accepted and Positive Affect,SUPPORTED,True,US7 in both groups,Manual source-evidence comparison
+E2_T3_Aggregated_R3_C17,E2_T3_Aggregated_R3,T3,Highest story differs in Negative Affect,SUPPORTED,True,US1 versus US7,Manual source-evidence comparison
+E2_T4_Comparison_R1_C01,E2_T4_Comparison_R1,T4,Positive Affect group size,SUPPORTED,True,6,Manual source-evidence comparison
+E2_T4_Comparison_R1_C02,E2_T4_Comparison_R1,T4,Negative Affect group size,SUPPORTED,True,4,Manual source-evidence comparison
+E2_T4_Comparison_R1_C03,E2_T4_Comparison_R1,T4,US7 has largest positive difference,SUPPORTED,True,0.144195,Manual source-evidence comparison
+E2_T4_Comparison_R1_C04,E2_T4_Comparison_R1,T4,US7 difference magnitude,SUPPORTED,True,"0.144195, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R1_C05,E2_T4_Comparison_R1,T4,US1 has largest negative difference,SUPPORTED,True,-0.102277,Manual source-evidence comparison
+E2_T4_Comparison_R1_C06,E2_T4_Comparison_R1,T4,US1 difference magnitude,SUPPORTED,True,"0.102277, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R1_C07,E2_T4_Comparison_R1,T4,US3 difference direction,SUPPORTED,True,Positive Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C08,E2_T4_Comparison_R1,T4,US4 difference direction,SUPPORTED,True,Positive Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C09,E2_T4_Comparison_R1,T4,US6 difference direction,SUPPORTED,True,Positive Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C10,E2_T4_Comparison_R1,T4,US2 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C11,E2_T4_Comparison_R1,T4,US5 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C12,E2_T4_Comparison_R1,T4,US8 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C13,E2_T4_Comparison_R1,T4,US9 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R1_C14,E2_T4_Comparison_R1,T4,Other stories have smaller absolute differences,SUPPORTED,True,Verified against all nine story differences,Manual source-evidence comparison
+E2_T4_Comparison_R2_C01,E2_T4_Comparison_R2,T4,Positive Affect group size,SUPPORTED,True,6,Manual source-evidence comparison
+E2_T4_Comparison_R2_C02,E2_T4_Comparison_R2,T4,Negative Affect group size,SUPPORTED,True,4,Manual source-evidence comparison
+E2_T4_Comparison_R2_C03,E2_T4_Comparison_R2,T4,US7 has largest positive difference,SUPPORTED,True,0.144195,Manual source-evidence comparison
+E2_T4_Comparison_R2_C04,E2_T4_Comparison_R2,T4,US7 difference magnitude,SUPPORTED,True,"0.144195, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R2_C05,E2_T4_Comparison_R2,T4,US1 has largest negative difference,SUPPORTED,True,-0.102277,Manual source-evidence comparison
+E2_T4_Comparison_R2_C06,E2_T4_Comparison_R2,T4,US1 difference magnitude,SUPPORTED,True,"0.102277, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R2_C07,E2_T4_Comparison_R2,T4,Other stories have smaller absolute differences,SUPPORTED,True,Verified against all nine story differences,Manual source-evidence comparison
+E2_T4_Comparison_R3_C01,E2_T4_Comparison_R3,T4,Positive Affect group size,SUPPORTED,True,6,Manual source-evidence comparison
+E2_T4_Comparison_R3_C02,E2_T4_Comparison_R3,T4,Negative Affect group size,SUPPORTED,True,4,Manual source-evidence comparison
+E2_T4_Comparison_R3_C03,E2_T4_Comparison_R3,T4,US7 has largest positive difference,SUPPORTED,True,0.144195,Manual source-evidence comparison
+E2_T4_Comparison_R3_C04,E2_T4_Comparison_R3,T4,US7 difference magnitude,SUPPORTED,True,"0.144195, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R3_C05,E2_T4_Comparison_R3,T4,US1 has largest negative difference,SUPPORTED,True,-0.102277,Manual source-evidence comparison
+E2_T4_Comparison_R3_C06,E2_T4_Comparison_R3,T4,US1 difference magnitude,SUPPORTED,True,"0.102277, rounded correctly",Manual source-evidence comparison
+E2_T4_Comparison_R3_C07,E2_T4_Comparison_R3,T4,US6 difference direction,SUPPORTED,True,Positive Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R3_C08,E2_T4_Comparison_R3,T4,US2 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R3_C09,E2_T4_Comparison_R3,T4,US8 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R3_C10,E2_T4_Comparison_R3,T4,US9 difference direction,SUPPORTED,True,Negative Affect higher,Manual source-evidence comparison
+E2_T4_Comparison_R3_C11,E2_T4_Comparison_R3,T4,Other stories have smaller absolute differences,SUPPORTED,True,Verified against all nine story differences,Manual source-evidence comparison

@@ -1,0 +1,5 @@
+configuration,explanations,eligible,supported,contradicted,unverifiable,ambiguous,claims_per_expl,supported_per_expl,words,primary_EC,substantive_EC,pooled_EF
+M2_E1,26,205,180,2,18,5,7.88,6.92,152.58,96.61,96.43,87.8
+M2_E1R,26,186,180,3,1,2,7.15,6.92,114.04,98.35,98.35,96.77
+M2_E2,26,161,160,1,0,0,6.19,6.15,72.54,99.57,99.57,99.38
+E2ID,24,143,142,0,1,0,5.96,5.92,64.33,94.2,100.0,99.3

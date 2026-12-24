@@ -1,0 +1,6 @@
+configuration,explanations,mean_words,T2_emotional_experience_pct,T2_reliability_pct,T2_suitability_pct,T2_any_flag_pct
+E1,78,104.9,77.8,33.3,19.4,80.6
+E2,78,68.7,5.6,0.0,0.0,5.6
+E1R,78,100.2,19.4,0.0,30.6,47.2
+E1_T0,26,102.0,83.3,66.7,58.3,83.3
+E2_T0,26,67.5,0.0,0.0,0.0,0.0

@@ -1,0 +1,7 @@
+Metric,Cases,Mean Difference (E2−E1),95% CI,Unit,p-value,Cohen's dz
+NA — Strict,24,45.14,"[+27.23, +63.05]",percentage points,p < .001,1.06
+NA — Rounding-aware,24,4.17,"[-2.15, +10.48]",percentage points,p = 0.185,0.28
+EC — Primary,24,-10.42,"[-13.84, -6.99]",percentage points,p < .001,-1.28
+EC — Substantive,24,3.24,"[-0.79, +7.27]",percentage points,p = 0.110,0.34
+EF,24,8.68,"[+5.48, +11.88]",percentage points,p < .001,1.15
+UCR,24,-8.68,"[-11.88, -5.48]",percentage points,p < .001,-1.15

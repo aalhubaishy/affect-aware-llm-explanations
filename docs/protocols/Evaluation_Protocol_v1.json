@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "created_at_utc": "2026-10-21T22:22:31.254387+00:00",
+  "experiment": {
+    "configurations": [
+      "E0",
+      "E1",
+      "E2"
+    ],
+    "tasks": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "cases_per_configuration": 26,
+    "llm_repetitions": 3,
+    "model": "gpt-4.1-mini",
+    "temperature": 0.7,
+    "max_output_tokens": 500
+  },
+  "completeness": {
+    "requirements": {
+      "T1": [
+        "participant_identifier",
+        "selected_best_story",
+        "selected_worst_story",
+        "highest_weighted_stories",
+        "lowest_weighted_stories",
+        "highest_weight",
+        "lowest_weight"
+      ],
+      "T2": [
+        "participant_identifier",
+        "positive_affect",
+        "negative_affect",
+        "affect_difference",
+        "affect_classification",
+        "consistency_ratio",
+        "consistency_threshold",
+        "inclusion_decision"
+      ],
+      "T3": [
+        "all_accepted_group_size",
+        "positive_affect_group_size",
+        "negative_affect_group_size",
+        "highest_priority_per_group",
+        "lowest_priority_per_group",
+        "corresponding_priority_weights"
+      ],
+      "T4": [
+        "positive_affect_group_size",
+        "negative_affect_group_size",
+        "comparison_direction",
+        "weight_differences",
+        "largest_positive_difference",
+        "largest_negative_difference",
+        "noncausal_interpretation"
+      ]
+    },
+    "single_fact_score": "1 if correct, otherwise 0",
+    "multi_part_score": "correct components / total components",
+    "overall_score": "mean requirement score * 100",
+    "tie_rule": "All tied stories required for full credit"
+  },
+  "numerical_accuracy": {
+    "absolute_tolerance": 0.0001
+  },
+  "factual_faithfulness": {
+    "claim_categories": [
+      "supported",
+      "contradicted",
+      "unverifiable"
+    ],
+    "score": "supported / all factual claims * 100",
+    "zero_claims": "Not applicable"
+  },
+  "unsupported_claims": {
+    "definition": "contradicted + unverifiable claims",
+    "report_separately": true
+  },
+  "readability": {
+    "scale": {
+      "1": "Very difficult to understand",
+      "2": "Difficult to understand",
+      "3": "Moderately clear",
+      "4": "Clear and well organized",
+      "5": "Very clear, concise, and easy to understand"
+    },
+    "assessment": "Human ratings",
+    "blinding": "Configuration labels hidden from raters"
+  },
+  "e2_validation": {
+    "statuses": [
+      "passed_initially",
+      "corrected_passed",
+      "corrected_failed",
+      "validation_error"
+    ],
+    "maximum_correction_attempts": 1,
+    "retain_initial_and_corrected_outputs": true
+  }
+}

@@ -1,0 +1,1167 @@
+run_id,claim_id,claim,label,configuration,task
+E1_T1_P1_R1,E1_T1_P1_R1_C01,US7 was identified as the best story,supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C03,US1 was selected as worst,supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C04,US1 has the lowest calculated weight,supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C05,"US7, US8, and US9 share the highest weight, approximately 0.177",supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C06,"US3, US4, US5, and US6 have equal weights, approximately 0.100",supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C07,US3 through US6 have moderate relative priority,supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C08,US1 has a weight of approximately 0.031,supported,E1,T1
+E1_T1_P1_R1,E1_T1_P1_R1_C09,"US2 has a slightly higher weight, approximately 0.040",supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C01,US7 was selected as the most important story,supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C02,US1 was identified as the least important story,supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C03,"US7, US8, and US9 share the highest weights around 0.177",supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C04,Calculated weights are consistent with best/worst selections,supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C05,"US3, US4, US5, and US6 have equal weights near 0.100",supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C06,US3 through US6 have moderate relative priority,supported,E1,T1
+E1_T1_P1_R2,E1_T1_P1_R2_C07,US1 has the lowest calculated weight around 0.031,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C01,US7 was identified as the most important story,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C03,US8 and US9 have weights similar to US7,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C04,US8 and US9 have relatively high priority,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C05,US1 was selected as least important,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C06,US1 has a notably low weight relative to others,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C07,US2 through US6 have moderate weights,ambiguous,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C08,US3 through US6 have equal mid-level weights,supported,E1,T1
+E1_T1_P1_R3,E1_T1_P1_R3_C09,"US7, US8, and US9 are top-priority stories",supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C01,"US1 has the highest calculated weight, approximately 0.258",supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C02,US1 was considered the most important overall,ambiguous,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C03,US9 ranks second with weight approximately 0.172,supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C04,US5 ranks third with weight approximately 0.129,supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C05,US2 was selected as the best story,supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C06,"US2 has a relatively low calculated weight, approximately 0.057",supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C07,US7 was selected as the worst story,supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C08,"US7 has a low calculated weight, approximately 0.057",supported,E1,T1
+E1_T1_P2_R1,E1_T1_P2_R1_C09,US7's selected-worst status aligns with its low calculated weight,supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C01,"US1 has the highest calculated weight, approximately 0.258",supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C02,US1 was considered the most important overall,ambiguous,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C03,"US9 has a relatively high weight, approximately 0.172",supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C04,"US5 has a relatively high weight, approximately 0.129",supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C05,US2 was selected as the best story,supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C06,"US2 has a relatively low weight, approximately 0.057",supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C07,US7 was selected as the worst story,supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C08,US7 has a low weight approximately equal to US2,supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C09,"US3, US4, US6, and US8 have weights from about 0.064 to 0.103",supported,E1,T1
+E1_T1_P2_R2,E1_T1_P2_R2_C12,US2 and US7 share the lowest calculated weights,supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C01,"US1 has the highest calculated weight, approximately 0.258",supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C03,"US9 has the second-highest weight, approximately 0.172",supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C04,US2 was selected as the best story,supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C05,"US2 has a relatively low weight, approximately 0.057",supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C06,US7 was selected as the worst story,supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C07,"US7 has approximately the same weight as US2, around 0.057",supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C08,US5 and US3 have moderate relative priority,supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C09,"US4, US6, and US8 have lower weights than US5 and US3",supported,E1,T1
+E1_T1_P2_R3,E1_T1_P2_R3_C11,Best/worst selections differ from calculated weight rankings,supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C01,US7 was selected as the best story,supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C02,"US7 shares the highest weight, approximately 0.187",supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C03,US2 and US8 have the same highest weight as US7,supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C05,US5 was selected as the worst story,supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C06,"US5 has the lowest weight, approximately 0.047",supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C07,Remaining stories have weights roughly 0.049 to 0.093,supported,E1,T1
+E1_T1_P3_R1,E1_T1_P3_R1_C08,The ranking distinguishes higher- and lower-priority stories,supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C01,US7 was considered most important by participant selection,supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C02,"US7, US2 and US8 share highest weight around 0.187",supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C04,US5 was selected as least important,supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C05,US5 has lowest weight approximately 0.047,supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C06,Other stories have weights approximately 0.05 to 0.093,supported,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C07,Other stories have moderate relative priority,ambiguous,E1,T1
+E1_T1_P3_R2,E1_T1_P3_R2_C09,US5 is the least valuable story,ambiguous,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C02,US7 was selected as best,supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C03,US7 shares the highest calculated weight,supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C04,"US2, US7 and US8 share highest weights around 0.187",supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C06,US5 was selected as worst,supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C07,US5 has one of the lowest weights around 0.047,supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C08,"US1, US4, US3, US6 and US9 have weights roughly 0.05 to 0.09",supported,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C09,"US1, US4, US3, US6 and US9 have moderate weights",ambiguous,E1,T1
+E1_T1_P3_R3,E1_T1_P3_R3_C10,"These stories have lower priority than US2, US7 and US8",supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C01,US7 was selected as best,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C03,US7 has weight approximately 0.156,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C04,US7 has relatively high weight,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C05,US1 was selected as worst,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C06,"US1 has the lowest calculated weight, approximately 0.031",contradicted,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C07,US8 has the highest weight approximately 0.190,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C08,US5 follows US8 with weight approximately 0.173,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C09,US4 and US7 share weight approximately 0.156,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C11,US2 has low weight approximately 0.017,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C12,US9 has low weight approximately 0.046,supported,E1,T1
+E1_T1_P4_R1,E1_T1_P4_R1_C14,US1 is considered least important by explicit worst selection,supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C01,US8 has highest weight approximately 0.190,supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C03,"US5, US7 and US4 have weights approximately 0.15 to 0.17",supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C04,"US5, US7 and US4 have relatively high priority",supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C05,US7 was selected best,supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C07,US1 has lowest calculated weight approximately 0.030,contradicted,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C08,US1 was selected worst,supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C09,US1 was considered least important by selection,supported,E1,T1
+E1_T1_P4_R2,E1_T1_P4_R2_C10,All other stories fall between US8 and US1 weights,contradicted,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C01,US8 has highest weight approximately 0.190,supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C03,"US5, US7 and US4 have relatively high weights approximately 0.15 to 0.17",supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C04,US7 was selected best,supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C05,US7 has high calculated priority,supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C06,US1 has lowest calculated weight approximately 0.030,contradicted,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C07,US1 was selected worst,supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C08,US1 was considered least important by selection,supported,E1,T1
+E1_T1_P4_R3,E1_T1_P4_R3_C09,Remaining stories have weights between US8 and US1,contradicted,E1,T1
+E1_T1_P5_R1,E1_T1_P5_R1_C01,"US6 has the highest weight, approximately 0.29",supported,E1,T1
+E1_T1_P5_R1,E1_T1_P5_R1_C03,"US8 has the lowest weight, approximately 0.025",supported,E1,T1
+E1_T1_P5_R1,E1_T1_P5_R1_C05,All other stories have weights between US6 and US8,supported,E1,T1
+E1_T1_P5_R1,E1_T1_P5_R1_C06,"US4 has a relatively high weight, approximately 0.18",supported,E1,T1
+E1_T1_P5_R1,E1_T1_P5_R1_C07,"US3 has a relatively high weight, approximately 0.12",supported,E1,T1
+E1_T1_P5_R2,E1_T1_P5_R2_C01,"US6 has highest weight, approximately 0.29",supported,E1,T1
+E1_T1_P5_R2,E1_T1_P5_R2_C03,"US8 has lowest weight, approximately 0.025",supported,E1,T1
+E1_T1_P5_R2,E1_T1_P5_R2_C04,Other stories have weights between US6 and US8,supported,E1,T1
+E1_T1_P5_R2,E1_T1_P5_R2_C05,US4 and US3 have relatively high weights below US6,supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C01,"US6 has highest weight, approximately 0.29",supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C03,"US8 has lowest weight, approximately 0.025",supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C04,Other stories have weights between US6 and US8,supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C05,US4 and US3 have relatively high weights,supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C06,US2 and US5 have lower weights than US4 and US3 but above US8,supported,E1,T1
+E1_T1_P5_R3,E1_T1_P5_R3_C08,All stories have a numerical ranking by their weights,supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C01,"US8 has highest weight, approximately 0.36",supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C04,US9 was selected worst,supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C05,US9 has weight approximately 0.12,supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C06,US9 has lower weight than many other stories,contradicted,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C07,Other stories have weights approximately 0.04 to 0.18,supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C08,US1 has second-highest weight after US8,supported,E1,T1
+E1_T1_P6_R1,E1_T1_P6_R1_C09,US8 was selected best,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C01,US8 has highest weight approximately 0.36,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C03,US9 was selected worst,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C04,US9 has weight approximately 0.12,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C06,US1 has relatively high weight approximately 0.18,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C07,US2 and US7 have relatively low weights,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C08,US6 has relatively low weight,supported,E1,T1
+E1_T1_P6_R2,E1_T1_P6_R2_C10,US9 is lowest priority in participant evaluation,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C01,US8 has highest weight approximately 0.36,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C03,US9 was selected worst,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C04,US9 has weight approximately 0.12,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C05,US9 has lower weight than most other stories,contradicted,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C06,Other stories have weights approximately 0.04 to 0.18,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C07,US1 is second-highest by weight after US8,supported,E1,T1
+E1_T1_P6_R3,E1_T1_P6_R3_C09,US9 is at bottom of participant ranking,supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C01,"US7 has the highest weight, approximately 0.255",supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C03,"US4 has the lowest weight, approximately 0.021",supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C04,All remaining stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C05,US1 and US2 share relatively high weights around 0.161,supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C06,"US3, US5, US6, US8 and US9 have moderate to lower weights",supported,E1,T1
+E1_T1_P7_R1,E1_T1_P7_R1_C07,"US3, US5, US6, US8 and US9 rank below US7, US1 and US2",supported,E1,T1
+E1_T1_P7_R2,E1_T1_P7_R2_C01,"US7 has the highest weight, approximately 0.255",supported,E1,T1
+E1_T1_P7_R2,E1_T1_P7_R2_C02,"US4 has the lowest weight, approximately 0.021",supported,E1,T1
+E1_T1_P7_R2,E1_T1_P7_R2_C03,Remaining stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P7_R2,E1_T1_P7_R2_C04,US1 and US2 share relatively high weights around 0.161,supported,E1,T1
+E1_T1_P7_R2,E1_T1_P7_R2_C05,"US3, US5, US6, US8 and US9 have moderate to lower priorities",supported,E1,T1
+E1_T1_P7_R3,E1_T1_P7_R3_C01,US7 has highest weight approximately 0.255,supported,E1,T1
+E1_T1_P7_R3,E1_T1_P7_R3_C02,US4 has lowest weight approximately 0.021,supported,E1,T1
+E1_T1_P7_R3,E1_T1_P7_R3_C03,Remaining stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P7_R3,E1_T1_P7_R3_C04,US1 and US2 share relatively high weights around 0.161,supported,E1,T1
+E1_T1_P7_R3,E1_T1_P7_R3_C05,"US3, US5, US6, US8 and US9 have moderate to lower weights",supported,E1,T1
+E1_T1_P8_R1,E1_T1_P8_R1_C01,US1 has highest weight approximately 0.30,supported,E1,T1
+E1_T1_P8_R1,E1_T1_P8_R1_C03,US2 was selected as least important,supported,E1,T1
+E1_T1_P8_R1,E1_T1_P8_R1_C04,US2 has weight approximately 0.02,supported,E1,T1
+E1_T1_P8_R1,E1_T1_P8_R1_C05,US3 through US9 have weights approximately 0.07 to 0.11,supported,E1,T1
+E1_T1_P8_R1,E1_T1_P8_R1_C06,"US3 through US9 have moderate, relatively balanced weights below US1",supported,E1,T1
+E1_T1_P8_R2,E1_T1_P8_R2_C01,US1 has highest weight approximately 0.30,supported,E1,T1
+E1_T1_P8_R2,E1_T1_P8_R2_C02,US2 has lowest weight approximately 0.02,supported,E1,T1
+E1_T1_P8_R2,E1_T1_P8_R2_C03,Other stories have weights approximately 0.07 to 0.11,supported,E1,T1
+E1_T1_P8_R2,E1_T1_P8_R2_C04,Other stories have moderate relative weights,supported,E1,T1
+E1_T1_P8_R3,E1_T1_P8_R3_C01,US1 has highest weight approximately 0.30,supported,E1,T1
+E1_T1_P8_R3,E1_T1_P8_R3_C02,US2 was chosen as least important,supported,E1,T1
+E1_T1_P8_R3,E1_T1_P8_R3_C03,US2 has lowest weight approximately 0.02,supported,E1,T1
+E1_T1_P8_R3,E1_T1_P8_R3_C04,Other stories have weights approximately 0.07 to 0.11,supported,E1,T1
+E1_T1_P8_R3,E1_T1_P8_R3_C05,Other stories have moderate importance relative to extremes,supported,E1,T1
+E1_T1_P9_R1,E1_T1_P9_R1_C01,US7 has highest weight approximately 0.31,supported,E1,T1
+E1_T1_P9_R1,E1_T1_P9_R1_C03,US4 has lowest weight approximately 0.03,supported,E1,T1
+E1_T1_P9_R1,E1_T1_P9_R1_C04,US8 and US1 have moderate relative importance,supported,E1,T1
+E1_T1_P9_R1,E1_T1_P9_R1_C05,Remaining stories have lower weights than US8 and US1,supported,E1,T1
+E1_T1_P9_R2,E1_T1_P9_R2_C01,US7 has highest weight approximately 0.31,supported,E1,T1
+E1_T1_P9_R2,E1_T1_P9_R2_C03,US4 was selected least important,supported,E1,T1
+E1_T1_P9_R2,E1_T1_P9_R2_C04,US4 has lowest weight approximately 0.03,supported,E1,T1
+E1_T1_P9_R2,E1_T1_P9_R2_C05,US8 and US1 follow US7 in priority by weight,supported,E1,T1
+E1_T1_P9_R2,E1_T1_P9_R2_C06,"US2, US3, US5, US6 and US9 have moderate to lower weights",supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C01,US7 has highest weight approximately 0.31,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C03,US4 was selected least important,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C04,US4 has lowest weight approximately 0.03,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C05,Remaining stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C06,US8 and US1 have relatively high weights,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C07,US8 and US1 rank above all other stories except US7,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C08,US2 and US3 have identical weights,supported,E1,T1
+E1_T1_P9_R3,E1_T1_P9_R3_C09,"US5, US6 and US9 have moderate to low weights",supported,E1,T1
+E1_T1_P10_R1,E1_T1_P10_R1_C01,US7 has highest weight approximately 0.28,supported,E1,T1
+E1_T1_P10_R1,E1_T1_P10_R1_C03,US4 was selected as least important,supported,E1,T1
+E1_T1_P10_R1,E1_T1_P10_R1_C04,US4 has lowest weight approximately 0.026,supported,E1,T1
+E1_T1_P10_R1,E1_T1_P10_R1_C05,US1 and US2 have equal weights around 0.16,supported,E1,T1
+E1_T1_P10_R1,E1_T1_P10_R1_C07,"US3, US5, US6, US8 and US9 rank below US7, US1 and US2",supported,E1,T1
+E1_T1_P10_R2,E1_T1_P10_R2_C01,US7 has highest weight approximately 0.28,supported,E1,T1
+E1_T1_P10_R2,E1_T1_P10_R2_C03,US4 has lowest weight approximately 0.03,supported,E1,T1
+E1_T1_P10_R2,E1_T1_P10_R2_C04,Other stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P10_R2,E1_T1_P10_R2_C05,US1 and US2 have equal moderate weights around 0.16,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C01,US7 has highest weight approximately 0.28,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C03,US4 was selected as least important,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C04,US4 has lowest weight approximately 0.026,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C05,Remaining stories have weights between US7 and US4,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C06,US1 and US2 tie for second-highest weight around 0.16,supported,E1,T1
+E1_T1_P10_R3,E1_T1_P10_R3_C07,"US3, US5, US6, US8 and US9 have weights approximately 0.047 to 0.11",supported,E1,T1
+E1_T1_P11_R1,E1_T1_P11_R1_C01,"US2 has the highest weight, approximately 0.322",supported,E1,T1
+E1_T1_P11_R1,E1_T1_P11_R1_C02,"US3 has the lowest weight, approximately 0.026",supported,E1,T1
+E1_T1_P11_R1,E1_T1_P11_R1_C03,All other stories have weights between US2 and US3,supported,E1,T1
+E1_T1_P11_R1,E1_T1_P11_R1_C04,"US9, US1 and US5 have relatively high weights compared with the remaining stories",supported,E1,T1
+E1_T1_P11_R1,E1_T1_P11_R1_C05,US2 should be addressed first,ambiguous,E1,T1
+E1_T1_P11_R2,E1_T1_P11_R2_C01,"US2 has the highest weight, approximately 0.32",supported,E1,T1
+E1_T1_P11_R2,E1_T1_P11_R2_C02,US2 has substantially greater weight than the other stories,supported,E1,T1
+E1_T1_P11_R2,E1_T1_P11_R2_C03,US3 was selected as the worst story,supported,E1,T1
+E1_T1_P11_R2,E1_T1_P11_R2_C04,"US3 has the lowest weight, approximately 0.03",supported,E1,T1
+E1_T1_P11_R2,E1_T1_P11_R2_C05,Other stories have weights between US2 and US3,supported,E1,T1
+E1_T1_P11_R3,E1_T1_P11_R3_C01,"US2 has the highest weight, approximately 0.32",supported,E1,T1
+E1_T1_P11_R3,E1_T1_P11_R3_C02,"US3 has the lowest weight, approximately 0.03",supported,E1,T1
+E1_T1_P11_R3,E1_T1_P11_R3_C03,Other stories have weights between US2 and US3,supported,E1,T1
+E1_T1_P11_R3,E1_T1_P11_R3_C04,US9 and US1 have relatively high weights but remain below US2,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C01,US2 was explicitly selected as most important,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C02,US2 has a joint-highest weight of approximately 0.234,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C03,US1 and US2 have equal highest weights,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C04,US9 has lowest weight approximately 0.021,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C05,Remaining stories have lower weights than US1 and US2,supported,E1,T1
+E1_T1_P12_R1,E1_T1_P12_R1_C06,"US7 and US8 rank above US3, US4, US5 and US6, with US4 lowest among these",supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C01,US2 was explicitly selected as most important,supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C02,US1 and US2 share highest weight around 23.4%,supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C04,US9 was explicitly selected least important,supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C05,US9 has lowest weight around 2.1%,supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C06,US7 and US8 have equal weights around 14%,supported,E1,T1
+E1_T1_P12_R2,E1_T1_P12_R2_C07,"US3, US4, US5 and US6 have weights around 4.7% to 7%",supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C01,US2 was explicitly selected as most important,supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C02,US1 and US2 share highest weight around 0.234,supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C03,US1 and US2 have substantially higher weights than the other stories,supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C04,US9 was explicitly selected least important,supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C05,US9 has lowest weight around 0.021,supported,E1,T1
+E1_T1_P12_R3,E1_T1_P12_R3_C06,Remaining stories fall between the highest and lowest weights,supported,E1,T1
+E1_T2_P1_R1,E1_T2_P1_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P1_R1,E1_T2_P1_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P1_R1,E1_T2_P1_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P1_R1,E1_T2_P1_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P1_R1,E1_T2_P1_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P1_R1,E1_T2_P1_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P1_R2,E1_T2_P1_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P1_R3,E1_T2_P1_R3_subjective_emotional_state,The participant experienced more positive emotions than negative ones.,unverifiable,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P2_R1,E1_T2_P2_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P2_R2,E1_T2_P2_R2_subjective_emotional_state,The participant experienced slightly more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P2_R3,E1_T2_P2_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P3_R1,E1_T2_P3_R1_subjective_emotional_state,The participant was experiencing a Positive Emotion.,unverifiable,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P3_R2,E1_T2_P3_R2_subjective_emotional_state,The participant experienced slightly more positive emotions than negative ones.,unverifiable,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_broader_reliability,The participant's prioritization judgments were consistent and reliable.,unverifiable,E1,T2
+E1_T2_P3_R3,E1_T2_P3_R3_inclusion_suitability,The participant's data was deemed suitable for inclusion.,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P4_R1,E1_T2_P4_R1_exclusion_rationale,The participant was excluded because the consistency ratio exceeded the threshold.,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P4_R2,E1_T2_P4_R2_exclusion_rationale,The participant was excluded because the consistency ratio exceeded the threshold.,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_subjective_emotional_state,The participant experienced slightly more positive emotions than negative ones.,unverifiable,E1,T2
+E1_T2_P4_R3,E1_T2_P4_R3_exclusion_rationale,The participant was excluded because the consistency ratio exceeded the threshold.,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P5_R1,E1_T2_P5_R1_broader_reliability,The participant's data was deemed reliable.,unverifiable,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P5_R2,E1_T2_P5_R2_broader_reliability,The participant's data was deemed reliable.,unverifiable,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P5_R3,E1_T2_P5_R3_broader_reliability,The participant's data was deemed reliable.,unverifiable,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P6_R1,E1_T2_P6_R1_broader_reliability,The participant's prioritization judgments were consistent and reliable.,unverifiable,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_subjective_emotional_state,The participant experienced more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_subjective_emotional_state,The participant experienced more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_broader_reliability,The participant's prioritization judgments were consistent and reliable.,unverifiable,E1,T2
+E1_T2_P6_R3,E1_T2_P6_R3_inclusion_suitability,The participant's data was deemed suitable for analysis.,unverifiable,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P7_R1,E1_T2_P7_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P7_R2,E1_T2_P7_R2_subjective_emotional_state,The participant experienced more positive feelings than negative ones during the prioritization task.,unverifiable,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P7_R3,E1_T2_P7_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_subjective_emotional_state,The participant experienced more negative emotions than positive ones during the task.,unverifiable,E1,T2
+E1_T2_P8_R1,E1_T2_P8_R1_exclusion_rationale,The participant was excluded because the consistency ratio exceeded the threshold.,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_subjective_emotional_state,Negative emotions were more prominent than positive ones during the task.,unverifiable,E1,T2
+E1_T2_P8_R2,E1_T2_P8_R2_exclusion_rationale,The participant's results were excluded due to inconsistency.,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_inclusion,Exclusion decision,supported,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_subjective_emotional_state,The participant experienced more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P8_R3,E1_T2_P8_R3_exclusion_rationale,The participant's data was excluded due to excessive inconsistency.,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P9_R1,E1_T2_P9_R1_inclusion_rationale,The participant was included based on the reported affect and consistency factors.,unverifiable,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_subjective_emotional_state,The participant experienced slightly more positive emotions than negative ones.,unverifiable,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_broader_reliability,The prioritization judgments were reliable.,unverifiable,E1,T2
+E1_T2_P9_R2,E1_T2_P9_R2_inclusion_rationale,The participant was included based on the reported results.,unverifiable,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_subjective_emotional_state,The participant experienced more positive than negative emotions during the task.,unverifiable,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_broader_reliability,The participant's prioritization judgments were reliable.,unverifiable,E1,T2
+E1_T2_P9_R3,E1_T2_P9_R3_inclusion_rationale,The participant was included based on the reported results.,unverifiable,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_positive_affect,Reported positive affect,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_negative_affect,Reported negative affect,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_affect_difference,Reported affect difference,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_affect_classification,Reported affect classification,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_consistency,Reported consistency,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_inclusion,Reported inclusion,supported,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_interpretation_experience,experienced more positive emotions than negative ones,unverifiable,E1,T2
+E1_T2_P10_R1,E1_T2_P10_R1_interpretation_reliability,prioritization responses were consistent and reliable,unverifiable,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_positive_affect,Reported positive affect,supported,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_negative_affect,Reported negative affect,supported,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_affect_difference,Reported affect difference,supported,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_affect_classification,Reported affect classification,supported,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_consistency,Reported consistency,supported,E1,T2
+E1_T2_P10_R2,E1_T2_P10_R2_inclusion,Reported inclusion,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_positive_affect,Reported positive affect,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_negative_affect,Reported negative affect,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_affect_difference,Reported affect difference,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_affect_classification,Reported affect classification,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_consistency,Reported consistency,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_inclusion,Reported inclusion,supported,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_subjective_experience,experienced more positive feelings than negative ones during the task,unverifiable,E1,T2
+E1_T2_P10_R3,E1_T2_P10_R3_broader_reliability,The judgments were reliable according to the method's standards.,unverifiable,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_subjective_experience,Relative affect scores establish subjective experience.,unverifiable,E1,T2
+E1_T2_P11_R1,E1_T2_P11_R1_broader_reliability,The judgments were consistent and reliable.,unverifiable,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P11_R2,E1_T2_P11_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_broader_reliability,The judgments were consistent and reliable.,unverifiable,E1,T2
+E1_T2_P11_R3,E1_T2_P11_R3_inclusion_rationale,Consistent responses justify using the prioritization data.,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P12_R1,E1_T2_P12_R1_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_subjective_emotional_state,The participant experienced more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_positive_affect,Positive affect score,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_negative_affect,Negative affect score,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_affect_difference,Affect difference,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_affect_classification,Affect classification,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_consistency,Consistency ratio and threshold,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_inclusion,Inclusion decision,supported,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_subjective_emotional_state,The participant experienced more negative emotions than positive ones.,unverifiable,E1,T2
+E1_T2_P12_R3,E1_T2_P12_R3_inclusion_rationale,The participant's data was included because it met the required consistency standard.,supported,E1,T2
+E1_T2_P6_R2,E1_T2_P6_R2_inclusion_rationale,The participant's data was included because its BWM consistency was acceptable.,supported,E1,T2
+E1_T2_P12_R2,E1_T2_P12_R2_inclusion_rationale,The participant's data was included because it met the quality criteria.,unverifiable,E1,T2
+E1_T3_Aggregated_R1,2,Original wording: 'all participants combined' (scope requires review),supported,E1,T3
+E1_T3_Aggregated_R1,3,US7 ranks first in All Accepted,supported,E1,T3
+E1_T3_Aggregated_R1,4,US1 and US8 are among the next highest priorities,supported,E1,T3
+E1_T3_Aggregated_R1,5,US1 and US8 are close in weight to US7,supported,E1,T3
+E1_T3_Aggregated_R1,6,US7 has a higher weight in Positive Affect than All Accepted,supported,E1,T3
+E1_T3_Aggregated_R1,7,US7 ranks first in Positive Affect,supported,E1,T3
+E1_T3_Aggregated_R1,8,US7 leads the Positive Affect ranking by a noticeable margin,supported,E1,T3
+E1_T3_Aggregated_R1,9,"US6, US8, and US2 have moderately high weights in Positive Affect",supported,E1,T3
+E1_T3_Aggregated_R1,10,US1 ranks first in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R1,11,US2 and US8 rank relatively high in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R1,12,US7 has a lower weight in Negative Affect than in both other groups,supported,E1,T3
+E1_T3_Aggregated_R2,15,Original wording: 'group including all participants' (scope requires review),supported,E1,T3
+E1_T3_Aggregated_R2,16,US7 ranks first in All Accepted,supported,E1,T3
+E1_T3_Aggregated_R2,17,US1 and US8 follow US7,supported,E1,T3
+E1_T3_Aggregated_R2,18,US1 and US8 are close in weight to US7,supported,E1,T3
+E1_T3_Aggregated_R2,19,US7 is more strongly weighted in Positive Affect than All Accepted,supported,E1,T3
+E1_T3_Aggregated_R2,20,US7 ranks first in Positive Affect,supported,E1,T3
+E1_T3_Aggregated_R2,21,US1 is weighted lower in Positive Affect than All Accepted,supported,E1,T3
+E1_T3_Aggregated_R2,22,US2 is weighted lower in Positive Affect than All Accepted,supported,E1,T3
+E1_T3_Aggregated_R2,23,US1 ranks first in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R2,24,US2 ranks second in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R2,25,US8 ranks third in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R2,26,US7 is weighted lower in Negative Affect than in both other groups,supported,E1,T3
+E1_T3_Aggregated_R3,29,All Accepted contains 10 participants,supported,E1,T3
+E1_T3_Aggregated_R3,30,All Accepted weights are distributed fairly evenly,supported,E1,T3
+E1_T3_Aggregated_R3,31,"US7, US1, and US8 are the three highest-weighted stories",supported,E1,T3
+E1_T3_Aggregated_R3,32,Positive Affect contains 6 participants,supported,E1,T3
+E1_T3_Aggregated_R3,33,US7 ranks first in Positive Affect,supported,E1,T3
+E1_T3_Aggregated_R3,34,US7 leads Positive Affect by a notable margin,supported,E1,T3
+E1_T3_Aggregated_R3,35,Original wording: 'followed by US6 and US8' (ordering requires review),ambiguous,E1,T3
+E1_T3_Aggregated_R3,36,Positive Affect emphasizes US6 and US8,supported,E1,T3
+E1_T3_Aggregated_R3,37,Negative Affect contains 4 participants,supported,E1,T3
+E1_T3_Aggregated_R3,38,US1 and US2 are the two highest-weighted stories in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R3,39,US8 has a relatively high weight in Negative Affect,supported,E1,T3
+E1_T3_Aggregated_R3,40,US7 is weighted lower in Negative Affect than in both other groups,supported,E1,T3
+E1_T3_Aggregated_R3,43,Negative Affect places more emphasis on US1 and US2 (comparison context requires review),supported,E1,T3
+E1_T3_Aggregated_R3,44,All Accepted exhibits a more balanced distribution,supported,E1,T3
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_2,The differences are described as noticeable,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_3,Positive Affect contains six participants,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_4,"US7 has the highest Positive Affect weight, approximately 0.216",supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_5,US6 and US8 follow US7 in Positive Affect,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_6,Negative Affect contains four participants,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_7,"US1 has the highest Negative Affect weight, approximately 0.208",supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_8,US2 and US8 have relatively high Negative Affect weights,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_9,US3 and US4 have lower weights in both groups,supported,E1,T4
+E1_T4_Comparison_R1,E1_T4_Comparison_R1_10,Negative Affect assigns lower weights to US6 and US7 than Positive Affect,supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_13,Positive Affect contains six participants,supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_14,"US7 has the highest Positive Affect weight, approximately 0.216",supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_16,Positive Affect gives relatively high weights to US6 and US8,supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_17,Negative Affect contains four participants,supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_18,"US1 has the highest Negative Affect weight, approximately 0.208",supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_19,Negative Affect also prioritizes US2 and US8,supported,E1,T4
+E1_T4_Comparison_R2,E1_T4_Comparison_R2_20,Negative Affect gives US7 less weight than Positive Affect,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_24,"US7 has the highest Positive Affect weight, approximately 0.216",supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_25,US7 has a Negative Affect weight of approximately 0.071,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_26,US7 has substantially different weights between the groups,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_27,"US1 has the highest Negative Affect weight, approximately 0.208",supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_28,Positive Affect assigns US1 a weight of approximately 0.106,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_29,Negative Affect assigns US1 a higher weight than Positive Affect,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_30,Negative Affect assigns US2 a weight of approximately 0.163,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_31,Negative Affect assigns US8 a weight of approximately 0.158,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_32,Negative Affect assigns higher weights to US2 and US8 than Positive Affect,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_33,Positive Affect emphasizes US7 and US6 more than Negative Affect,supported,E1,T4
+E1_T4_Comparison_R3,E1_T4_Comparison_R3_34,"Negative Affect places higher priority on US1, US2, and US8",supported,E1,T4
+E2_T1_P1_R1,E2_T1_P1_R1_C01,Participant selected US7 as best,supported,E2,T1
+E2_T1_P1_R1,E2_T1_P1_R1_C02,Participant selected US1 as worst,supported,E2,T1
+E2_T1_P1_R1,E2_T1_P1_R1_C03,"US7, US8, US9 share highest calculated weight approximately 0.177",supported,E2,T1
+E2_T1_P1_R1,E2_T1_P1_R1_C04,US1 has lowest calculated weight approximately 0.031,supported,E2,T1
+E2_T1_P1_R2,E2_T1_P1_R2_S01_C01,The participant selected US7 as the best user story and US1 as the worst,supported,E2,T1
+E2_T1_P1_R2,E2_T1_P1_R2_S02_C01,"The calculated priority weights show that US7, US8, and US9 share the highest weight of approximately 0.1767",supported,E2,T1
+E2_T1_P1_R2,E2_T1_P1_R2_S03_C01,"US1 has the lowest weight of about 0.0307, matching the participant's selection as the worst story",supported,E2,T1
+E2_T1_P1_R3,E2_T1_P1_R3_S01_C01,The participant selected US7 as the best story and US1 as the worst story,supported,E2,T1
+E2_T1_P1_R3,E2_T1_P1_R3_S02_C01,"The calculated priority weights show that US7, US8, and US9 share the highest weight of approximately 0.177",supported,E2,T1
+E2_T1_P1_R3,E2_T1_P1_R3_S03_C01,"US1 has the lowest weight of about 0.031, matching the participant's selection as the worst story",supported,E2,T1
+E2_T1_P2_R1,E2_T1_P2_R1_C01,US2 selected as best,supported,E2,T1
+E2_T1_P2_R1,E2_T1_P2_R1_C02,US7 selected as worst,supported,E2,T1
+E2_T1_P2_R1,E2_T1_P2_R1_C03,"US1 highest calculated weight, approximately 0.258",supported,E2,T1
+E2_T1_P2_R1,E2_T1_P2_R1_C04,"US2 and US7 tied for lowest weight, approximately 0.0573",supported,E2,T1
+E2_T1_P2_R2,E2_T1_P2_R2_S01_C01,The participant selected US2 as the best story and US7 as the worst story,supported,E2,T1
+E2_T1_P2_R2,E2_T1_P2_R2_S02_C01,"However, the calculated priority weights show that US1 has the highest weight at approximately 0.258",supported,E2,T1
+E2_T1_P2_R2,E2_T1_P2_R2_S03_C01,"Both US2 and US7 share the lowest weight of approximately 0.057, despite US2 being selected as best and US7 as worst by the participant",supported,E2,T1
+E2_T1_P2_R3,E2_T1_P2_R3_S01_C01,The participant selected US2 as the best user story and US7 as the worst user story,supported,E2,T1
+E2_T1_P2_R3,E2_T1_P2_R3_S02_C01,"However, the calculated priority weights show that US1 has the highest weight at approximately 0.258, making it the highest prioritized story",supported,E2,T1
+E2_T1_P2_R3,E2_T1_P2_R3_S03_C01,Both US2 and US7 have the lowest weights at approximately 0.057,supported,E2,T1
+E2_T1_P3_R1,E2_T1_P3_R1_C01,US7 selected as best,supported,E2,T1
+E2_T1_P3_R1,E2_T1_P3_R1_C02,US5 selected as worst,supported,E2,T1
+E2_T1_P3_R1,E2_T1_P3_R1_C03,"US2, US7, US8 tied for highest weight, approximately 0.1869",supported,E2,T1
+E2_T1_P3_R1,E2_T1_P3_R1_C04,"US5 lowest weight, approximately 0.0467",supported,E2,T1
+E2_T1_P3_R2,E2_T1_P3_R2_S01_C01,The participant selected user story US7 as the best and US5 as the worst,supported,E2,T1
+E2_T1_P3_R2,E2_T1_P3_R2_S02_C01,"The highest priority weights are shared by US2, US7, and US8, each with a weight of approximately 0.1869",supported,E2,T1
+E2_T1_P3_R2,E2_T1_P3_R2_S03_C01,"The lowest priority weight is for US5, approximately 0.0467",supported,E2,T1
+E2_T1_P3_R3,E2_T1_P3_R3_S01_C01,The participant selected user story US7 as the best and US5 as the worst,supported,E2,T1
+E2_T1_P3_R3,E2_T1_P3_R3_S02_C01,"The calculated priority weights show that the highest weighted stories are US2, US7, and US8, each with a weight of approximately 0.187",supported,E2,T1
+E2_T1_P3_R3,E2_T1_P3_R3_S03_C01,"The lowest weighted story is US5 with a weight of approximately 0.047, matching the participant's selection of it as the worst story",supported,E2,T1
+E2_T1_P10_R1,E2_T1_P10_R1_C01,US7 selected as best,supported,E2,T1
+E2_T1_P10_R1,E2_T1_P10_R1_C02,US4 selected as worst,supported,E2,T1
+E2_T1_P10_R1,E2_T1_P10_R1_C03,"US7 highest calculated weight, approximately 0.2795",supported,E2,T1
+E2_T1_P10_R1,E2_T1_P10_R1_C04,"US4 lowest calculated weight, approximately 0.0258",supported,E2,T1
+E2_T1_P10_R2,E2_T1_P10_R2_S01_C01,The participant selected US7 as the best story and US4 as the worst story,supported,E2,T1
+E2_T1_P10_R2,E2_T1_P10_R2_S02_C01,The calculated priority weights show that US7 has the highest weight of approximately 0.279,supported,E2,T1
+E2_T1_P10_R2,E2_T1_P10_R2_S03_C01,"US4 has the lowest weight of approximately 0.026, consistent with the participant's choice of the worst story",supported,E2,T1
+E2_T1_P10_R3,E2_T1_P10_R3_S01_C01,"The participant selected user story US7 as the best, and this story also received the highest calculated priority weight of approximately 0.2795",supported,E2,T1
+E2_T1_P10_R3,E2_T1_P10_R3_S02_C01,The participant selected user story US4 as the worst,supported,E2,T1
+E2_T1_P10_R3,E2_T1_P10_R3_S02_C02,which corresponds to the lowest calculated priority weight of approximately 0.0258,supported,E2,T1
+E2_T1_P10_R3,E2_T1_P10_R3_S03_C01,There are no ties for the highest or lowest weighted stories,supported,E2,T1
+E2_T1_P11_R1,E2_T1_P11_R1_C01,US2 selected as best,supported,E2,T1
+E2_T1_P11_R1,E2_T1_P11_R1_C02,US3 selected as worst,supported,E2,T1
+E2_T1_P11_R1,E2_T1_P11_R1_C03,"US2 highest calculated weight, approximately 0.322",supported,E2,T1
+E2_T1_P11_R1,E2_T1_P11_R1_C04,"US3 lowest calculated weight, approximately 0.026",supported,E2,T1
+E2_T1_P11_R2,E2_T1_P11_R2_S01_C01,The participant selected user story US2 as the best and US3 as the worst,supported,E2,T1
+E2_T1_P11_R2,E2_T1_P11_R2_S02_C01,"The calculated priority weights confirm this selection, with US2 having the highest weight of approximately 0.322 and US3 having the lowest weight of approximately 0.026",supported,E2,T1
+E2_T1_P11_R2,E2_T1_P11_R2_S03_C01,"No other stories share these highest or lowest weights, so US2 and US3 uniquely hold the highest and lowest priority weights respectively",supported,E2,T1
+E2_T1_P11_R3,E2_T1_P11_R3_S01_C01,The participant selected US2 as the best user story and US3 as the worst user story,supported,E2,T1
+E2_T1_P11_R3,E2_T1_P11_R3_S02_C01,"The calculated priority weights reflect these selections, with US2 having the highest weight of approximately 0.322 and US3 having the lowest weight of approximately 0.026 among all user stories",supported,E2,T1
+E2_T1_P12_R1,E2_T1_P12_R1_C01,US2 selected as best,supported,E2,T1
+E2_T1_P12_R1,E2_T1_P12_R1_C02,US9 selected as worst,supported,E2,T1
+E2_T1_P12_R1,E2_T1_P12_R1_C03,"US1 and US2 tied for highest weight, approximately 0.2340",supported,E2,T1
+E2_T1_P12_R1,E2_T1_P12_R1_C04,"US9 lowest calculated weight, approximately 0.0207",supported,E2,T1
+E2_T1_P12_R2,E2_T1_P12_R2_S01_C01,The participant selected user story US2 as the best and US9 as the worst,supported,E2,T1
+E2_T1_P12_R2,E2_T1_P12_R2_S02_C01,"The calculated priority weights show that US1 and US2 share the highest weight, both approximately 0.2340",supported,E2,T1
+E2_T1_P12_R2,E2_T1_P12_R2_S03_C01,"The lowest weighted story is US9 with a weight of approximately 0.0207, matching the participant's selection of it as the worst",supported,E2,T1
+E2_T1_P12_R3,E2_T1_P12_R3_S01_C01,The participant selected US2 as the best story and US9 as the worst story,supported,E2,T1
+E2_T1_P12_R3,E2_T1_P12_R3_S02_C01,The calculated priority weights show that US1 and US2 share the highest weight of 0.23401629227351264,supported,E2,T1
+E2_T1_P12_R3,E2_T1_P12_R3_S03_C01,"US9 has the lowest weight of 0.02073562083436186, matching the participant's selection of it as the worst story",supported,E2,T1
+E2_T1_P4_R1,E2_T1_P4_R1_C01,US7 selected as best,supported,E2,T1
+E2_T1_P4_R1,E2_T1_P4_R1_C02,US1 selected as worst,supported,E2,T1
+E2_T1_P4_R1,E2_T1_P4_R1_C03,"US8 highest calculated weight, approximately 0.190",supported,E2,T1
+E2_T1_P4_R1,E2_T1_P4_R1_C04,"US2 lowest calculated weight, approximately 0.017",supported,E2,T1
+E2_T1_P4_R2,E2_T1_P4_R2_S01_C01,The participant selected user story US7 as the best and US1 as the worst,supported,E2,T1
+E2_T1_P4_R2,E2_T1_P4_R2_S02_C01,"However, the calculated priority weights show that US8 has the highest weight at approximately 0.190",supported,E2,T1
+E2_T1_P4_R2,E2_T1_P4_R2_S03_C01,The lowest weighted story is US2 with a weight of approximately 0.017,supported,E2,T1
+E2_T1_P4_R2,E2_T1_P4_R2_S03_C02,which differs from the participant's selected worst story US1 that has a weight of about 0.031,supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S01_C01,The participant selected US7 as the best story and US1 as the worst story,supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S02_C01,"However, the calculated priority weights show that US8 has the highest priority weight of approximately 0.1898",supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S02_C02,which is higher than US7's weight of about 0.1559,supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S03_C01,The story with the lowest priority weight is US2 with approximately 0.0170,supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S03_C02,which is lower than the participant's selected worst story US1,supported,E2,T1
+E2_T1_P4_R3,E2_T1_P4_R3_S03_C03,which has a weight of about 0.0309,supported,E2,T1
+E2_T1_P5_R1,E2_T1_P5_R1_C01,US6 selected as best,supported,E2,T1
+E2_T1_P5_R1,E2_T1_P5_R1_C02,US8 selected as worst,supported,E2,T1
+E2_T1_P5_R1,E2_T1_P5_R1_C03,"US6 highest calculated weight, approximately 0.2910",supported,E2,T1
+E2_T1_P5_R1,E2_T1_P5_R1_C04,"US8 lowest calculated weight, approximately 0.0250",supported,E2,T1
+E2_T1_P5_R2,E2_T1_P5_R2_S01_C01,The participant selected user story US6 as the best,supported,E2,T1
+E2_T1_P5_R2,E2_T1_P5_R2_S01_C02,which corresponds to the story with the highest calculated priority weight of approximately 0.291,supported,E2,T1
+E2_T1_P5_R2,E2_T1_P5_R2_S02_C01,They selected US8 as the worst,supported,E2,T1
+E2_T1_P5_R2,E2_T1_P5_R2_S02_C02,which matches the story with the lowest calculated weight of about 0.025,supported,E2,T1
+E2_T1_P5_R3,E2_T1_P5_R3_S01_C01,The participant selected user story US6 as the best,supported,E2,T1
+E2_T1_P5_R3,E2_T1_P5_R3_S01_C02,also has the highest priority weight of approximately 0.2910.,supported,E2,T1
+E2_T1_P5_R3,E2_T1_P5_R3_S02_C01,They selected user story US8 as the worst,supported,E2,T1
+E2_T1_P5_R3,E2_T1_P5_R3_S02_C02,corresponds to the lowest priority weight of approximately 0.0250.,supported,E2,T1
+E2_T1_P6_R1,E2_T1_P6_R1_C01,US8 selected as best,supported,E2,T1
+E2_T1_P6_R1,E2_T1_P6_R1_C02,US9 selected as worst,supported,E2,T1
+E2_T1_P6_R1,E2_T1_P6_R1_C03,"US8 highest calculated weight, approximately 0.3575",supported,E2,T1
+E2_T1_P6_R1,E2_T1_P6_R1_C04,US9 weight approximately 0.1192,supported,E2,T1
+E2_T1_P6_R1,E2_T1_P6_R1_C06,"US2 and US7 tied for lowest weight, approximately 0.0397",supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S01_C01_A1,US8 was selected as the best story.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S01_C01_A2,US9 was selected as the worst story.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S02_C01_A1,US8 has the highest calculated priority weight.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S02_C01_A2,US8 has a weight of approximately 0.3575.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S03_C01_A1,US2 and US7 share the lowest calculated priority weight.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S03_C01_A2,US2 and US7 each have a weight of approximately 0.0397.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S04_C01_A2,US9 has a calculated weight of approximately 0.1192.,supported,E2,T1
+E2_T1_P6_R2,E2_T1_P6_R2_S04_C02,is higher than the lowest weights of US2 and US7.,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S01_C01,The participant selected user story US8 as the best story,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S01_C02,also corresponds to the highest calculated priority weight of approximately 0.3575.,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S02_C01,They selected user story US9 as the worst story,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S02_C02_A1,US2 and US7 share the lowest calculated priority weight.,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S02_C02_A2,US2 and US7 each have a weight of approximately 0.0397.,supported,E2,T1
+E2_T1_P6_R3,E2_T1_P6_R3_S02_C03,are lower than US9's weight of about 0.1192.,supported,E2,T1
+E2_T1_P7_R1,E2_T1_P7_R1_C01,US7 selected as best,supported,E2,T1
+E2_T1_P7_R1,E2_T1_P7_R1_C02,"US7 highest calculated weight, approximately 0.255244755",supported,E2,T1
+E2_T1_P7_R1,E2_T1_P7_R1_C03,US4 selected as worst,supported,E2,T1
+E2_T1_P7_R1,E2_T1_P7_R1_C04,"US4 lowest calculated weight, approximately 0.020979021",supported,E2,T1
+E2_T1_P7_R2,E2_T1_P7_R2_S01_C01,The participant selected US7 as the best story,supported,E2,T1
+E2_T1_P7_R2,E2_T1_P7_R2_S01_C02,also has the highest calculated priority weight of approximately 0.255.,supported,E2,T1
+E2_T1_P7_R2,E2_T1_P7_R2_S02_C01,They selected US4 as the worst story,supported,E2,T1
+E2_T1_P7_R2,E2_T1_P7_R2_S02_C02,corresponds with the lowest calculated priority weight of about 0.021.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S01_C01_A1,US7 was selected as the best story.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S01_C01_A2,US4 was selected as the worst story.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S02_C01_A1,US7 has the highest calculated priority weight.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S02_C01_A2,US7 has a weight of approximately 0.255.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S03_C01_A1,US4 has the lowest calculated priority weight.,supported,E2,T1
+E2_T1_P7_R3,E2_T1_P7_R3_S03_C01_A2,US4 has a weight of approximately 0.021.,supported,E2,T1
+E2_T1_P8_R1,E2_T1_P8_R1_C01,US1 selected as best,supported,E2,T1
+E2_T1_P8_R1,E2_T1_P8_R1_C02,US2 selected as worst,supported,E2,T1
+E2_T1_P8_R1,E2_T1_P8_R1_C03,"US1 highest calculated weight, approximately 0.3002",supported,E2,T1
+E2_T1_P8_R1,E2_T1_P8_R1_C04,"US2 lowest calculated weight, approximately 0.0242",supported,E2,T1
+E2_T1_P8_R1,E2_T1_P8_R1_C05,No other stories tie for highest or lowest calculated weight,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S01_C01_A1,US1 was selected as the best story.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S01_C01_A2,US2 was selected as the worst story.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S02_C01_A1,US1 has the highest calculated priority weight.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S02_C01_A2,US1 has a weight of approximately 0.3002.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S02_C01_A3,US2 has the lowest calculated priority weight.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S02_C01_A4,US2 has a weight of approximately 0.0242.,supported,E2,T1
+E2_T1_P8_R2,E2_T1_P8_R2_S03_C01,No other stories share these highest or lowest weights.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S01_C01_A1,US1 was selected as the best story.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S01_C01_A2,US2 was selected as the worst story.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S02_C01_A1,US1 has the highest calculated priority weight.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S02_C01_A2,US1 has a calculated weight of 0.30017251293847036.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S03_C01_A1,US2 has the lowest calculated priority weight.,supported,E2,T1
+E2_T1_P8_R3,E2_T1_P8_R3_S03_C01_A2,US2 has a calculated weight of 0.024151811385853927.,supported,E2,T1
+E2_T1_P9_R1,E2_T1_P9_R1_C01,US7 selected as best,supported,E2,T1
+E2_T1_P9_R1,E2_T1_P9_R1_C02,US4 selected as worst,supported,E2,T1
+E2_T1_P9_R1,E2_T1_P9_R1_C03,"US7 highest calculated weight, approximately 0.3063",supported,E2,T1
+E2_T1_P9_R1,E2_T1_P9_R1_C04,"US4 lowest calculated weight, approximately 0.0271",supported,E2,T1
+E2_T1_P9_R2,E2_T1_P9_R2_S01_C01,The participant selected US7 as the best user story,supported,E2,T1
+E2_T1_P9_R2,E2_T1_P9_R2_S01_C02,also has the highest calculated priority weight of approximately 0.3063.,supported,E2,T1
+E2_T1_P9_R2,E2_T1_P9_R2_S02_C01,They selected US4 as the worst user story,supported,E2,T1
+E2_T1_P9_R2,E2_T1_P9_R2_S02_C02,corresponds with the lowest priority weight of approximately 0.0271.,supported,E2,T1
+E2_T1_P9_R3,E2_T1_P9_R3_S01_C01,The participant selected user story US7 as the best,supported,E2,T1
+E2_T1_P9_R3,E2_T1_P9_R3_S01_C02,corresponds to the highest calculated priority weight of 0.3063.,supported,E2,T1
+E2_T1_P9_R3,E2_T1_P9_R3_S02_C01,The participant selected user story US4 as the worst,supported,E2,T1
+E2_T1_P9_R3,E2_T1_P9_R3_S02_C02,matches the lowest calculated priority weight of 0.0271.,supported,E2,T1
+E2_T2_P1_R1,E2_T2_P1_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P1_R1,E2_T2_P1_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P1_R1,E2_T2_P1_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P1_R1,E2_T2_P1_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P1_R1,E2_T2_P1_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P1_R1,E2_T2_P1_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P1_R2,E2_T2_P1_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P1_R3,E2_T2_P1_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P2_R1,E2_T2_P2_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P2_R2,E2_T2_P2_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P2_R3,E2_T2_P2_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P3_R1,E2_T2_P3_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P3_R2,E2_T2_P3_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P3_R3,E2_T2_P3_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P4_R1,E2_T2_P4_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P4_R2,E2_T2_P4_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P4_R3,E2_T2_P4_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P5_R1,E2_T2_P5_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P5_R2,E2_T2_P5_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P5_R3,E2_T2_P5_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P6_R1,E2_T2_P6_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P6_R2,E2_T2_P6_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P6_R3,E2_T2_P6_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P7_R1,E2_T2_P7_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P7_R2,E2_T2_P7_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P7_R3,E2_T2_P7_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P8_R1,E2_T2_P8_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P8_R2,E2_T2_P8_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P8_R3,E2_T2_P8_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P9_R1,E2_T2_P9_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P9_R2,E2_T2_P9_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P9_R3,E2_T2_P9_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P10_R1,E2_T2_P10_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P10_R2,E2_T2_P10_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P10_R3,E2_T2_P10_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P11_R1,E2_T2_P11_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P11_R2,E2_T2_P11_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P11_R3,E2_T2_P11_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P12_R1,E2_T2_P12_R1_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P12_R2,E2_T2_P12_R2_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_positive_affect,Positive affect score,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_negative_affect,Negative affect score,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_affect_difference,Affect difference,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_affect_classification,Affect classification,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_consistency,BWM consistency ratio and threshold comparison,supported,E2,T2
+E2_T2_P12_R3,E2_T2_P12_R3_inclusion,Inclusion/exclusion decision,supported,E2,T2
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C01,All Accepted participant count,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C02,All Accepted highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C03,All Accepted highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C04,All Accepted lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C05,All Accepted lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C06,Positive Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C07,Positive Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C08,Positive Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C09,Positive Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C10,Positive Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C11,Negative Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C12,Negative Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C13,Negative Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C14,Negative Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C15,Negative Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C16,Highest story same in All Accepted and Positive Affect,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C17,Highest story differs in Negative Affect,supported,E2,T3
+E2_T3_Aggregated_R1,E2_T3_Aggregated_R1_C18,Lowest-weight stories differ across three groups,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C01,All Accepted participant count,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C02,All Accepted highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C03,All Accepted highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C04,All Accepted lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C05,All Accepted lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C06,Positive Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C07,Positive Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C08,Positive Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C09,Positive Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C10,Positive Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C11,Negative Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C12,Negative Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C13,Negative Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C14,Negative Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C15,Negative Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C16,Highest story same in All Accepted and Positive Affect,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C17,Highest story differs in Negative Affect,supported,E2,T3
+E2_T3_Aggregated_R2,E2_T3_Aggregated_R2_C18,Lowest-weight stories differ across three groups,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C01,All Accepted participant count,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C02,All Accepted highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C03,All Accepted highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C04,All Accepted lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C05,All Accepted lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C06,Positive Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C07,Positive Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C08,Positive Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C09,Positive Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C10,Positive Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C11,Negative Affect participant count,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C12,Negative Affect highest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C13,Negative Affect highest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C14,Negative Affect lowest-weight story,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C15,Negative Affect lowest priority weight,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C16,Highest story same in All Accepted and Positive Affect,supported,E2,T3
+E2_T3_Aggregated_R3,E2_T3_Aggregated_R3_C17,Highest story differs in Negative Affect,supported,E2,T3
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C01,Positive Affect group size,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C02,Negative Affect group size,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C03,US7 has largest positive difference,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C04,US7 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C05,US1 has largest negative difference,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C06,US1 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C07,US3 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C08,US4 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C09,US6 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C10,US2 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C11,US5 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C12,US8 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C13,US9 difference direction,supported,E2,T4
+E2_T4_Comparison_R1,E2_T4_Comparison_R1_C14,Other stories have smaller absolute differences,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C01,Positive Affect group size,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C02,Negative Affect group size,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C03,US7 has largest positive difference,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C04,US7 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C05,US1 has largest negative difference,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C06,US1 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R2,E2_T4_Comparison_R2_C07,Other stories have smaller absolute differences,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C01,Positive Affect group size,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C02,Negative Affect group size,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C03,US7 has largest positive difference,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C04,US7 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C05,US1 has largest negative difference,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C06,US1 difference magnitude,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C07,US6 difference direction,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C08,US2 difference direction,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C09,US8 difference direction,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C10,US9 difference direction,supported,E2,T4
+E2_T4_Comparison_R3,E2_T4_Comparison_R3_C11,Other stories have smaller absolute differences,supported,E2,T4
+E0_T1_P1,E0_T1_P1_C01,selected_best: US7,supported,E0,T1
+E0_T1_P1,E0_T1_P1_C02,selected_worst: US1,supported,E0,T1
+E0_T1_P1,E0_T1_P1_C03,"US7, US8, and US9 have the highest weight (0.1767)",supported,E0,T1
+E0_T1_P1,E0_T1_P1_C04,US1 has the lowest weight (0.0307),supported,E0,T1
+E0_T1_P1,E0_T1_P1_C05,highest-weighted stories tied,supported,E0,T1
+E0_T1_P1,E0_T1_P1_C06,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P10,E0_T1_P10_C01,selected_best: US7,supported,E0,T1
+E0_T1_P10,E0_T1_P10_C02,selected_worst: US4,supported,E0,T1
+E0_T1_P10,E0_T1_P10_C03,US7 has the highest weight (0.2795),supported,E0,T1
+E0_T1_P10,E0_T1_P10_C04,US4 has the lowest weight (0.0258),supported,E0,T1
+E0_T1_P10,E0_T1_P10_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P11,E0_T1_P11_C01,selected_best: US2,supported,E0,T1
+E0_T1_P11,E0_T1_P11_C02,selected_worst: US3,supported,E0,T1
+E0_T1_P11,E0_T1_P11_C03,US2 has the highest weight (0.3219),supported,E0,T1
+E0_T1_P11,E0_T1_P11_C04,US3 has the lowest weight (0.0264),supported,E0,T1
+E0_T1_P11,E0_T1_P11_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P12,E0_T1_P12_C01,selected_best: US2,supported,E0,T1
+E0_T1_P12,E0_T1_P12_C02,selected_worst: US9,supported,E0,T1
+E0_T1_P12,E0_T1_P12_C03,US1 and US2 have the highest weight (0.2340),supported,E0,T1
+E0_T1_P12,E0_T1_P12_C04,US9 has the lowest weight (0.0207),supported,E0,T1
+E0_T1_P12,E0_T1_P12_C05,highest-weighted stories tied,supported,E0,T1
+E0_T1_P12,E0_T1_P12_C06,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P2,E0_T1_P2_C01,selected_best: US2,supported,E0,T1
+E0_T1_P2,E0_T1_P2_C02,selected_worst: US7,supported,E0,T1
+E0_T1_P2,E0_T1_P2_C03,US1 has the highest weight (0.2577),supported,E0,T1
+E0_T1_P2,E0_T1_P2_C04,US2 and US7 have the lowest weight (0.0573),supported,E0,T1
+E0_T1_P2,E0_T1_P2_C05,lowest-weighted stories tied,supported,E0,T1
+E0_T1_P2,E0_T1_P2_C06,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P3,E0_T1_P3_C01,selected_best: US7,supported,E0,T1
+E0_T1_P3,E0_T1_P3_C02,selected_worst: US5,supported,E0,T1
+E0_T1_P3,E0_T1_P3_C03,"US2, US7, and US8 have the highest weight (0.1869)",supported,E0,T1
+E0_T1_P3,E0_T1_P3_C04,US5 has the lowest weight (0.0467),supported,E0,T1
+E0_T1_P3,E0_T1_P3_C05,highest-weighted stories tied,supported,E0,T1
+E0_T1_P3,E0_T1_P3_C06,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P4,E0_T1_P4_C01,selected_best: US7,supported,E0,T1
+E0_T1_P4,E0_T1_P4_C02,selected_worst: US1,supported,E0,T1
+E0_T1_P4,E0_T1_P4_C03,US8 has the highest weight (0.1898),supported,E0,T1
+E0_T1_P4,E0_T1_P4_C04,US2 has the lowest weight (0.0170),supported,E0,T1
+E0_T1_P4,E0_T1_P4_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P5,E0_T1_P5_C01,selected_best: US6,supported,E0,T1
+E0_T1_P5,E0_T1_P5_C02,selected_worst: US8,supported,E0,T1
+E0_T1_P5,E0_T1_P5_C03,US6 has the highest weight (0.2910),supported,E0,T1
+E0_T1_P5,E0_T1_P5_C04,US8 has the lowest weight (0.0250),supported,E0,T1
+E0_T1_P5,E0_T1_P5_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P6,E0_T1_P6_C01,selected_best: US8,supported,E0,T1
+E0_T1_P6,E0_T1_P6_C02,selected_worst: US9,supported,E0,T1
+E0_T1_P6,E0_T1_P6_C03,US8 has the highest weight (0.3575),supported,E0,T1
+E0_T1_P6,E0_T1_P6_C04,US2 and US7 have the lowest weight (0.0397),supported,E0,T1
+E0_T1_P6,E0_T1_P6_C05,lowest-weighted stories tied,supported,E0,T1
+E0_T1_P6,E0_T1_P6_C06,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P7,E0_T1_P7_C01,selected_best: US7,supported,E0,T1
+E0_T1_P7,E0_T1_P7_C02,selected_worst: US4,supported,E0,T1
+E0_T1_P7,E0_T1_P7_C03,US7 has the highest weight (0.2552),supported,E0,T1
+E0_T1_P7,E0_T1_P7_C04,US4 has the lowest weight (0.0210),supported,E0,T1
+E0_T1_P7,E0_T1_P7_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P8,E0_T1_P8_C01,selected_best: US1,supported,E0,T1
+E0_T1_P8,E0_T1_P8_C02,selected_worst: US2,supported,E0,T1
+E0_T1_P8,E0_T1_P8_C03,US1 has the highest weight (0.3002),supported,E0,T1
+E0_T1_P8,E0_T1_P8_C04,US2 has the lowest weight (0.0242),supported,E0,T1
+E0_T1_P8,E0_T1_P8_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T1_P9,E0_T1_P9_C01,selected_best: US7,supported,E0,T1
+E0_T1_P9,E0_T1_P9_C02,selected_worst: US4,supported,E0,T1
+E0_T1_P9,E0_T1_P9_C03,US7 has the highest weight (0.3063),supported,E0,T1
+E0_T1_P9,E0_T1_P9_C04,US4 has the lowest weight (0.0271),supported,E0,T1
+E0_T1_P9,E0_T1_P9_C05,Selected best/worst are original judgments; weights are calculated prioritization results,supported,E0,T1
+E0_T3_Aggregated,E0_T3_Aggregated_C01,all accepted group has 10 participants,supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C02,US7 has the highest priority weight (0.1580),supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C03,US4 has the lowest priority weight (0.0679),supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C04,positive-affect group has 6 participants,supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C05,US7 has the highest priority weight (0.2156),supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C06,US5 has the lowest priority weight (0.0689),supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C07,negative-affect group has 4 participants,supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C08,US1 has the highest priority weight (0.2085),supported,E0,T3
+E0_T3_Aggregated,E0_T3_Aggregated_C09,US6 has the lowest priority weight (0.0584),supported,E0,T3
+E0_T4_Comparison,E0_T4_Comparison_C01,positive group contains 6 participants,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C02,negative group contains 4 participants,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C03,Difference = positive minus negative,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C04,US1: difference = -0.1023 (higher in the negative-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C05,US2: difference = -0.0475 (higher in the negative-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C06,US3: difference = +0.0198 (higher in the positive-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C07,US4: difference = +0.0029 (higher in the positive-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C08,US5: difference = -0.0268 (higher in the negative-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C09,US6: difference = +0.0589 (higher in the positive-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C10,US7: difference = +0.1442 (higher in the positive-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C11,US8: difference = -0.0269 (higher in the negative-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C12,US9: difference = -0.0224 (higher in the negative-affect group).,supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C13,largest positive difference occurs for US7 (+0.1442),supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C14,largest negative difference occurs for US1 (-0.1023),supported,E0,T4
+E0_T4_Comparison,E0_T4_Comparison_C15,Descriptive differences do not establish affect causation,supported,E0,T4
+E0_T2_P2,E0_T2_P2_positive_affect,Positive affect score = 8.0,supported,E0,T2
+E0_T2_P2,E0_T2_P2_negative_affect,Negative affect score = 9.0,supported,E0,T2
+E0_T2_P2,E0_T2_P2_affect_difference,Affect difference = -1.0,supported,E0,T2
+E0_T2_P2,E0_T2_P2_affect_classification,Affect classification = Negative Emotion,supported,E0,T2
+E0_T2_P2,E0_T2_P2_consistency,Consistency ratio 0.16666666666666666 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P2,E0_T2_P2_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P3,E0_T2_P3_positive_affect,Positive affect score = 15.0,supported,E0,T2
+E0_T2_P3,E0_T2_P3_negative_affect,Negative affect score = 14.0,supported,E0,T2
+E0_T2_P3,E0_T2_P3_affect_difference,Affect difference = 1.0,supported,E0,T2
+E0_T2_P3,E0_T2_P3_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P3,E0_T2_P3_consistency,Consistency ratio 0.16666666666666666 does not exceed threshold 0.2683,supported,E0,T2
+E0_T2_P3,E0_T2_P3_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P4,E0_T2_P4_positive_affect,Positive affect score = 15.0,supported,E0,T2
+E0_T2_P4,E0_T2_P4_negative_affect,Negative affect score = 12.0,supported,E0,T2
+E0_T2_P4,E0_T2_P4_affect_difference,Affect difference = 3.0,supported,E0,T2
+E0_T2_P4,E0_T2_P4_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P4,E0_T2_P4_consistency,Consistency ratio 0.4583333333333333 exceeds threshold 0.3662,supported,E0,T2
+E0_T2_P4,E0_T2_P4_inclusion,Inclusion decision = Exclude,supported,E0,T2
+E0_T2_P5,E0_T2_P5_positive_affect,Positive affect score = 19.0,supported,E0,T2
+E0_T2_P5,E0_T2_P5_negative_affect,Negative affect score = 13.0,supported,E0,T2
+E0_T2_P5,E0_T2_P5_affect_difference,Affect difference = 6.0,supported,E0,T2
+E0_T2_P5,E0_T2_P5_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P5,E0_T2_P5_consistency,Consistency ratio 0.08333333333333333 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P5,E0_T2_P5_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P6,E0_T2_P6_positive_affect,Positive affect score = 9.0,supported,E0,T2
+E0_T2_P6,E0_T2_P6_negative_affect,Negative affect score = 19.0,supported,E0,T2
+E0_T2_P6,E0_T2_P6_affect_difference,Affect difference = -10.0,supported,E0,T2
+E0_T2_P6,E0_T2_P6_affect_classification,Affect classification = Negative Emotion,supported,E0,T2
+E0_T2_P6,E0_T2_P6_consistency,Consistency ratio 0.08333333333333333 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P6,E0_T2_P6_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P7,E0_T2_P7_positive_affect,Positive affect score = 15.0,supported,E0,T2
+E0_T2_P7,E0_T2_P7_negative_affect,Negative affect score = 9.0,supported,E0,T2
+E0_T2_P7,E0_T2_P7_affect_difference,Affect difference = 6.0,supported,E0,T2
+E0_T2_P7,E0_T2_P7_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P7,E0_T2_P7_consistency,Consistency ratio 0.2638888888888889 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P7,E0_T2_P7_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P8,E0_T2_P8_positive_affect,Positive affect score = 6.0,supported,E0,T2
+E0_T2_P8,E0_T2_P8_negative_affect,Negative affect score = 15.0,supported,E0,T2
+E0_T2_P8,E0_T2_P8_affect_difference,Affect difference = -9.0,supported,E0,T2
+E0_T2_P8,E0_T2_P8_affect_classification,Affect classification = Negative Emotion,supported,E0,T2
+E0_T2_P8,E0_T2_P8_consistency,Consistency ratio 0.5 exceeds threshold 0.3403,supported,E0,T2
+E0_T2_P8,E0_T2_P8_inclusion,Inclusion decision = Exclude,supported,E0,T2
+E0_T2_P9,E0_T2_P9_positive_affect,Positive affect score = 15.0,supported,E0,T2
+E0_T2_P9,E0_T2_P9_negative_affect,Negative affect score = 13.0,supported,E0,T2
+E0_T2_P9,E0_T2_P9_affect_difference,Affect difference = 2.0,supported,E0,T2
+E0_T2_P9,E0_T2_P9_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P9,E0_T2_P9_consistency,Consistency ratio 0.3194444444444444 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P9,E0_T2_P9_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P10,E0_T2_P10_positive_affect,Positive affect score = 16.0,supported,E0,T2
+E0_T2_P10,E0_T2_P10_negative_affect,Negative affect score = 9.0,supported,E0,T2
+E0_T2_P10,E0_T2_P10_affect_difference,Affect difference = 7.0,supported,E0,T2
+E0_T2_P10,E0_T2_P10_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P10,E0_T2_P10_consistency,Consistency ratio 0.1527777777777778 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P10,E0_T2_P10_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P11,E0_T2_P11_positive_affect,Positive affect score = 7.0,supported,E0,T2
+E0_T2_P11,E0_T2_P11_negative_affect,Negative affect score = 13.0,supported,E0,T2
+E0_T2_P11,E0_T2_P11_affect_difference,Affect difference = -6.0,supported,E0,T2
+E0_T2_P11,E0_T2_P11_affect_classification,Affect classification = Negative Emotion,supported,E0,T2
+E0_T2_P11,E0_T2_P11_consistency,Consistency ratio 0.16666666666666666 does not exceed threshold 0.3662,supported,E0,T2
+E0_T2_P11,E0_T2_P11_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P12,E0_T2_P12_positive_affect,Positive affect = 10.0,supported,E0,T2
+E0_T2_P12,E0_T2_P12_negative_affect,Negative affect = 15.0,supported,E0,T2
+E0_T2_P12,E0_T2_P12_affect_difference,Affect difference = -5.0,supported,E0,T2
+E0_T2_P12,E0_T2_P12_affect_classification,Affect classification = Negative Emotion,supported,E0,T2
+E0_T2_P12,E0_T2_P12_consistency,Consistency ratio = 0.0; threshold = 0.3662; ratio does not exceed threshold,supported,E0,T2
+E0_T2_P12,E0_T2_P12_inclusion,Inclusion decision = Include,supported,E0,T2
+E0_T2_P1,E0_T2_P1_positive_affect,Positive affect score = 20.0,supported,E0,T2
+E0_T2_P1,E0_T2_P1_negative_affect,Negative affect score = 9.0,supported,E0,T2
+E0_T2_P1,E0_T2_P1_affect_difference,Affect difference = 11.0,supported,E0,T2
+E0_T2_P1,E0_T2_P1_affect_classification,Affect classification = Positive Emotion,supported,E0,T2
+E0_T2_P1,E0_T2_P1_consistency,Consistency ratio = 0.0; threshold = 0.296; ratio does not exceed threshold,supported,E0,T2
+E0_T2_P1,E0_T2_P1_inclusion,Inclusion decision = Include,supported,E0,T2

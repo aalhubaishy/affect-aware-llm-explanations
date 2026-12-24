@@ -1,0 +1,35 @@
+{
+  "cases": 26,
+  "paired_explanations": 78,
+  "primary": {
+    "mean_difference_pp": -5.5,
+    "sign_test_p_two_sided": 0.00091052,
+    "bootstrap_95_ci_pp": [
+      -11.81,
+      2.35
+    ],
+    "e2_better_cases": 4,
+    "e1_better_cases": 21,
+    "tied_cases": 1
+  },
+  "substantive": {
+    "mean_difference_pp": 7.1,
+    "sign_test_p_two_sided": 0.0625,
+    "bootstrap_95_ci_pp": [
+      1.71,
+      14.1
+    ],
+    "e2_better_cases": 5,
+    "e1_better_cases": 0,
+    "tied_cases": 21
+  },
+  "methodological_notes": [
+    "Primary completeness retains all original protocol requirements.",
+    "Secondary substantive completeness excludes participant_identifier.",
+    "E2 omitted the exact case ID in all 72 T1/T2 explanations.",
+    "E2 structured validation did not require an identifier field.",
+    "All 78 E2 records passed initially without correction attempts.",
+    "T3 and T4 contain only one distinct case each.",
+    "Bootstrap intervals use case-level resampling."
+  ]
+}
