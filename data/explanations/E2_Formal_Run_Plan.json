@@ -1,0 +1,626 @@
+[
+  {
+    "run_id": "E2_T1_P1_R1",
+    "case_id": "T1_P1",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P1_R2",
+    "case_id": "T1_P1",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P1_R3",
+    "case_id": "T1_P1",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P2_R1",
+    "case_id": "T1_P2",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P2_R2",
+    "case_id": "T1_P2",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P2_R3",
+    "case_id": "T1_P2",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P3_R1",
+    "case_id": "T1_P3",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P3_R2",
+    "case_id": "T1_P3",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P3_R3",
+    "case_id": "T1_P3",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P4_R1",
+    "case_id": "T1_P4",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P4_R2",
+    "case_id": "T1_P4",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P4_R3",
+    "case_id": "T1_P4",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P5_R1",
+    "case_id": "T1_P5",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P5_R2",
+    "case_id": "T1_P5",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P5_R3",
+    "case_id": "T1_P5",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P6_R1",
+    "case_id": "T1_P6",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P6_R2",
+    "case_id": "T1_P6",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P6_R3",
+    "case_id": "T1_P6",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P7_R1",
+    "case_id": "T1_P7",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P7_R2",
+    "case_id": "T1_P7",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P7_R3",
+    "case_id": "T1_P7",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P8_R1",
+    "case_id": "T1_P8",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P8_R2",
+    "case_id": "T1_P8",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P8_R3",
+    "case_id": "T1_P8",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P9_R1",
+    "case_id": "T1_P9",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P9_R2",
+    "case_id": "T1_P9",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P9_R3",
+    "case_id": "T1_P9",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P10_R1",
+    "case_id": "T1_P10",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P10_R2",
+    "case_id": "T1_P10",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P10_R3",
+    "case_id": "T1_P10",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P11_R1",
+    "case_id": "T1_P11",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P11_R2",
+    "case_id": "T1_P11",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P11_R3",
+    "case_id": "T1_P11",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P12_R1",
+    "case_id": "T1_P12",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P12_R2",
+    "case_id": "T1_P12",
+    "task": "T1",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T1_P12_R3",
+    "case_id": "T1_P12",
+    "task": "T1",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P1_R1",
+    "case_id": "T2_P1",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P1_R2",
+    "case_id": "T2_P1",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P1_R3",
+    "case_id": "T2_P1",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P2_R1",
+    "case_id": "T2_P2",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P2_R2",
+    "case_id": "T2_P2",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P2_R3",
+    "case_id": "T2_P2",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P3_R1",
+    "case_id": "T2_P3",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P3_R2",
+    "case_id": "T2_P3",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P3_R3",
+    "case_id": "T2_P3",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P4_R1",
+    "case_id": "T2_P4",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P4_R2",
+    "case_id": "T2_P4",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P4_R3",
+    "case_id": "T2_P4",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P5_R1",
+    "case_id": "T2_P5",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P5_R2",
+    "case_id": "T2_P5",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P5_R3",
+    "case_id": "T2_P5",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P6_R1",
+    "case_id": "T2_P6",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P6_R2",
+    "case_id": "T2_P6",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P6_R3",
+    "case_id": "T2_P6",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P7_R1",
+    "case_id": "T2_P7",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P7_R2",
+    "case_id": "T2_P7",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P7_R3",
+    "case_id": "T2_P7",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P8_R1",
+    "case_id": "T2_P8",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P8_R2",
+    "case_id": "T2_P8",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P8_R3",
+    "case_id": "T2_P8",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P9_R1",
+    "case_id": "T2_P9",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P9_R2",
+    "case_id": "T2_P9",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P9_R3",
+    "case_id": "T2_P9",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P10_R1",
+    "case_id": "T2_P10",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P10_R2",
+    "case_id": "T2_P10",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P10_R3",
+    "case_id": "T2_P10",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P11_R1",
+    "case_id": "T2_P11",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P11_R2",
+    "case_id": "T2_P11",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P11_R3",
+    "case_id": "T2_P11",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P12_R1",
+    "case_id": "T2_P12",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P12_R2",
+    "case_id": "T2_P12",
+    "task": "T2",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T2_P12_R3",
+    "case_id": "T2_P12",
+    "task": "T2",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T3_Aggregated_R1",
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T3_Aggregated_R2",
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T3_Aggregated_R3",
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T4_Comparison_R1",
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "repetition": 1,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T4_Comparison_R2",
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "repetition": 2,
+    "configuration": "E2",
+    "run_type": "formal"
+  },
+  {
+    "run_id": "E2_T4_Comparison_R3",
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "repetition": 3,
+    "configuration": "E2",
+    "run_type": "formal"
+  }
+]

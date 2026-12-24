@@ -1,0 +1,15 @@
+Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.
+Case ID: T2_P1
+
+Use the following evidence to produce the required structured response.
+
+Evidence:
+{
+  "positive_affect": 20.0,
+  "negative_affect": 9.0,
+  "affect_difference": 11.0,
+  "affect_classification": "Positive Emotion",
+  "consistency_ratio": 0.0,
+  "consistency_threshold": 0.296,
+  "inclusion_decision": "Include"
+}

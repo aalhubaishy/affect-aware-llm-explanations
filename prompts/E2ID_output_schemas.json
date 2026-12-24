@@ -1,0 +1,282 @@
+{
+  "T1": {
+    "type": "object",
+    "properties": {
+      "participant_id": {
+        "type": "string"
+      },
+      "selected_best_story": {
+        "type": "string"
+      },
+      "selected_worst_story": {
+        "type": "string"
+      },
+      "highest_weighted_stories": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "lowest_weighted_stories": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "highest_weight": {
+        "type": "number"
+      },
+      "lowest_weight": {
+        "type": "number"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "participant_id",
+      "selected_best_story",
+      "selected_worst_story",
+      "highest_weighted_stories",
+      "lowest_weighted_stories",
+      "highest_weight",
+      "lowest_weight",
+      "explanation"
+    ],
+    "additionalProperties": false
+  },
+  "T2": {
+    "type": "object",
+    "properties": {
+      "participant_id": {
+        "type": "string"
+      },
+      "positive_affect": {
+        "type": "number"
+      },
+      "negative_affect": {
+        "type": "number"
+      },
+      "affect_difference": {
+        "type": "number"
+      },
+      "affect_classification": {
+        "type": "string"
+      },
+      "consistency_ratio": {
+        "type": "number"
+      },
+      "consistency_threshold": {
+        "type": "number"
+      },
+      "inclusion_decision": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "participant_id",
+      "positive_affect",
+      "negative_affect",
+      "affect_difference",
+      "affect_classification",
+      "consistency_ratio",
+      "consistency_threshold",
+      "inclusion_decision",
+      "explanation"
+    ],
+    "additionalProperties": false
+  },
+  "T3": {
+    "type": "object",
+    "properties": {
+      "All_Accepted": {
+        "type": "object",
+        "properties": {
+          "participant_count": {
+            "type": "integer"
+          },
+          "highest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lowest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "highest_weight": {
+            "type": "number"
+          },
+          "lowest_weight": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "participant_count",
+          "highest_weighted_stories",
+          "lowest_weighted_stories",
+          "highest_weight",
+          "lowest_weight"
+        ],
+        "additionalProperties": false
+      },
+      "Positive_Affect": {
+        "type": "object",
+        "properties": {
+          "participant_count": {
+            "type": "integer"
+          },
+          "highest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lowest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "highest_weight": {
+            "type": "number"
+          },
+          "lowest_weight": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "participant_count",
+          "highest_weighted_stories",
+          "lowest_weighted_stories",
+          "highest_weight",
+          "lowest_weight"
+        ],
+        "additionalProperties": false
+      },
+      "Negative_Affect": {
+        "type": "object",
+        "properties": {
+          "participant_count": {
+            "type": "integer"
+          },
+          "highest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lowest_weighted_stories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "highest_weight": {
+            "type": "number"
+          },
+          "lowest_weight": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "participant_count",
+          "highest_weighted_stories",
+          "lowest_weighted_stories",
+          "highest_weight",
+          "lowest_weight"
+        ],
+        "additionalProperties": false
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "All_Accepted",
+      "Positive_Affect",
+      "Negative_Affect",
+      "explanation"
+    ],
+    "additionalProperties": false
+  },
+  "T4": {
+    "type": "object",
+    "properties": {
+      "positive_affect_group_size": {
+        "type": "integer"
+      },
+      "negative_affect_group_size": {
+        "type": "integer"
+      },
+      "weight_differences": {
+        "type": "object",
+        "properties": {
+          "US1": {
+            "type": "number"
+          },
+          "US2": {
+            "type": "number"
+          },
+          "US3": {
+            "type": "number"
+          },
+          "US4": {
+            "type": "number"
+          },
+          "US5": {
+            "type": "number"
+          },
+          "US6": {
+            "type": "number"
+          },
+          "US7": {
+            "type": "number"
+          },
+          "US8": {
+            "type": "number"
+          },
+          "US9": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "US1",
+          "US2",
+          "US3",
+          "US4",
+          "US5",
+          "US6",
+          "US7",
+          "US8",
+          "US9"
+        ],
+        "additionalProperties": false
+      },
+      "largest_positive_difference_story": {
+        "type": "string"
+      },
+      "largest_negative_difference_story": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "positive_affect_group_size",
+      "negative_affect_group_size",
+      "weight_differences",
+      "largest_positive_difference_story",
+      "largest_negative_difference_story",
+      "explanation"
+    ],
+    "additionalProperties": false
+  }
+}

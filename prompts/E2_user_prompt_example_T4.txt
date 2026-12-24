@@ -1,0 +1,52 @@
+Task: Compare the aggregated prioritization results of the positive-affect and negative-affect groups.
+Case ID: T4_Comparison
+
+Use the following evidence to produce the required structured response.
+
+Evidence:
+{
+  "aggregation_groups": {
+    "All_Accepted": {
+      "participant_count": 10,
+      "user_story_weights": {
+        "US1": 0.1470994671051336,
+        "US2": 0.1347163158051335,
+        "US3": 0.07619739420583603,
+        "US4": 0.06788634105764775,
+        "US5": 0.07958821755186828,
+        "US6": 0.09373451853705711,
+        "US7": 0.15795463461125284,
+        "US8": 0.1422711916037432,
+        "US9": 0.10055191942232736
+      }
+    },
+    "Positive_Affect": {
+      "participant_count": 6,
+      "user_story_weights": {
+        "US1": 0.10618847062963721,
+        "US2": 0.11570065812963719,
+        "US3": 0.08411246327513444,
+        "US4": 0.06906551617836376,
+        "US5": 0.06887455068518822,
+        "US6": 0.11730265835185488,
+        "US7": 0.21563246743227418,
+        "US8": 0.1315153912530915,
+        "US9": 0.09160782406481861
+      }
+    },
+    "Negative_Affect": {
+      "participant_count": 4,
+      "user_story_weights": {
+        "US1": 0.20846596181837815,
+        "US2": 0.16323980231837787,
+        "US3": 0.06432479060188838,
+        "US4": 0.06611757837657369,
+        "US5": 0.09565871785188837,
+        "US6": 0.05838230881486044,
+        "US7": 0.07143788537972087,
+        "US8": 0.15840489212972084,
+        "US9": 0.11396806245859045
+      }
+    }
+  }
+}

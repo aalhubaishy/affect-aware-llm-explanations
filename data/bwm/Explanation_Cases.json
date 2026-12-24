@@ -1,0 +1,510 @@
+[
+  {
+    "case_id": "T1_P1",
+    "task": "T1",
+    "participant_id": "P1",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.030721966205837167,
+        "US2": 0.03993855606758832,
+        "US3": 0.09984639016897079,
+        "US4": 0.09984639016897079,
+        "US5": 0.09984639016897079,
+        "US6": 0.09984639016897079,
+        "US7": 0.17665130568356371,
+        "US8": 0.17665130568356371,
+        "US9": 0.17665130568356371
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US1"
+    }
+  },
+  {
+    "case_id": "T1_P2",
+    "task": "T1",
+    "participant_id": "P2",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.2577214154223762,
+        "US2": 0.057271425649416674,
+        "US3": 0.10308856616895064,
+        "US4": 0.0859071384741257,
+        "US5": 0.12886070771118835,
+        "US6": 0.06443035385559456,
+        "US7": 0.057271425649417215,
+        "US8": 0.07363469012067911,
+        "US9": 0.17181427694825058
+      },
+      "selected_best_story": "US2",
+      "selected_worst_story": "US7"
+    }
+  },
+  {
+    "case_id": "T1_P3",
+    "task": "T1",
+    "participant_id": "P3",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.049844236760124755,
+        "US2": 0.18691588785046737,
+        "US3": 0.09345794392523353,
+        "US4": 0.062305295950155874,
+        "US5": 0.046728971962616835,
+        "US6": 0.09345794392523363,
+        "US7": 0.18691588785046737,
+        "US8": 0.18691588785046737,
+        "US9": 0.09345794392523368
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US5"
+    }
+  },
+  {
+    "case_id": "T1_P4",
+    "task": "T1",
+    "participant_id": "P4",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.030864197530864126,
+        "US2": 0.016975308641975304,
+        "US3": 0.138888888888889,
+        "US4": 0.15586419753086422,
+        "US5": 0.17283950617283955,
+        "US6": 0.09259259259259263,
+        "US7": 0.15586419753086442,
+        "US8": 0.189814814814815,
+        "US9": 0.04629629629629632
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US1"
+    }
+  },
+  {
+    "case_id": "T1_P5",
+    "task": "T1",
+    "participant_id": "P5",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.11577488713065995,
+        "US2": 0.050958830628939196,
+        "US3": 0.11890393813419162,
+        "US4": 0.1783559072012876,
+        "US5": 0.0594519690670958,
+        "US6": 0.291001743328417,
+        "US7": 0.08917795360064382,
+        "US8": 0.025032408028250797,
+        "US9": 0.07134236288051501
+      },
+      "selected_best_story": "US6",
+      "selected_worst_story": "US8"
+    }
+  },
+  {
+    "case_id": "T1_P6",
+    "task": "T1",
+    "participant_id": "P6",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.1787487586891759,
+        "US2": 0.0397219463753723,
+        "US3": 0.07149950347567034,
+        "US4": 0.05958291956305934,
+        "US5": 0.08937437934458746,
+        "US6": 0.044687189672294056,
+        "US7": 0.03972194637537241,
+        "US8": 0.3574975173783522,
+        "US9": 0.11916583912611708
+      },
+      "selected_best_story": "US8",
+      "selected_worst_story": "US9"
+    }
+  },
+  {
+    "case_id": "T1_P7",
+    "task": "T1",
+    "participant_id": "P7",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.16083916083916083,
+        "US2": 0.16083916083916092,
+        "US3": 0.05361305361305366,
+        "US4": 0.020979020979020987,
+        "US5": 0.08041958041958039,
+        "US6": 0.08041958041958039,
+        "US7": 0.2552447552447554,
+        "US8": 0.10722610722610725,
+        "US9": 0.08041958041958039
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4"
+    }
+  },
+  {
+    "case_id": "T1_P8",
+    "task": "T1",
+    "participant_id": "P8",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.30017251293847036,
+        "US2": 0.024151811385853927,
+        "US3": 0.10782058654399075,
+        "US4": 0.0862564692351926,
+        "US5": 0.07188039102932721,
+        "US6": 0.10782058654399075,
+        "US7": 0.08625646923519262,
+        "US8": 0.10782058654399075,
+        "US9": 0.10782058654399078
+      },
+      "selected_best_story": "US1",
+      "selected_worst_story": "US2"
+    }
+  },
+  {
+    "case_id": "T1_P9",
+    "task": "T1",
+    "participant_id": "P9",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.1165732875474431,
+        "US2": 0.09217422736309455,
+        "US3": 0.0921742273630945,
+        "US4": 0.027110066871498275,
+        "US5": 0.06144948490872971,
+        "US6": 0.07373938189047556,
+        "US7": 0.3063437556479297,
+        "US8": 0.18434845472618844,
+        "US9": 0.04608711368154708
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4"
+    }
+  },
+  {
+    "case_id": "T1_P10",
+    "task": "T1",
+    "participant_id": "P10",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.16337728277782326,
+        "US2": 0.16337728277782318,
+        "US3": 0.04667922365080665,
+        "US4": 0.025796413070182617,
+        "US5": 0.06535091311112932,
+        "US6": 0.06535091311112931,
+        "US7": 0.27946114159364505,
+        "US8": 0.10891818851854887,
+        "US9": 0.08168864138891165
+      },
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4"
+    }
+  },
+  {
+    "case_id": "T1_P11",
+    "task": "T1",
+    "participant_id": "P11",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.1633773811566843,
+        "US2": 0.3219495452205251,
+        "US3": 0.026428694010640106,
+        "US4": 0.07207825639265487,
+        "US5": 0.10811738458898226,
+        "US6": 0.05405869229449114,
+        "US7": 0.04805217092843657,
+        "US8": 0.06178136262227554,
+        "US9": 0.14415651278530972
+      },
+      "selected_best_story": "US2",
+      "selected_worst_story": "US3"
+    }
+  },
+  {
+    "case_id": "T1_P12",
+    "task": "T1",
+    "participant_id": "P12",
+    "evidence": {
+      "user_story_weights": {
+        "US1": 0.23401629227351264,
+        "US2": 0.2340162922735115,
+        "US3": 0.05628239940755349,
+        "US4": 0.04690199950629478,
+        "US5": 0.056282399407553495,
+        "US6": 0.07035299925944173,
+        "US7": 0.14070599851888346,
+        "US8": 0.1407059985188834,
+        "US9": 0.02073562083436186
+      },
+      "selected_best_story": "US2",
+      "selected_worst_story": "US9"
+    }
+  },
+  {
+    "case_id": "T2_P1",
+    "task": "T2",
+    "participant_id": "P1",
+    "evidence": {
+      "positive_affect": 20.0,
+      "negative_affect": 9.0,
+      "affect_difference": 11.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.0,
+      "consistency_threshold": 0.296,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P2",
+    "task": "T2",
+    "participant_id": "P2",
+    "evidence": {
+      "positive_affect": 8.0,
+      "negative_affect": 9.0,
+      "affect_difference": -1.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P3",
+    "task": "T2",
+    "participant_id": "P3",
+    "evidence": {
+      "positive_affect": 15.0,
+      "negative_affect": 14.0,
+      "affect_difference": 1.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.2683,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P4",
+    "task": "T2",
+    "participant_id": "P4",
+    "evidence": {
+      "positive_affect": 15.0,
+      "negative_affect": 12.0,
+      "affect_difference": 3.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.4583333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Exclude"
+    }
+  },
+  {
+    "case_id": "T2_P5",
+    "task": "T2",
+    "participant_id": "P5",
+    "evidence": {
+      "positive_affect": 19.0,
+      "negative_affect": 13.0,
+      "affect_difference": 6.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.08333333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P6",
+    "task": "T2",
+    "participant_id": "P6",
+    "evidence": {
+      "positive_affect": 9.0,
+      "negative_affect": 19.0,
+      "affect_difference": -10.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.08333333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P7",
+    "task": "T2",
+    "participant_id": "P7",
+    "evidence": {
+      "positive_affect": 15.0,
+      "negative_affect": 9.0,
+      "affect_difference": 6.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.2638888888888889,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P8",
+    "task": "T2",
+    "participant_id": "P8",
+    "evidence": {
+      "positive_affect": 6.0,
+      "negative_affect": 15.0,
+      "affect_difference": -9.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.5,
+      "consistency_threshold": 0.3403,
+      "inclusion_decision": "Exclude"
+    }
+  },
+  {
+    "case_id": "T2_P9",
+    "task": "T2",
+    "participant_id": "P9",
+    "evidence": {
+      "positive_affect": 15.0,
+      "negative_affect": 13.0,
+      "affect_difference": 2.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.3194444444444444,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P10",
+    "task": "T2",
+    "participant_id": "P10",
+    "evidence": {
+      "positive_affect": 16.0,
+      "negative_affect": 9.0,
+      "affect_difference": 7.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.1527777777777778,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P11",
+    "task": "T2",
+    "participant_id": "P11",
+    "evidence": {
+      "positive_affect": 7.0,
+      "negative_affect": 13.0,
+      "affect_difference": -6.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T2_P12",
+    "task": "T2",
+    "participant_id": "P12",
+    "evidence": {
+      "positive_affect": 10.0,
+      "negative_affect": 15.0,
+      "affect_difference": -5.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.0,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include"
+    }
+  },
+  {
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "evidence": {
+      "aggregation_groups": {
+        "All_Accepted": {
+          "participant_count": 10,
+          "user_story_weights": {
+            "US1": 0.1470994671051336,
+            "US2": 0.1347163158051335,
+            "US3": 0.07619739420583603,
+            "US4": 0.06788634105764775,
+            "US5": 0.07958821755186828,
+            "US6": 0.09373451853705711,
+            "US7": 0.15795463461125284,
+            "US8": 0.1422711916037432,
+            "US9": 0.10055191942232736
+          }
+        },
+        "Positive_Affect": {
+          "participant_count": 6,
+          "user_story_weights": {
+            "US1": 0.10618847062963721,
+            "US2": 0.11570065812963719,
+            "US3": 0.08411246327513444,
+            "US4": 0.06906551617836376,
+            "US5": 0.06887455068518822,
+            "US6": 0.11730265835185488,
+            "US7": 0.21563246743227418,
+            "US8": 0.1315153912530915,
+            "US9": 0.09160782406481861
+          }
+        },
+        "Negative_Affect": {
+          "participant_count": 4,
+          "user_story_weights": {
+            "US1": 0.20846596181837815,
+            "US2": 0.16323980231837787,
+            "US3": 0.06432479060188838,
+            "US4": 0.06611757837657369,
+            "US5": 0.09565871785188837,
+            "US6": 0.05838230881486044,
+            "US7": 0.07143788537972087,
+            "US8": 0.15840489212972084,
+            "US9": 0.11396806245859045
+          }
+        }
+      }
+    }
+  },
+  {
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "evidence": {
+      "aggregation_groups": {
+        "All_Accepted": {
+          "participant_count": 10,
+          "user_story_weights": {
+            "US1": 0.1470994671051336,
+            "US2": 0.1347163158051335,
+            "US3": 0.07619739420583603,
+            "US4": 0.06788634105764775,
+            "US5": 0.07958821755186828,
+            "US6": 0.09373451853705711,
+            "US7": 0.15795463461125284,
+            "US8": 0.1422711916037432,
+            "US9": 0.10055191942232736
+          }
+        },
+        "Positive_Affect": {
+          "participant_count": 6,
+          "user_story_weights": {
+            "US1": 0.10618847062963721,
+            "US2": 0.11570065812963719,
+            "US3": 0.08411246327513444,
+            "US4": 0.06906551617836376,
+            "US5": 0.06887455068518822,
+            "US6": 0.11730265835185488,
+            "US7": 0.21563246743227418,
+            "US8": 0.1315153912530915,
+            "US9": 0.09160782406481861
+          }
+        },
+        "Negative_Affect": {
+          "participant_count": 4,
+          "user_story_weights": {
+            "US1": 0.20846596181837815,
+            "US2": 0.16323980231837787,
+            "US3": 0.06432479060188838,
+            "US4": 0.06611757837657369,
+            "US5": 0.09565871785188837,
+            "US6": 0.05838230881486044,
+            "US7": 0.07143788537972087,
+            "US8": 0.15840489212972084,
+            "US9": 0.11396806245859045
+          }
+        }
+      }
+    }
+  }
+]

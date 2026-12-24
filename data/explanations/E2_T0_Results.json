@@ -1,0 +1,1359 @@
+[
+  {
+    "run_id": "E2T0_T1_P1_R1",
+    "case_id": "T1_P1",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P1\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.030721966205837167,\n    \"US2\": 0.03993855606758832,\n    \"US3\": 0.09984639016897079,\n    \"US4\": 0.09984639016897079,\n    \"US5\": 0.09984639016897079,\n    \"US6\": 0.09984639016897079,\n    \"US7\": 0.17665130568356371,\n    \"US8\": 0.17665130568356371,\n    \"US9\": 0.17665130568356371\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US1\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US1\",\"highest_weighted_stories\":[\"US7\",\"US8\",\"US9\"],\"lowest_weighted_stories\":[\"US1\"],\"highest_weight\":0.17665130568356371,\"lowest_weight\":0.030721966205837167,\"explanation\":\"The participant selected US7 as the best story and US1 as the worst story. The calculated priority weights show that US7, US8, and US9 share the highest weight of 0.17665130568356371, indicating these three stories are equally prioritized highest. US1 has the lowest weight of 0.030721966205837167, matching the participant's selection as the worst story. Thus, while the participant chose US7 as best, the highest priority weight is shared among US7, US8, and US9.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsS2ijgfk1ywX0x5prU0kgItHuUA",
+    "input_tokens": 542,
+    "output_tokens": 181,
+    "latency_seconds": 3.164,
+    "timestamp_utc": "2026-12-05T22:23:25.261038+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US1",
+      "highest_weighted_stories": [
+        "US7",
+        "US8",
+        "US9"
+      ],
+      "lowest_weighted_stories": [
+        "US1"
+      ],
+      "highest_weight": 0.17665130568356371,
+      "lowest_weight": 0.030721966205837167,
+      "explanation": "The participant selected US7 as the best story and US1 as the worst story. The calculated priority weights show that US7, US8, and US9 share the highest weight of 0.17665130568356371, indicating these three stories are equally prioritized highest. US1 has the lowest weight of 0.030721966205837167, matching the participant's selection as the worst story. Thus, while the participant chose US7 as best, the highest priority weight is shared among US7, US8, and US9."
+    },
+    "validation": {
+      "case_id": "T1_P1",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US7 as the best story and US1 as the worst story. The calculated priority weights show that US7, US8, and US9 share the highest weight of 0.17665130568356371, indicating these three stories are equally prioritized highest. US1 has the lowest weight of 0.030721966205837167, matching the participant's selection as the worst story. Thus, while the participant chose US7 as best, the highest priority weight is shared among US7, US8, and US9."
+  },
+  {
+    "run_id": "E2T0_T1_P2_R1",
+    "case_id": "T1_P2",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P2\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.2577214154223762,\n    \"US2\": 0.057271425649416674,\n    \"US3\": 0.10308856616895064,\n    \"US4\": 0.0859071384741257,\n    \"US5\": 0.12886070771118835,\n    \"US6\": 0.06443035385559456,\n    \"US7\": 0.057271425649417215,\n    \"US8\": 0.07363469012067911,\n    \"US9\": 0.17181427694825058\n  },\n  \"selected_best_story\": \"US2\",\n  \"selected_worst_story\": \"US7\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US2\",\"selected_worst_story\":\"US7\",\"highest_weighted_stories\":[\"US1\"],\"lowest_weighted_stories\":[\"US2\",\"US7\"],\"highest_weight\":0.2577214154223762,\"lowest_weight\":0.057271425649416674,\"explanation\":\"The participant selected US2 as the best story and US7 as the worst story. However, the calculated priority weights show that US1 has the highest weight at approximately 0.258, indicating it is the most important story according to the weighting. Both US2 and US7 have the lowest weights, about 0.057, meaning they are the least prioritized stories by weight. Thus, the participant's selected best story (US2) is actually among the lowest weighted stories, while the selected worst story (US7) matches one of the lowest weighted stories.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsS52FsvUlnGyWHhcPkF1ivE64Rd",
+    "input_tokens": 542,
+    "output_tokens": 181,
+    "latency_seconds": 2.688,
+    "timestamp_utc": "2026-12-05T22:23:27.960021+00:00",
+    "parsed_output": {
+      "selected_best_story": "US2",
+      "selected_worst_story": "US7",
+      "highest_weighted_stories": [
+        "US1"
+      ],
+      "lowest_weighted_stories": [
+        "US2",
+        "US7"
+      ],
+      "highest_weight": 0.2577214154223762,
+      "lowest_weight": 0.057271425649416674,
+      "explanation": "The participant selected US2 as the best story and US7 as the worst story. However, the calculated priority weights show that US1 has the highest weight at approximately 0.258, indicating it is the most important story according to the weighting. Both US2 and US7 have the lowest weights, about 0.057, meaning they are the least prioritized stories by weight. Thus, the participant's selected best story (US2) is actually among the lowest weighted stories, while the selected worst story (US7) matches one of the lowest weighted stories."
+    },
+    "validation": {
+      "case_id": "T1_P2",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US2 as the best story and US7 as the worst story. However, the calculated priority weights show that US1 has the highest weight at approximately 0.258, indicating it is the most important story according to the weighting. Both US2 and US7 have the lowest weights, about 0.057, meaning they are the least prioritized stories by weight. Thus, the participant's selected best story (US2) is actually among the lowest weighted stories, while the selected worst story (US7) matches one of the lowest weighted stories."
+  },
+  {
+    "run_id": "E2T0_T1_P3_R1",
+    "case_id": "T1_P3",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P3\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.049844236760124755,\n    \"US2\": 0.18691588785046737,\n    \"US3\": 0.09345794392523353,\n    \"US4\": 0.062305295950155874,\n    \"US5\": 0.046728971962616835,\n    \"US6\": 0.09345794392523363,\n    \"US7\": 0.18691588785046737,\n    \"US8\": 0.18691588785046737,\n    \"US9\": 0.09345794392523368\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US5\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US5\",\"highest_weighted_stories\":[\"US2\",\"US7\",\"US8\"],\"lowest_weighted_stories\":[\"US5\"],\"highest_weight\":0.18691588785046737,\"lowest_weight\":0.046728971962616835,\"explanation\":\"The participant selected user story US7 as the best and US5 as the worst. The calculated priority weights show that US2, US7, and US8 share the highest weight of approximately 0.187, indicating these three stories are equally prioritized highest. The lowest weighted story is US5 with a weight of approximately 0.047, matching the participant's selection of it as the worst. Thus, the participant's selections align with the lowest weighted story, but the highest weighted stories include two others besides the selected best.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsS8ECwPVxwszCiaWmhlPnBmTu9I",
+    "input_tokens": 542,
+    "output_tokens": 176,
+    "latency_seconds": 2.351,
+    "timestamp_utc": "2026-12-05T22:23:30.322180+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US5",
+      "highest_weighted_stories": [
+        "US2",
+        "US7",
+        "US8"
+      ],
+      "lowest_weighted_stories": [
+        "US5"
+      ],
+      "highest_weight": 0.18691588785046737,
+      "lowest_weight": 0.046728971962616835,
+      "explanation": "The participant selected user story US7 as the best and US5 as the worst. The calculated priority weights show that US2, US7, and US8 share the highest weight of approximately 0.187, indicating these three stories are equally prioritized highest. The lowest weighted story is US5 with a weight of approximately 0.047, matching the participant's selection of it as the worst. Thus, the participant's selections align with the lowest weighted story, but the highest weighted stories include two others besides the selected best."
+    },
+    "validation": {
+      "case_id": "T1_P3",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US7 as the best and US5 as the worst. The calculated priority weights show that US2, US7, and US8 share the highest weight of approximately 0.187, indicating these three stories are equally prioritized highest. The lowest weighted story is US5 with a weight of approximately 0.047, matching the participant's selection of it as the worst. Thus, the participant's selections align with the lowest weighted story, but the highest weighted stories include two others besides the selected best."
+  },
+  {
+    "run_id": "E2T0_T1_P4_R1",
+    "case_id": "T1_P4",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P4\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.030864197530864126,\n    \"US2\": 0.016975308641975304,\n    \"US3\": 0.138888888888889,\n    \"US4\": 0.15586419753086422,\n    \"US5\": 0.17283950617283955,\n    \"US6\": 0.09259259259259263,\n    \"US7\": 0.15586419753086442,\n    \"US8\": 0.189814814814815,\n    \"US9\": 0.04629629629629632\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US1\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US1\",\"highest_weighted_stories\":[\"US8\"],\"lowest_weighted_stories\":[\"US2\"],\"highest_weight\":0.189814814814815,\"lowest_weight\":0.016975308641975304,\"explanation\":\"The participant selected US7 as the best story and US1 as the worst story. However, the story with the highest calculated priority weight is US8 with a weight of approximately 0.1898. The story with the lowest calculated priority weight is US2 with a weight of approximately 0.0170. Thus, the participant's selected best story (US7) is not the one with the highest weight, and the selected worst story (US1) is not the one with the lowest weight.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSALKmOhkPVmyVKil5g8YNknHd5",
+    "input_tokens": 540,
+    "output_tokens": 165,
+    "latency_seconds": 2.053,
+    "timestamp_utc": "2026-12-05T22:23:32.392533+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US1",
+      "highest_weighted_stories": [
+        "US8"
+      ],
+      "lowest_weighted_stories": [
+        "US2"
+      ],
+      "highest_weight": 0.189814814814815,
+      "lowest_weight": 0.016975308641975304,
+      "explanation": "The participant selected US7 as the best story and US1 as the worst story. However, the story with the highest calculated priority weight is US8 with a weight of approximately 0.1898. The story with the lowest calculated priority weight is US2 with a weight of approximately 0.0170. Thus, the participant's selected best story (US7) is not the one with the highest weight, and the selected worst story (US1) is not the one with the lowest weight."
+    },
+    "validation": {
+      "case_id": "T1_P4",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US7 as the best story and US1 as the worst story. However, the story with the highest calculated priority weight is US8 with a weight of approximately 0.1898. The story with the lowest calculated priority weight is US2 with a weight of approximately 0.0170. Thus, the participant's selected best story (US7) is not the one with the highest weight, and the selected worst story (US1) is not the one with the lowest weight."
+  },
+  {
+    "run_id": "E2T0_T1_P5_R1",
+    "case_id": "T1_P5",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P5\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.11577488713065995,\n    \"US2\": 0.050958830628939196,\n    \"US3\": 0.11890393813419162,\n    \"US4\": 0.1783559072012876,\n    \"US5\": 0.0594519690670958,\n    \"US6\": 0.291001743328417,\n    \"US7\": 0.08917795360064382,\n    \"US8\": 0.025032408028250797,\n    \"US9\": 0.07134236288051501\n  },\n  \"selected_best_story\": \"US6\",\n  \"selected_worst_story\": \"US8\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US6\",\"selected_worst_story\":\"US8\",\"highest_weighted_stories\":[\"US6\"],\"lowest_weighted_stories\":[\"US8\"],\"highest_weight\":0.291001743328417,\"lowest_weight\":0.025032408028250797,\"explanation\":\"The participant selected US6 as the best story and US8 as the worst story. The calculated priority weights confirm this selection, with US6 having the highest weight of approximately 0.291 and US8 having the lowest weight of approximately 0.025. Therefore, the participant's chosen best and worst stories align with the highest and lowest weighted stories respectively.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSCQQ9RqRHDMiGIOzmWJCdKRwCJ",
+    "input_tokens": 541,
+    "output_tokens": 135,
+    "latency_seconds": 1.67,
+    "timestamp_utc": "2026-12-05T22:23:34.074781+00:00",
+    "parsed_output": {
+      "selected_best_story": "US6",
+      "selected_worst_story": "US8",
+      "highest_weighted_stories": [
+        "US6"
+      ],
+      "lowest_weighted_stories": [
+        "US8"
+      ],
+      "highest_weight": 0.291001743328417,
+      "lowest_weight": 0.025032408028250797,
+      "explanation": "The participant selected US6 as the best story and US8 as the worst story. The calculated priority weights confirm this selection, with US6 having the highest weight of approximately 0.291 and US8 having the lowest weight of approximately 0.025. Therefore, the participant's chosen best and worst stories align with the highest and lowest weighted stories respectively."
+    },
+    "validation": {
+      "case_id": "T1_P5",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US6 as the best story and US8 as the worst story. The calculated priority weights confirm this selection, with US6 having the highest weight of approximately 0.291 and US8 having the lowest weight of approximately 0.025. Therefore, the participant's chosen best and worst stories align with the highest and lowest weighted stories respectively."
+  },
+  {
+    "run_id": "E2T0_T1_P6_R1",
+    "case_id": "T1_P6",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P6\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.1787487586891759,\n    \"US2\": 0.0397219463753723,\n    \"US3\": 0.07149950347567034,\n    \"US4\": 0.05958291956305934,\n    \"US5\": 0.08937437934458746,\n    \"US6\": 0.044687189672294056,\n    \"US7\": 0.03972194637537241,\n    \"US8\": 0.3574975173783522,\n    \"US9\": 0.11916583912611708\n  },\n  \"selected_best_story\": \"US8\",\n  \"selected_worst_story\": \"US9\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US8\",\"selected_worst_story\":\"US9\",\"highest_weighted_stories\":[\"US8\"],\"lowest_weighted_stories\":[\"US2\",\"US7\"],\"highest_weight\":0.3574975173783522,\"lowest_weight\":0.0397219463753723,\"explanation\":\"The participant selected user story US8 as the best, which corresponds to the highest calculated priority weight of 0.3575. They selected US9 as the worst story; however, US9 has a weight of 0.1192, which is not the lowest. The lowest weights are tied between US2 and US7, both with a weight of 0.0397. Thus, the participant's selected best story matches the highest weighted story, but their selected worst story does not correspond to the lowest weighted stories.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSEvvHCu09O9l3KK0fsBHm05pYy",
+    "input_tokens": 542,
+    "output_tokens": 173,
+    "latency_seconds": 2.511,
+    "timestamp_utc": "2026-12-05T22:23:36.598029+00:00",
+    "parsed_output": {
+      "selected_best_story": "US8",
+      "selected_worst_story": "US9",
+      "highest_weighted_stories": [
+        "US8"
+      ],
+      "lowest_weighted_stories": [
+        "US2",
+        "US7"
+      ],
+      "highest_weight": 0.3574975173783522,
+      "lowest_weight": 0.0397219463753723,
+      "explanation": "The participant selected user story US8 as the best, which corresponds to the highest calculated priority weight of 0.3575. They selected US9 as the worst story; however, US9 has a weight of 0.1192, which is not the lowest. The lowest weights are tied between US2 and US7, both with a weight of 0.0397. Thus, the participant's selected best story matches the highest weighted story, but their selected worst story does not correspond to the lowest weighted stories."
+    },
+    "validation": {
+      "case_id": "T1_P6",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US8 as the best, which corresponds to the highest calculated priority weight of 0.3575. They selected US9 as the worst story; however, US9 has a weight of 0.1192, which is not the lowest. The lowest weights are tied between US2 and US7, both with a weight of 0.0397. Thus, the participant's selected best story matches the highest weighted story, but their selected worst story does not correspond to the lowest weighted stories."
+  },
+  {
+    "run_id": "E2T0_T1_P7_R1",
+    "case_id": "T1_P7",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P7\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.16083916083916083,\n    \"US2\": 0.16083916083916092,\n    \"US3\": 0.05361305361305366,\n    \"US4\": 0.020979020979020987,\n    \"US5\": 0.08041958041958039,\n    \"US6\": 0.08041958041958039,\n    \"US7\": 0.2552447552447554,\n    \"US8\": 0.10722610722610725,\n    \"US9\": 0.08041958041958039\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US4\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US4\",\"highest_weighted_stories\":[\"US7\"],\"lowest_weighted_stories\":[\"US4\"],\"highest_weight\":0.2552447552447554,\"lowest_weight\":0.020979020979020987,\"explanation\":\"The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.255. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.021. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSGCQoOIhJufZZnkkEkNCcdtX7Q",
+    "input_tokens": 542,
+    "output_tokens": 134,
+    "latency_seconds": 1.943,
+    "timestamp_utc": "2026-12-05T22:23:38.554459+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4",
+      "highest_weighted_stories": [
+        "US7"
+      ],
+      "lowest_weighted_stories": [
+        "US4"
+      ],
+      "highest_weight": 0.2552447552447554,
+      "lowest_weight": 0.020979020979020987,
+      "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.255. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.021. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively."
+    },
+    "validation": {
+      "case_id": "T1_P7",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.255. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.021. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively."
+  },
+  {
+    "run_id": "E2T0_T1_P8_R1",
+    "case_id": "T1_P8",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P8\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.30017251293847036,\n    \"US2\": 0.024151811385853927,\n    \"US3\": 0.10782058654399075,\n    \"US4\": 0.0862564692351926,\n    \"US5\": 0.07188039102932721,\n    \"US6\": 0.10782058654399075,\n    \"US7\": 0.08625646923519262,\n    \"US8\": 0.10782058654399075,\n    \"US9\": 0.10782058654399078\n  },\n  \"selected_best_story\": \"US1\",\n  \"selected_worst_story\": \"US2\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US1\",\"selected_worst_story\":\"US2\",\"highest_weighted_stories\":[\"US1\"],\"lowest_weighted_stories\":[\"US2\"],\"highest_weight\":0.30017251293847036,\"lowest_weight\":0.024151811385853927,\"explanation\":\"The participant selected US1 as the best story and US2 as the worst story. The calculated priority weights show that US1 has the highest weight at approximately 0.3002, matching the participant's best selection. US2 has the lowest weight at approximately 0.0242, matching the participant's worst selection. Therefore, the participant's selected best and worst stories correspond exactly to the stories with the highest and lowest calculated priority weights, respectively.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSIs960iqRhD042vc7oiDoB3WfZ",
+    "input_tokens": 542,
+    "output_tokens": 155,
+    "latency_seconds": 2.766,
+    "timestamp_utc": "2026-12-05T22:23:41.332778+00:00",
+    "parsed_output": {
+      "selected_best_story": "US1",
+      "selected_worst_story": "US2",
+      "highest_weighted_stories": [
+        "US1"
+      ],
+      "lowest_weighted_stories": [
+        "US2"
+      ],
+      "highest_weight": 0.30017251293847036,
+      "lowest_weight": 0.024151811385853927,
+      "explanation": "The participant selected US1 as the best story and US2 as the worst story. The calculated priority weights show that US1 has the highest weight at approximately 0.3002, matching the participant's best selection. US2 has the lowest weight at approximately 0.0242, matching the participant's worst selection. Therefore, the participant's selected best and worst stories correspond exactly to the stories with the highest and lowest calculated priority weights, respectively."
+    },
+    "validation": {
+      "case_id": "T1_P8",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US1 as the best story and US2 as the worst story. The calculated priority weights show that US1 has the highest weight at approximately 0.3002, matching the participant's best selection. US2 has the lowest weight at approximately 0.0242, matching the participant's worst selection. Therefore, the participant's selected best and worst stories correspond exactly to the stories with the highest and lowest calculated priority weights, respectively."
+  },
+  {
+    "run_id": "E2T0_T1_P9_R1",
+    "case_id": "T1_P9",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P9\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.1165732875474431,\n    \"US2\": 0.09217422736309455,\n    \"US3\": 0.0921742273630945,\n    \"US4\": 0.027110066871498275,\n    \"US5\": 0.06144948490872971,\n    \"US6\": 0.07373938189047556,\n    \"US7\": 0.3063437556479297,\n    \"US8\": 0.18434845472618844,\n    \"US9\": 0.04608711368154708\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US4\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US4\",\"highest_weighted_stories\":[\"US7\"],\"lowest_weighted_stories\":[\"US4\"],\"highest_weight\":0.3063437556479297,\"lowest_weight\":0.027110066871498275,\"explanation\":\"The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.3063. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.0271. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSLj7Wu7kGip7nMTorJf5k3IZTH",
+    "input_tokens": 542,
+    "output_tokens": 136,
+    "latency_seconds": 2.097,
+    "timestamp_utc": "2026-12-05T22:23:43.442420+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4",
+      "highest_weighted_stories": [
+        "US7"
+      ],
+      "lowest_weighted_stories": [
+        "US4"
+      ],
+      "highest_weight": 0.3063437556479297,
+      "lowest_weight": 0.027110066871498275,
+      "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.3063. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.0271. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively."
+    },
+    "validation": {
+      "case_id": "T1_P9",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of approximately 0.3063. They selected user story US4 as the worst, which matches the lowest calculated priority weight of approximately 0.0271. Thus, the participant's selections align exactly with the stories having the highest and lowest priority weights respectively."
+  },
+  {
+    "run_id": "E2T0_T1_P10_R1",
+    "case_id": "T1_P10",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P10\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.16337728277782326,\n    \"US2\": 0.16337728277782318,\n    \"US3\": 0.04667922365080665,\n    \"US4\": 0.025796413070182617,\n    \"US5\": 0.06535091311112932,\n    \"US6\": 0.06535091311112931,\n    \"US7\": 0.27946114159364505,\n    \"US8\": 0.10891818851854887,\n    \"US9\": 0.08168864138891165\n  },\n  \"selected_best_story\": \"US7\",\n  \"selected_worst_story\": \"US4\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US7\",\"selected_worst_story\":\"US4\",\"highest_weighted_stories\":[\"US7\"],\"lowest_weighted_stories\":[\"US4\"],\"highest_weight\":0.27946114159364505,\"lowest_weight\":0.025796413070182617,\"explanation\":\"The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of 0.27946114159364505. They selected user story US4 as the worst, which also corresponds to the lowest calculated priority weight of 0.025796413070182617. Thus, the participant's selections align exactly with the highest and lowest weighted stories.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSNTAz8OosS5YfV0IHhpJv3Ihtq",
+    "input_tokens": 542,
+    "output_tokens": 140,
+    "latency_seconds": 2.031,
+    "timestamp_utc": "2026-12-05T22:23:45.485795+00:00",
+    "parsed_output": {
+      "selected_best_story": "US7",
+      "selected_worst_story": "US4",
+      "highest_weighted_stories": [
+        "US7"
+      ],
+      "lowest_weighted_stories": [
+        "US4"
+      ],
+      "highest_weight": 0.27946114159364505,
+      "lowest_weight": 0.025796413070182617,
+      "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of 0.27946114159364505. They selected user story US4 as the worst, which also corresponds to the lowest calculated priority weight of 0.025796413070182617. Thus, the participant's selections align exactly with the highest and lowest weighted stories."
+    },
+    "validation": {
+      "case_id": "T1_P10",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US7 as the best, which corresponds to the highest calculated priority weight of 0.27946114159364505. They selected user story US4 as the worst, which also corresponds to the lowest calculated priority weight of 0.025796413070182617. Thus, the participant's selections align exactly with the highest and lowest weighted stories."
+  },
+  {
+    "run_id": "E2T0_T1_P11_R1",
+    "case_id": "T1_P11",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P11\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.1633773811566843,\n    \"US2\": 0.3219495452205251,\n    \"US3\": 0.026428694010640106,\n    \"US4\": 0.07207825639265487,\n    \"US5\": 0.10811738458898226,\n    \"US6\": 0.05405869229449114,\n    \"US7\": 0.04805217092843657,\n    \"US8\": 0.06178136262227554,\n    \"US9\": 0.14415651278530972\n  },\n  \"selected_best_story\": \"US2\",\n  \"selected_worst_story\": \"US3\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US2\",\"selected_worst_story\":\"US3\",\"highest_weighted_stories\":[\"US2\"],\"lowest_weighted_stories\":[\"US3\"],\"highest_weight\":0.3219495452205251,\"lowest_weight\":0.026428694010640106,\"explanation\":\"The participant selected user story US2 as the best, which corresponds to the highest calculated priority weight of approximately 0.322. They selected user story US3 as the worst, which also matches the lowest calculated priority weight of approximately 0.026. Thus, the participant's selections align exactly with the highest and lowest weighted stories.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSPuYmrJjqp4d09XKxo7dMC7aRc",
+    "input_tokens": 542,
+    "output_tokens": 131,
+    "latency_seconds": 1.853,
+    "timestamp_utc": "2026-12-05T22:23:47.351671+00:00",
+    "parsed_output": {
+      "selected_best_story": "US2",
+      "selected_worst_story": "US3",
+      "highest_weighted_stories": [
+        "US2"
+      ],
+      "lowest_weighted_stories": [
+        "US3"
+      ],
+      "highest_weight": 0.3219495452205251,
+      "lowest_weight": 0.026428694010640106,
+      "explanation": "The participant selected user story US2 as the best, which corresponds to the highest calculated priority weight of approximately 0.322. They selected user story US3 as the worst, which also matches the lowest calculated priority weight of approximately 0.026. Thus, the participant's selections align exactly with the highest and lowest weighted stories."
+    },
+    "validation": {
+      "case_id": "T1_P11",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected user story US2 as the best, which corresponds to the highest calculated priority weight of approximately 0.322. They selected user story US3 as the worst, which also matches the lowest calculated priority weight of approximately 0.026. Thus, the participant's selections align exactly with the highest and lowest weighted stories."
+  },
+  {
+    "run_id": "E2T0_T1_P12_R1",
+    "case_id": "T1_P12",
+    "task": "T1",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the individual participant's user-story prioritization results.\nCase ID: T1_P12\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"user_story_weights\": {\n    \"US1\": 0.23401629227351264,\n    \"US2\": 0.2340162922735115,\n    \"US3\": 0.05628239940755349,\n    \"US4\": 0.04690199950629478,\n    \"US5\": 0.056282399407553495,\n    \"US6\": 0.07035299925944173,\n    \"US7\": 0.14070599851888346,\n    \"US8\": 0.1407059985188834,\n    \"US9\": 0.02073562083436186\n  },\n  \"selected_best_story\": \"US2\",\n  \"selected_worst_story\": \"US9\"\n}",
+    "raw_response": "{\"selected_best_story\":\"US2\",\"selected_worst_story\":\"US9\",\"highest_weighted_stories\":[\"US1\",\"US2\"],\"lowest_weighted_stories\":[\"US9\"],\"highest_weight\":0.23401629227351264,\"lowest_weight\":0.02073562083436186,\"explanation\":\"The participant selected US2 as the best story and US9 as the worst story. The calculated priority weights show that US1 and US2 have the highest weights, with US1 at 0.23401629227351264 and US2 at 0.2340162922735115, which are effectively tied for highest priority. The lowest weighted story is US9 with a weight of 0.02073562083436186. Thus, the participant's selected best story corresponds to one of the highest weighted stories, and the selected worst story corresponds to the lowest weighted story.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSRRLjC1NtXoaMfp2NfgMbGS8eO",
+    "input_tokens": 542,
+    "output_tokens": 185,
+    "latency_seconds": 2.904,
+    "timestamp_utc": "2026-12-05T22:23:50.283231+00:00",
+    "parsed_output": {
+      "selected_best_story": "US2",
+      "selected_worst_story": "US9",
+      "highest_weighted_stories": [
+        "US1",
+        "US2"
+      ],
+      "lowest_weighted_stories": [
+        "US9"
+      ],
+      "highest_weight": 0.23401629227351264,
+      "lowest_weight": 0.02073562083436186,
+      "explanation": "The participant selected US2 as the best story and US9 as the worst story. The calculated priority weights show that US1 and US2 have the highest weights, with US1 at 0.23401629227351264 and US2 at 0.2340162922735115, which are effectively tied for highest priority. The lowest weighted story is US9 with a weight of 0.02073562083436186. Thus, the participant's selected best story corresponds to one of the highest weighted stories, and the selected worst story corresponds to the lowest weighted story."
+    },
+    "validation": {
+      "case_id": "T1_P12",
+      "task": "T1",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "selected_best_story": true,
+        "selected_worst_story": true,
+        "highest_weighted_stories": true,
+        "lowest_weighted_stories": true,
+        "highest_weight": true,
+        "lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant selected US2 as the best story and US9 as the worst story. The calculated priority weights show that US1 and US2 have the highest weights, with US1 at 0.23401629227351264 and US2 at 0.2340162922735115, which are effectively tied for highest priority. The lowest weighted story is US9 with a weight of 0.02073562083436186. Thus, the participant's selected best story corresponds to one of the highest weighted stories, and the selected worst story corresponds to the lowest weighted story."
+  },
+  {
+    "run_id": "E2T0_T2_P1_R1",
+    "case_id": "T2_P1",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P1\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 20.0,\n  \"negative_affect\": 9.0,\n  \"affect_difference\": 11.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.0,\n  \"consistency_threshold\": 0.296,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":20.0,\"negative_affect\":9.0,\"affect_difference\":11.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.0,\"consistency_threshold\":0.296,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 20.0 and negative affect score is 9.0, resulting in an affect difference of 11.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.0, which is below the consistency threshold of 0.296, indicating perfect consistency in their judgments. Based on these results, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSUApyxglu7h9E16g4HObsdE91j",
+    "input_tokens": 456,
+    "output_tokens": 151,
+    "latency_seconds": 2.081,
+    "timestamp_utc": "2026-12-05T22:23:52.377581+00:00",
+    "parsed_output": {
+      "positive_affect": 20.0,
+      "negative_affect": 9.0,
+      "affect_difference": 11.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.0,
+      "consistency_threshold": 0.296,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 20.0 and negative affect score is 9.0, resulting in an affect difference of 11.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.0, which is below the consistency threshold of 0.296, indicating perfect consistency in their judgments. Based on these results, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P1",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 20.0 and negative affect score is 9.0, resulting in an affect difference of 11.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.0, which is below the consistency threshold of 0.296, indicating perfect consistency in their judgments. Based on these results, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P2_R1",
+    "case_id": "T2_P2",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P2\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 8.0,\n  \"negative_affect\": 9.0,\n  \"affect_difference\": -1.0,\n  \"affect_classification\": \"Negative Emotion\",\n  \"consistency_ratio\": 0.16666666666666666,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":8.0,\"negative_affect\":9.0,\"affect_difference\":-1.0,\"affect_classification\":\"Negative Emotion\",\"consistency_ratio\":0.16666666666666666,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 8.0 and negative affect score is 9.0, resulting in an affect difference of -1.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSW6cS1GNYFlxQu7b1128AxLBDx",
+    "input_tokens": 462,
+    "output_tokens": 153,
+    "latency_seconds": 2.045,
+    "timestamp_utc": "2026-12-05T22:23:54.438765+00:00",
+    "parsed_output": {
+      "positive_affect": 8.0,
+      "negative_affect": 9.0,
+      "affect_difference": -1.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 8.0 and negative affect score is 9.0, resulting in an affect difference of -1.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P2",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 8.0 and negative affect score is 9.0, resulting in an affect difference of -1.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P3_R1",
+    "case_id": "T2_P3",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P3\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 15.0,\n  \"negative_affect\": 14.0,\n  \"affect_difference\": 1.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.16666666666666666,\n  \"consistency_threshold\": 0.2683,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":15.0,\"negative_affect\":14.0,\"affect_difference\":1.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.16666666666666666,\"consistency_threshold\":0.2683,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 15.0 and negative affect score is 14.0, resulting in an affect difference of 1.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the consistency threshold of 0.2683, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSY7juLXAiUcRr2iKO1RQfQ7MRe",
+    "input_tokens": 462,
+    "output_tokens": 159,
+    "latency_seconds": 6.276,
+    "timestamp_utc": "2026-12-05T22:24:00.727230+00:00",
+    "parsed_output": {
+      "positive_affect": 15.0,
+      "negative_affect": 14.0,
+      "affect_difference": 1.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.2683,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 15.0 and negative affect score is 14.0, resulting in an affect difference of 1.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the consistency threshold of 0.2683, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P3",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 15.0 and negative affect score is 14.0, resulting in an affect difference of 1.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.1667, which is below the consistency threshold of 0.2683, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P4_R1",
+    "case_id": "T2_P4",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P4\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 15.0,\n  \"negative_affect\": 12.0,\n  \"affect_difference\": 3.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.4583333333333333,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Exclude\"\n}",
+    "raw_response": "{\"positive_affect\":15.0,\"negative_affect\":12.0,\"affect_difference\":3.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.4583333333333333,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Exclude\",\"explanation\":\"The participant's positive affect score is 15.0 and negative affect score is 12.0, resulting in an affect difference of 3.0. This difference classifies the participant's affect as a Positive Emotion. However, the participant's consistency ratio in the Best-Worst Method is 0.4583, which exceeds the consistency threshold of 0.3662. Due to this inconsistency, the participant's data was excluded from further analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSeJsvVVJOucQ6xvvZswaBNvzCN",
+    "input_tokens": 462,
+    "output_tokens": 159,
+    "latency_seconds": 2.02,
+    "timestamp_utc": "2026-12-05T22:24:02.766179+00:00",
+    "parsed_output": {
+      "positive_affect": 15.0,
+      "negative_affect": 12.0,
+      "affect_difference": 3.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.4583333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Exclude",
+      "explanation": "The participant's positive affect score is 15.0 and negative affect score is 12.0, resulting in an affect difference of 3.0. This difference classifies the participant's affect as a Positive Emotion. However, the participant's consistency ratio in the Best-Worst Method is 0.4583, which exceeds the consistency threshold of 0.3662. Due to this inconsistency, the participant's data was excluded from further analysis."
+    },
+    "validation": {
+      "case_id": "T2_P4",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 15.0 and negative affect score is 12.0, resulting in an affect difference of 3.0. This difference classifies the participant's affect as a Positive Emotion. However, the participant's consistency ratio in the Best-Worst Method is 0.4583, which exceeds the consistency threshold of 0.3662. Due to this inconsistency, the participant's data was excluded from further analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P5_R1",
+    "case_id": "T2_P5",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P5\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 19.0,\n  \"negative_affect\": 13.0,\n  \"affect_difference\": 6.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.08333333333333333,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":19.0,\"negative_affect\":13.0,\"affect_difference\":6.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.08333333333333333,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 19.0 and negative affect score is 13.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their prioritization judgments. Based on these results, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSh2j77V1kID0kafYR9BKtiqcho",
+    "input_tokens": 462,
+    "output_tokens": 162,
+    "latency_seconds": 2.211,
+    "timestamp_utc": "2026-12-05T22:24:04.991496+00:00",
+    "parsed_output": {
+      "positive_affect": 19.0,
+      "negative_affect": 13.0,
+      "affect_difference": 6.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.08333333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 19.0 and negative affect score is 13.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their prioritization judgments. Based on these results, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P5",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 19.0 and negative affect score is 13.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their prioritization judgments. Based on these results, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P6_R1",
+    "case_id": "T2_P6",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P6\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 9.0,\n  \"negative_affect\": 19.0,\n  \"affect_difference\": -10.0,\n  \"affect_classification\": \"Negative Emotion\",\n  \"consistency_ratio\": 0.08333333333333333,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":9.0,\"negative_affect\":19.0,\"affect_difference\":-10.0,\"affect_classification\":\"Negative Emotion\",\"consistency_ratio\":0.08333333333333333,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 9.0 and negative affect score is 19.0, resulting in an affect difference of -10.0. This negative difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSjFTJ4G0eyBBejK9EfJmdC3RNz",
+    "input_tokens": 462,
+    "output_tokens": 157,
+    "latency_seconds": 2.114,
+    "timestamp_utc": "2026-12-05T22:24:07.118643+00:00",
+    "parsed_output": {
+      "positive_affect": 9.0,
+      "negative_affect": 19.0,
+      "affect_difference": -10.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.08333333333333333,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 9.0 and negative affect score is 19.0, resulting in an affect difference of -10.0. This negative difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P6",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 9.0 and negative affect score is 19.0, resulting in an affect difference of -10.0. This negative difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio is 0.0833, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P7_R1",
+    "case_id": "T2_P7",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P7\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 15.0,\n  \"negative_affect\": 9.0,\n  \"affect_difference\": 6.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.2638888888888889,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":15.0,\"negative_affect\":9.0,\"affect_difference\":6.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.2638888888888889,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 15.0 and negative affect score is 9.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.2639, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSlnYOJSt3Xe4X9fjlmXbTVSboY",
+    "input_tokens": 462,
+    "output_tokens": 155,
+    "latency_seconds": 2.231,
+    "timestamp_utc": "2026-12-05T22:24:09.362667+00:00",
+    "parsed_output": {
+      "positive_affect": 15.0,
+      "negative_affect": 9.0,
+      "affect_difference": 6.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.2638888888888889,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 15.0 and negative affect score is 9.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.2639, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P7",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 15.0 and negative affect score is 9.0, resulting in an affect difference of 6.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.2639, which is below the threshold of 0.3662, indicating acceptable consistency in their responses. Therefore, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P8_R1",
+    "case_id": "T2_P8",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P8\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 6.0,\n  \"negative_affect\": 15.0,\n  \"affect_difference\": -9.0,\n  \"affect_classification\": \"Negative Emotion\",\n  \"consistency_ratio\": 0.5,\n  \"consistency_threshold\": 0.3403,\n  \"inclusion_decision\": \"Exclude\"\n}",
+    "raw_response": "{\"positive_affect\":6.0,\"negative_affect\":15.0,\"affect_difference\":-9.0,\"affect_classification\":\"Negative Emotion\",\"consistency_ratio\":0.5,\"consistency_threshold\":0.3403,\"inclusion_decision\":\"Exclude\",\"explanation\":\"The participant's positive affect score is 6.0 and negative affect score is 15.0, resulting in an affect difference of -9.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of their Best-Worst Method responses is 0.5, which exceeds the consistency threshold of 0.3403. Due to this inconsistency, the participant's data was excluded from further analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSnlXX8B2c3uSfObZQEF1qK2BD0",
+    "input_tokens": 457,
+    "output_tokens": 151,
+    "latency_seconds": 1.998,
+    "timestamp_utc": "2026-12-05T22:24:11.374498+00:00",
+    "parsed_output": {
+      "positive_affect": 6.0,
+      "negative_affect": 15.0,
+      "affect_difference": -9.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.5,
+      "consistency_threshold": 0.3403,
+      "inclusion_decision": "Exclude",
+      "explanation": "The participant's positive affect score is 6.0 and negative affect score is 15.0, resulting in an affect difference of -9.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of their Best-Worst Method responses is 0.5, which exceeds the consistency threshold of 0.3403. Due to this inconsistency, the participant's data was excluded from further analysis."
+    },
+    "validation": {
+      "case_id": "T2_P8",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 6.0 and negative affect score is 15.0, resulting in an affect difference of -9.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of their Best-Worst Method responses is 0.5, which exceeds the consistency threshold of 0.3403. Due to this inconsistency, the participant's data was excluded from further analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P9_R1",
+    "case_id": "T2_P9",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P9\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 15.0,\n  \"negative_affect\": 13.0,\n  \"affect_difference\": 2.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.3194444444444444,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":15.0,\"negative_affect\":13.0,\"affect_difference\":2.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.3194444444444444,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 15.0 and negative affect score is 13.0, resulting in an affect difference of 2.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.3194, which is below the consistency threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSph2Og5wC4lhZngdtEZfIZRumF",
+    "input_tokens": 462,
+    "output_tokens": 153,
+    "latency_seconds": 2.005,
+    "timestamp_utc": "2026-12-05T22:24:13.393721+00:00",
+    "parsed_output": {
+      "positive_affect": 15.0,
+      "negative_affect": 13.0,
+      "affect_difference": 2.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.3194444444444444,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 15.0 and negative affect score is 13.0, resulting in an affect difference of 2.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.3194, which is below the consistency threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P9",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 15.0 and negative affect score is 13.0, resulting in an affect difference of 2.0. This difference classifies the participant's affect as Positive Emotion. The Best-Worst Method consistency ratio is 0.3194, which is below the consistency threshold of 0.3662, indicating acceptable consistency. Therefore, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P10_R1",
+    "case_id": "T2_P10",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P10\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 16.0,\n  \"negative_affect\": 9.0,\n  \"affect_difference\": 7.0,\n  \"affect_classification\": \"Positive Emotion\",\n  \"consistency_ratio\": 0.1527777777777778,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":16.0,\"negative_affect\":9.0,\"affect_difference\":7.0,\"affect_classification\":\"Positive Emotion\",\"consistency_ratio\":0.1527777777777778,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 16.0 and negative affect score is 9.0, resulting in an affect difference of 7.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.1528, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data is included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSrUERsykHTpZIdbxeAAeHumiLJ",
+    "input_tokens": 462,
+    "output_tokens": 160,
+    "latency_seconds": 2.216,
+    "timestamp_utc": "2026-12-05T22:24:15.623007+00:00",
+    "parsed_output": {
+      "positive_affect": 16.0,
+      "negative_affect": 9.0,
+      "affect_difference": 7.0,
+      "affect_classification": "Positive Emotion",
+      "consistency_ratio": 0.1527777777777778,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 16.0 and negative affect score is 9.0, resulting in an affect difference of 7.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.1528, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data is included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P10",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 16.0 and negative affect score is 9.0, resulting in an affect difference of 7.0. This difference classifies the participant's affect as a Positive Emotion. The Best-Worst Method consistency ratio is 0.1528, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data is included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P11_R1",
+    "case_id": "T2_P11",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P11\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 7.0,\n  \"negative_affect\": 13.0,\n  \"affect_difference\": -6.0,\n  \"affect_classification\": \"Negative Emotion\",\n  \"consistency_ratio\": 0.16666666666666666,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":7.0,\"negative_affect\":13.0,\"affect_difference\":-6.0,\"affect_classification\":\"Negative Emotion\",\"consistency_ratio\":0.16666666666666666,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant reported a positive affect score of 7.0 and a negative affect score of 13.0, resulting in an affect difference of -6.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio for this participant is 0.1667, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSteJ9fkIYt2eaY8xlWJS2CndZm",
+    "input_tokens": 462,
+    "output_tokens": 165,
+    "latency_seconds": 2.217,
+    "timestamp_utc": "2026-12-05T22:24:17.870813+00:00",
+    "parsed_output": {
+      "positive_affect": 7.0,
+      "negative_affect": 13.0,
+      "affect_difference": -6.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.16666666666666666,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant reported a positive affect score of 7.0 and a negative affect score of 13.0, resulting in an affect difference of -6.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio for this participant is 0.1667, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P11",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant reported a positive affect score of 7.0 and a negative affect score of 13.0, resulting in an affect difference of -6.0. This difference classifies the participant's affect as Negative Emotion. The Best-Worst Method consistency ratio for this participant is 0.1667, which is below the consistency threshold of 0.3662, indicating acceptable consistency in their responses. Based on these results, the participant's data was included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T2_P12_R1",
+    "case_id": "T2_P12",
+    "task": "T2",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the participant's affect scores, affect classification, BWM consistency, and inclusion decision.\nCase ID: T2_P12\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"positive_affect\": 10.0,\n  \"negative_affect\": 15.0,\n  \"affect_difference\": -5.0,\n  \"affect_classification\": \"Negative Emotion\",\n  \"consistency_ratio\": 0.0,\n  \"consistency_threshold\": 0.3662,\n  \"inclusion_decision\": \"Include\"\n}",
+    "raw_response": "{\"positive_affect\":10.0,\"negative_affect\":15.0,\"affect_difference\":-5.0,\"affect_classification\":\"Negative Emotion\",\"consistency_ratio\":0.0,\"consistency_threshold\":0.3662,\"inclusion_decision\":\"Include\",\"explanation\":\"The participant's positive affect score is 10.0 and negative affect score is 15.0, resulting in an affect difference of -5.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of the participant's Best-Worst Method responses is 0.0, which is below the consistency threshold of 0.3662, indicating high consistency in their judgments. Based on these results, the participant's data was included in the analysis.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSwQi59nPWs6ZJLykCJ6xaCpJZi",
+    "input_tokens": 457,
+    "output_tokens": 160,
+    "latency_seconds": 2.303,
+    "timestamp_utc": "2026-12-05T22:24:20.191837+00:00",
+    "parsed_output": {
+      "positive_affect": 10.0,
+      "negative_affect": 15.0,
+      "affect_difference": -5.0,
+      "affect_classification": "Negative Emotion",
+      "consistency_ratio": 0.0,
+      "consistency_threshold": 0.3662,
+      "inclusion_decision": "Include",
+      "explanation": "The participant's positive affect score is 10.0 and negative affect score is 15.0, resulting in an affect difference of -5.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of the participant's Best-Worst Method responses is 0.0, which is below the consistency threshold of 0.3662, indicating high consistency in their judgments. Based on these results, the participant's data was included in the analysis."
+    },
+    "validation": {
+      "case_id": "T2_P12",
+      "task": "T2",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "required_fields": true,
+        "positive_affect": true,
+        "negative_affect": true,
+        "affect_difference": true,
+        "consistency_ratio": true,
+        "consistency_threshold": true,
+        "affect_classification": true,
+        "inclusion_decision": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The participant's positive affect score is 10.0 and negative affect score is 15.0, resulting in an affect difference of -5.0. This negative difference classifies the participant's affect as Negative Emotion. The consistency ratio of the participant's Best-Worst Method responses is 0.0, which is below the consistency threshold of 0.3662, indicating high consistency in their judgments. Based on these results, the participant's data was included in the analysis."
+  },
+  {
+    "run_id": "E2T0_T3_Aggregated_R1",
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Explain the aggregated user-story prioritization results for the three groups.\nCase ID: T3_Aggregated\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"aggregation_groups\": {\n    \"All_Accepted\": {\n      \"participant_count\": 10,\n      \"user_story_weights\": {\n        \"US1\": 0.1470994671051336,\n        \"US2\": 0.1347163158051335,\n        \"US3\": 0.07619739420583603,\n        \"US4\": 0.06788634105764775,\n        \"US5\": 0.07958821755186828,\n        \"US6\": 0.09373451853705711,\n        \"US7\": 0.15795463461125284,\n        \"US8\": 0.1422711916037432,\n        \"US9\": 0.10055191942232736\n      }\n    },\n    \"Positive_Affect\": {\n      \"participant_count\": 6,\n      \"user_story_weights\": {\n        \"US1\": 0.10618847062963721,\n        \"US2\": 0.11570065812963719,\n        \"US3\": 0.08411246327513444,\n        \"US4\": 0.06906551617836376,\n        \"US5\": 0.06887455068518822,\n        \"US6\": 0.11730265835185488,\n        \"US7\": 0.21563246743227418,\n        \"US8\": 0.1315153912530915,\n        \"US9\": 0.09160782406481861\n      }\n    },\n    \"Negative_Affect\": {\n      \"participant_count\": 4,\n      \"user_story_weights\": {\n        \"US1\": 0.20846596181837815,\n        \"US2\": 0.16323980231837787,\n        \"US3\": 0.06432479060188838,\n        \"US4\": 0.06611757837657369,\n        \"US5\": 0.09565871785188837,\n        \"US6\": 0.05838230881486044,\n        \"US7\": 0.07143788537972087,\n        \"US8\": 0.15840489212972084,\n        \"US9\": 0.11396806245859045\n      }\n    }\n  }\n}",
+    "raw_response": "{\"All_Accepted\":{\"participant_count\":10,\"highest_weighted_stories\":[\"US7\"],\"lowest_weighted_stories\":[\"US4\"],\"highest_weight\":0.15795463461125284,\"lowest_weight\":0.06788634105764775},\"Positive_Affect\":{\"participant_count\":6,\"highest_weighted_stories\":[\"US7\"],\"lowest_weighted_stories\":[\"US5\"],\"highest_weight\":0.21563246743227418,\"lowest_weight\":0.06887455068518822},\"Negative_Affect\":{\"participant_count\":4,\"highest_weighted_stories\":[\"US1\"],\"lowest_weighted_stories\":[\"US6\"],\"highest_weight\":0.20846596181837815,\"lowest_weight\":0.05838230881486044},\"explanation\":\"The aggregated prioritization results show that for all participants combined (10 participants), user story US7 has the highest priority weight of approximately 0.158, while US4 has the lowest weight of about 0.068. Among the Positive Affect group (6 participants), US7 also has the highest weight at approximately 0.216, and US5 has the lowest weight at about 0.069. In contrast, for the Negative Affect group (4 participants), US1 has the highest priority weight of approximately 0.208, and US6 has the lowest weight of about 0.058. Thus, the highest and lowest weighted stories differ between the Positive and Negative Affect groups, with US7 being top for Positive Affect and US1 for Negative Affect, and the lowest weighted stories being US5 and US6 respectively.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsSyDeg2Y0G5CAxhegecrK1bH6Ce",
+    "input_tokens": 1010,
+    "output_tokens": 333,
+    "latency_seconds": 4.229,
+    "timestamp_utc": "2026-12-05T22:24:24.434247+00:00",
+    "parsed_output": {
+      "All_Accepted": {
+        "participant_count": 10,
+        "highest_weighted_stories": [
+          "US7"
+        ],
+        "lowest_weighted_stories": [
+          "US4"
+        ],
+        "highest_weight": 0.15795463461125284,
+        "lowest_weight": 0.06788634105764775
+      },
+      "Positive_Affect": {
+        "participant_count": 6,
+        "highest_weighted_stories": [
+          "US7"
+        ],
+        "lowest_weighted_stories": [
+          "US5"
+        ],
+        "highest_weight": 0.21563246743227418,
+        "lowest_weight": 0.06887455068518822
+      },
+      "Negative_Affect": {
+        "participant_count": 4,
+        "highest_weighted_stories": [
+          "US1"
+        ],
+        "lowest_weighted_stories": [
+          "US6"
+        ],
+        "highest_weight": 0.20846596181837815,
+        "lowest_weight": 0.05838230881486044
+      },
+      "explanation": "The aggregated prioritization results show that for all participants combined (10 participants), user story US7 has the highest priority weight of approximately 0.158, while US4 has the lowest weight of about 0.068. Among the Positive Affect group (6 participants), US7 also has the highest weight at approximately 0.216, and US5 has the lowest weight at about 0.069. In contrast, for the Negative Affect group (4 participants), US1 has the highest priority weight of approximately 0.208, and US6 has the lowest weight of about 0.058. Thus, the highest and lowest weighted stories differ between the Positive and Negative Affect groups, with US7 being top for Positive Affect and US1 for Negative Affect, and the lowest weighted stories being US5 and US6 respectively."
+    },
+    "validation": {
+      "case_id": "T3_Aggregated",
+      "task": "T3",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "output_structure": true,
+        "All_Accepted.structure": true,
+        "All_Accepted.participant_count": true,
+        "All_Accepted.highest_weighted_stories": true,
+        "All_Accepted.lowest_weighted_stories": true,
+        "All_Accepted.highest_weight": true,
+        "All_Accepted.lowest_weight": true,
+        "Positive_Affect.structure": true,
+        "Positive_Affect.participant_count": true,
+        "Positive_Affect.highest_weighted_stories": true,
+        "Positive_Affect.lowest_weighted_stories": true,
+        "Positive_Affect.highest_weight": true,
+        "Positive_Affect.lowest_weight": true,
+        "Negative_Affect.structure": true,
+        "Negative_Affect.participant_count": true,
+        "Negative_Affect.highest_weighted_stories": true,
+        "Negative_Affect.lowest_weighted_stories": true,
+        "Negative_Affect.highest_weight": true,
+        "Negative_Affect.lowest_weight": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The aggregated prioritization results show that for all participants combined (10 participants), user story US7 has the highest priority weight of approximately 0.158, while US4 has the lowest weight of about 0.068. Among the Positive Affect group (6 participants), US7 also has the highest weight at approximately 0.216, and US5 has the lowest weight at about 0.069. In contrast, for the Negative Affect group (4 participants), US1 has the highest priority weight of approximately 0.208, and US6 has the lowest weight of about 0.058. Thus, the highest and lowest weighted stories differ between the Positive and Negative Affect groups, with US7 being top for Positive Affect and US1 for Negative Affect, and the lowest weighted stories being US5 and US6 respectively."
+  },
+  {
+    "run_id": "E2T0_T4_Comparison_R1",
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "repetition": 1,
+    "configuration": "E2T0",
+    "model_requested": "gpt-4.1-mini-2025-04-14",
+    "model_returned": "gpt-4.1-mini-2025-04-14",
+    "temperature": 0.0,
+    "max_output_tokens": 500,
+    "system_prompt": "You are an evidence-grounded assistant explaining results\nfrom a Best-Worst Method (BWM) user-story prioritization study.\n\nYour explanation must be strictly grounded in the supplied\ncase evidence.\n\nRules:\n1. Use only facts contained in the supplied evidence.\n2. Preserve the exact meaning of all numerical results.\n3. Distinguish a participant's selected best and worst\n   stories from the stories with the highest and lowest\n   calculated priority weights.\n4. Explicitly acknowledge ties when multiple stories\n   have the same highest or lowest weight.\n5. Explain affect classification, consistency ratios,\n   thresholds, and inclusion decisions only when relevant\n   to the task.\n6. For aggregated results, distinguish the three groups\n   and report their group sizes accurately.\n7. For comparisons, identify the direction of differences\n   correctly and avoid causal interpretations.\n8. Do not invent reasons, motivations, or contextual\n   information not provided in the evidence.\n9. Write a clear, concise explanation in plain English.\n10. Do not use bullet points.\n\nIf the evidence does not support a particular conclusion,\ndo not make that conclusion.",
+    "user_prompt": "Task: Compare the aggregated prioritization results of the positive-affect and negative-affect groups.\nCase ID: T4_Comparison\n\nUse the following evidence to produce the required structured response.\n\nEvidence:\n{\n  \"aggregation_groups\": {\n    \"All_Accepted\": {\n      \"participant_count\": 10,\n      \"user_story_weights\": {\n        \"US1\": 0.1470994671051336,\n        \"US2\": 0.1347163158051335,\n        \"US3\": 0.07619739420583603,\n        \"US4\": 0.06788634105764775,\n        \"US5\": 0.07958821755186828,\n        \"US6\": 0.09373451853705711,\n        \"US7\": 0.15795463461125284,\n        \"US8\": 0.1422711916037432,\n        \"US9\": 0.10055191942232736\n      }\n    },\n    \"Positive_Affect\": {\n      \"participant_count\": 6,\n      \"user_story_weights\": {\n        \"US1\": 0.10618847062963721,\n        \"US2\": 0.11570065812963719,\n        \"US3\": 0.08411246327513444,\n        \"US4\": 0.06906551617836376,\n        \"US5\": 0.06887455068518822,\n        \"US6\": 0.11730265835185488,\n        \"US7\": 0.21563246743227418,\n        \"US8\": 0.1315153912530915,\n        \"US9\": 0.09160782406481861\n      }\n    },\n    \"Negative_Affect\": {\n      \"participant_count\": 4,\n      \"user_story_weights\": {\n        \"US1\": 0.20846596181837815,\n        \"US2\": 0.16323980231837787,\n        \"US3\": 0.06432479060188838,\n        \"US4\": 0.06611757837657369,\n        \"US5\": 0.09565871785188837,\n        \"US6\": 0.05838230881486044,\n        \"US7\": 0.07143788537972087,\n        \"US8\": 0.15840489212972084,\n        \"US9\": 0.11396806245859045\n      }\n    }\n  }\n}",
+    "raw_response": "{\"positive_affect_group_size\":6,\"negative_affect_group_size\":4,\"weight_differences\":{\"US1\":-0.10227749118874094,\"US2\":-0.04753914418874068,\"US3\":0.01978767267324606,\"US4\":0.00294793780179007,\"US5\":-0.02678416716670015,\"US6\":0.05892034953699444,\"US7\":0.1441945820525533,\"US8\":-0.02688950087662934,\"US9\":-0.02236023839377184},\"largest_positive_difference_story\":\"US7\",\"largest_negative_difference_story\":\"US1\",\"explanation\":\"The positive-affect group consists of 6 participants, and the negative-affect group consists of 4 participants. Comparing their aggregated user story weights, the largest positive difference is for US7, where the positive-affect group assigned a weight of 0.2156 compared to 0.0714 by the negative-affect group, a difference of approximately 0.1442. The largest negative difference is for US1, where the positive-affect group assigned 0.1062 and the negative-affect group assigned 0.2085, a difference of about -0.1023. Other stories show smaller differences, with some weights higher in the positive-affect group and others higher in the negative-affect group.\"}",
+    "finish_reason": "stop",
+    "response_id": "chatcmpl-ErsT2DCr52tMliHz7roPhnsegzLFX",
+    "input_tokens": 932,
+    "output_tokens": 303,
+    "latency_seconds": 3.567,
+    "timestamp_utc": "2026-12-05T22:24:28.014420+00:00",
+    "parsed_output": {
+      "positive_affect_group_size": 6,
+      "negative_affect_group_size": 4,
+      "weight_differences": {
+        "US1": -0.10227749118874094,
+        "US2": -0.04753914418874068,
+        "US3": 0.01978767267324606,
+        "US4": 0.00294793780179007,
+        "US5": -0.02678416716670015,
+        "US6": 0.05892034953699444,
+        "US7": 0.1441945820525533,
+        "US8": -0.02688950087662934,
+        "US9": -0.02236023839377184
+      },
+      "largest_positive_difference_story": "US7",
+      "largest_negative_difference_story": "US1",
+      "explanation": "The positive-affect group consists of 6 participants, and the negative-affect group consists of 4 participants. Comparing their aggregated user story weights, the largest positive difference is for US7, where the positive-affect group assigned a weight of 0.2156 compared to 0.0714 by the negative-affect group, a difference of approximately 0.1442. The largest negative difference is for US1, where the positive-affect group assigned 0.1062 and the negative-affect group assigned 0.2085, a difference of about -0.1023. Other stories show smaller differences, with some weights higher in the positive-affect group and others higher in the negative-affect group."
+    },
+    "validation": {
+      "case_id": "T4_Comparison",
+      "task": "T4",
+      "structured_passed": true,
+      "failed_checks": [],
+      "checks": {
+        "output_structure": true,
+        "positive_affect_group_size": true,
+        "negative_affect_group_size": true,
+        "weight_differences_structure": true,
+        "weight_difference.US1": true,
+        "weight_difference.US2": true,
+        "weight_difference.US3": true,
+        "weight_difference.US4": true,
+        "weight_difference.US5": true,
+        "weight_difference.US6": true,
+        "weight_difference.US7": true,
+        "weight_difference.US8": true,
+        "weight_difference.US9": true,
+        "largest_positive_difference_story": true,
+        "largest_negative_difference_story": true,
+        "explanation_present": true
+      },
+      "explanation_fully_verified": false
+    },
+    "explanation": "The positive-affect group consists of 6 participants, and the negative-affect group consists of 4 participants. Comparing their aggregated user story weights, the largest positive difference is for US7, where the positive-affect group assigned a weight of 0.2156 compared to 0.0714 by the negative-affect group, a difference of approximately 0.1442. The largest negative difference is for US1, where the positive-affect group assigned 0.1062 and the negative-affect group assigned 0.2085, a difference of about -0.1023. Other stories show smaller differences, with some weights higher in the positive-affect group and others higher in the negative-affect group."
+  }
+]

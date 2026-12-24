@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+openpyxl
+textstat==0.7.13
+matplotlib            # figures only (with XeLaTeX and TeX Gyre Heros)
+openai>=1.0  # only for code/experiment/generate_llm.py

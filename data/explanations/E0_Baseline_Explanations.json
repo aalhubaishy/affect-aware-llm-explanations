@@ -1,0 +1,158 @@
+[
+  {
+    "case_id": "T1_P1",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P1 selected US7 as the best user story and US1 as the worst user story. The calculated BWM weights indicate that US7, US8, and US9 have the highest weight (0.1767), while US1 has the lowest weight (0.0307). The highest-weighted user stories are tied in the calculated results. The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P2",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P2 selected US2 as the best user story and US7 as the worst user story. The calculated BWM weights indicate that US1 has the highest weight (0.2577), while US2 and US7 have the lowest weight (0.0573). The lowest-weighted user stories are also tied. The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P3",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P3 selected US7 as the best user story and US5 as the worst user story. The calculated BWM weights indicate that US2, US7, and US8 have the highest weight (0.1869), while US5 has the lowest weight (0.0467). The highest-weighted user stories are tied in the calculated results. The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P4",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P4 selected US7 as the best user story and US1 as the worst user story. The calculated BWM weights indicate that US8 has the highest weight (0.1898), while US2 has the lowest weight (0.0170). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P5",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P5 selected US6 as the best user story and US8 as the worst user story. The calculated BWM weights indicate that US6 has the highest weight (0.2910), while US8 has the lowest weight (0.0250). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P6",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P6 selected US8 as the best user story and US9 as the worst user story. The calculated BWM weights indicate that US8 has the highest weight (0.3575), while US2 and US7 have the lowest weight (0.0397). The lowest-weighted user stories are also tied. The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P7",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P7 selected US7 as the best user story and US4 as the worst user story. The calculated BWM weights indicate that US7 has the highest weight (0.2552), while US4 has the lowest weight (0.0210). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P8",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P8 selected US1 as the best user story and US2 as the worst user story. The calculated BWM weights indicate that US1 has the highest weight (0.3002), while US2 has the lowest weight (0.0242). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P9",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P9 selected US7 as the best user story and US4 as the worst user story. The calculated BWM weights indicate that US7 has the highest weight (0.3063), while US4 has the lowest weight (0.0271). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P10",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P10 selected US7 as the best user story and US4 as the worst user story. The calculated BWM weights indicate that US7 has the highest weight (0.2795), while US4 has the lowest weight (0.0258). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P11",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P11 selected US2 as the best user story and US3 as the worst user story. The calculated BWM weights indicate that US2 has the highest weight (0.3219), while US3 has the lowest weight (0.0264). The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T1_P12",
+    "task": "T1",
+    "configuration": "E0",
+    "explanation": "Participant P12 selected US2 as the best user story and US9 as the worst user story. The calculated BWM weights indicate that US1 and US2 have the highest weight (0.2340), while US9 has the lowest weight (0.0207). The highest-weighted user stories are tied in the calculated results. The selected best and worst stories reflect the participant's original judgments, whereas the calculated weights represent the resulting prioritization."
+  },
+  {
+    "case_id": "T2_P1",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P1 recorded a positive affect score of 20 and a negative affect score of 9, resulting in an affect difference of +11. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.0000, which does not exceed the consistency threshold of 0.2960. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P2",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P2 recorded a positive affect score of 8 and a negative affect score of 9, resulting in an affect difference of -1. The recorded affect classification is Negative Emotion. The BWM consistency ratio is 0.1667, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P3",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P3 recorded a positive affect score of 15 and a negative affect score of 14, resulting in an affect difference of +1. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.1667, which does not exceed the consistency threshold of 0.2683. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P4",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P4 recorded a positive affect score of 15 and a negative affect score of 12, resulting in an affect difference of +3. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.4583, which exceeds the consistency threshold of 0.3662. The participant was excluded from the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P5",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P5 recorded a positive affect score of 19 and a negative affect score of 13, resulting in an affect difference of +6. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.0833, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P6",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P6 recorded a positive affect score of 9 and a negative affect score of 19, resulting in an affect difference of -10. The recorded affect classification is Negative Emotion. The BWM consistency ratio is 0.0833, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P7",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P7 recorded a positive affect score of 15 and a negative affect score of 9, resulting in an affect difference of +6. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.2639, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P8",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P8 recorded a positive affect score of 6 and a negative affect score of 15, resulting in an affect difference of -9. The recorded affect classification is Negative Emotion. The BWM consistency ratio is 0.5000, which exceeds the consistency threshold of 0.3403. The participant was excluded from the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P9",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P9 recorded a positive affect score of 15 and a negative affect score of 13, resulting in an affect difference of +2. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.3194, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P10",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P10 recorded a positive affect score of 16 and a negative affect score of 9, resulting in an affect difference of +7. The recorded affect classification is Positive Emotion. The BWM consistency ratio is 0.1528, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P11",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P11 recorded a positive affect score of 7 and a negative affect score of 13, resulting in an affect difference of -6. The recorded affect classification is Negative Emotion. The BWM consistency ratio is 0.1667, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T2_P12",
+    "task": "T2",
+    "configuration": "E0",
+    "explanation": "Participant P12 recorded a positive affect score of 10 and a negative affect score of 15, resulting in an affect difference of -5. The recorded affect classification is Negative Emotion. The BWM consistency ratio is 0.0000, which does not exceed the consistency threshold of 0.3662. The participant was included in the aggregated prioritization analysis. The inclusion decision is based on BWM consistency rather than affect classification."
+  },
+  {
+    "case_id": "T3_Aggregated",
+    "task": "T3",
+    "configuration": "E0",
+    "explanation": "The group of all accepted participants contains 10 participants. Based on the aggregated BWM weights, US7 has the highest priority weight (0.1580), while US4 has the lowest priority weight (0.0679).\n\nThe group of positive-affect participants contains 6 participants. Based on the aggregated BWM weights, US7 has the highest priority weight (0.2156), while US5 has the lowest priority weight (0.0689).\n\nThe group of negative-affect participants contains 4 participants. Based on the aggregated BWM weights, US1 has the highest priority weight (0.2085), while US6 has the lowest priority weight (0.0584)."
+  },
+  {
+    "case_id": "T4_Comparison",
+    "task": "T4",
+    "configuration": "E0",
+    "explanation": "The comparison includes 6 positive-affect participants and 4 negative-affect participants. Differences are calculated as the positive-affect group weight minus the negative-affect group weight.\n\nUS1: difference = -0.1023 (higher in the negative-affect group).\nUS2: difference = -0.0475 (higher in the negative-affect group).\nUS3: difference = +0.0198 (higher in the positive-affect group).\nUS4: difference = +0.0029 (higher in the positive-affect group).\nUS5: difference = -0.0268 (higher in the negative-affect group).\nUS6: difference = +0.0589 (higher in the positive-affect group).\nUS7: difference = +0.1442 (higher in the positive-affect group).\nUS8: difference = -0.0269 (higher in the negative-affect group).\nUS9: difference = -0.0224 (higher in the negative-affect group).\n\nThe largest positive difference occurs for US7 (+0.1442), while the largest negative difference occurs for US1 (-0.1023). These are descriptive group differences and do not establish that affect caused the differences in prioritization."
+  }
+]
